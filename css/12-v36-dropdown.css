@@ -4,7 +4,7 @@ html body[data-theme] .solid-suggestion-box.solid-suggestion-box {
   -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
   border: 1.5px solid var(--cyan, #00b4d8) !important; border-radius: 14px !important;
   box-shadow: 0 18px 40px rgba(0, 0, 0, .45) !important; opacity: 1 !important;
-  z-index: 2147483000 !important; overscroll-behavior: contain;
+  z-index: 99980 !important; overscroll-behavior: contain;
 }
 html body[data-theme] .solid-suggestion-box .suggestion-item {
   background: var(--card, #fff) !important; color: var(--text-main, #0f172a) !important;
