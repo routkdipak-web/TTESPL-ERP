@@ -106,3 +106,16 @@ v43 - Ledger from Excel JSON
 - Profile > Data Backup & Import (Admin): "Add bills from JSON" and "Replace whole old ledger with JSON" (pick the JSON file from the phone).
   Replace removes only old IMPORTED bills (payMode "Imported"), downloads a backup of them first, asks you to type REPLACE, deletes them from phone + cloud, then imports the file.
   Bills created inside the app (ORD-xxxx), customers, stock, staff are not touched.
+
+v44 - Ledger import: unknown customers are added automatically
+- Bill customer is matched by phone (last 10 digits) first, then by name (ignores case, spaces and punctuation: "K C M CAR SPA" = "KCM CAR SPA").
+- If no match: a NEW customer (name, phone, email, address) is added to the Customers list together with its bills, and saved to the cloud.
+- New customers now get a number id like all other customers (the old text id "IMP..." broke the customer card buttons: Dashboard / Edit).
+- Customers without GST are saved as "Unregistered"; tax type becomes INTER only for a real GSTIN of another state.
+- Import summary lists the names of the newly added customers.
+- ledger-import.json replaced with the data from SALE_DATA_2026-2_Updated.xlsx (306 bills / 565 rows). See conversion-notes.txt.
+
+v45 - Ledger JSON can carry old details
+- A bill's first row in ledger-import.json may have "Order Extra" (delivery by / at / date, delivery proof, delivery-note info, invoice no, payments, pay mode, follow-up ...).
+  importLedgerFromJson copies only known keys onto that bill. Amounts, items, customer and Sales By still come from the normal columns.
+- Bundled ledger-import.json = new Excel data + details of 139 bills matched from TTESPL_Backup_2026-12-07. See details-merge-notes.txt.
