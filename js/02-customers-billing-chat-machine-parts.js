@@ -825,13 +825,19 @@ async function importLedgerFromJson(preData, skipConfirm) {   /* v43: preData = 
 
   const existingIds = new Set(ordersData.map(o => String(o.id)));
   const customers = Array.isArray(customerDatabase) ? customerDatabase.slice() : [];
+  /* v44: name match ignores case, extra spaces and punctuation ("K C M CAR SPA" = "KCM CAR SPA") */
+  const ttNameKey = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
   const byPhone = new Map(), byName = new Map();
   customers.forEach(c => {
     const p = ttLast10(c.phone); if (p.length === 10) byPhone.set(p, c);
-    const n = String(c.name || '').trim().toLowerCase(); if (n) byName.set(n, c);
+    const n = ttNameKey(c.name); if (n && !byName.has(n)) byName.set(n, c);
   });
+  /* v44: new customers get a NUMBER id like every other customer in the app (Date.now style) - the customer list uses the id unquoted in onclick/parseInt */
+  const usedCustIds = new Set(customers.map(c => String(c.id)));
+  let nextCustId = Date.now();
+  const newCustNames = [];
 
-  let imported = 0, skipped = 0, matched = 0, added = 0, bad = 0, idSeq = 0, cloudNote = '';
+  let imported = 0, skipped = 0, matched = 0, added = 0, bad = 0, idSeq = 0, withExtra = 0, cloudNote = '';
   const newOrders = [];
 
   groups.forEach((list, inv) => {
@@ -842,22 +848,25 @@ async function importLedgerFromJson(preData, skipConfirm) {   /* v43: preData = 
     const phone = String(first('phone')).replace(/\D/g, '');
     if (!name && !phone) { bad++; return; }
 
-    // Customer match: phone ya name kuch bhi mile to usi ke naam se bill
+    // Customer match: phone ya name kuch bhi mile to usi ke naam se bill; na mile to naya customer list me add
     let cust = null;
     const p10 = ttLast10(phone);
     if (p10.length === 10 && byPhone.has(p10)) cust = byPhone.get(p10);
-    if (!cust && name && byName.has(name.toLowerCase())) cust = byName.get(name.toLowerCase());
+    if (!cust && name && byName.has(ttNameKey(name))) cust = byName.get(ttNameKey(name));
     if (cust) {
       matched++;
     } else {
+      while (usedCustIds.has(String(nextCustId))) nextCustId++;
       cust = {
-        id: 'IMP' + Date.now() + '_' + (++idSeq),
-        name: name || phone, person: name || phone, phone: phone,
-        email: String(first('email')).trim(), address: String(first('address')).trim(), gst: String(first('gst')).trim()
+        id: nextCustId, name: name || phone, person: name || phone, phone: phone,
+        email: String(first('email')).trim(), address: String(first('address')).trim(),
+        gst: String(first('gst')).trim() || 'Unregistered'
       };
-      customers.push(cust);
+      usedCustIds.add(String(nextCustId)); nextCustId++;
+      customers.unshift(cust);
       if (p10.length === 10) byPhone.set(p10, cust);
-      if (cust.name) byName.set(String(cust.name).trim().toLowerCase(), cust);
+      if (ttNameKey(cust.name)) byName.set(ttNameKey(cust.name), cust);
+      newCustNames.push(cust.name);
       added++;
     }
 
@@ -881,14 +890,25 @@ async function importLedgerFromJson(preData, skipConfirm) {   /* v43: preData = 
 
     const dt = ttDate(first('date'));
     const gstNo = cust.gst || '';
-    newOrders.push({
+    const ord = {
       id: inv, customerName: cust.name, phone: cust.phone || phone,
       orderDate: dt, deliveryDate: dt, deliveredDate: dt,
       items, totalAmount, recvAmount: recv, dueAmount: due, payMode: 'Imported',
-      taxType: (gstNo && !gstNo.startsWith('21')) ? 'INTER' : 'INTRA',
+      taxType: (/^\d{2}[A-Z]{5}/i.test(gstNo) && !gstNo.startsWith('21')) ? 'INTER' : 'INTRA',
       status: 'Delivered', bookedBy: String(first('staff')).trim() || 'Imported',
       auditTrail: [{ by: currentUser.name + ' (Admin)', time: getNowStr(), note: 'Imported from Excel ledger' }]
-    });
+    };
+    /* v45: optional "Order Extra" object on a bill's first row = details from the old app data (delivery by/at/date, delivery proof, delivery note info, payments, invoice no ...).
+       Only these known keys are copied; amounts, items, customer and Sales By always come from the normal columns. */
+    const exr = list.map(r => r.orderextra).find(v => v && typeof v === 'object');
+    if (exr) {
+      ['deliveredBy', 'deliveredAt', 'deliveredDate', 'deliveryDate', 'deliveryProofPhoto', 'deliveryProofPhotos', 'invMeta', 'invoiceNo', 'billType', 'needBillNo',
+       'taxType', 'payMode', 'payFollowupDate', 'payFollowupNote', 'prevDueOn', 'prevDueAmt', 'pubToken', 'mergeFlag',
+       'payments', 'payProofs', 'lastPaymentDate', 'lastPaymentProof', 'lastPaymentProofs'].forEach(k => { if (exr[k] !== undefined && exr[k] !== null) ord[k] = exr[k]; });
+      if (Array.isArray(exr.auditTrail)) ord.auditTrail = exr.auditTrail.concat(ord.auditTrail);
+      withExtra++;
+    }
+    newOrders.push(ord);
     imported++;
   });
 
@@ -910,7 +930,7 @@ async function importLedgerFromJson(preData, skipConfirm) {   /* v43: preData = 
   renderDashboard();
   if (typeof renderOrders === 'function') renderOrders();
   updateGlobalReminders();
-  alert(`Import complete!\n✅ ${imported} bills added to the ledger\n👤 ${matched} bills matched to existing customers\n🆕 ${added} new customers added automatically\n⏭️ ${skipped} bills already existed (skipped)\n⚠️ ${bad} incomplete rows (skipped)` + cloudNote);
+  alert(`Import complete!\n✅ ${imported} bills added to the ledger\n👤 ${matched} bills matched to existing customers\n🆕 ${added} new customers added automatically${added ? ' (' + newCustNames.slice(0, 12).join(', ') + (newCustNames.length > 12 ? ' ... +' + (newCustNames.length - 12) + ' more' : '') + ')' : ''}\n📎 ${withExtra} bills got delivery / payment details from the file\n⏭️ ${skipped} bills already existed (skipped)\n⚠️ ${bad} incomplete rows (skipped)` + cloudNote);
 }
 window.importLedgerFromJson = importLedgerFromJson;
 
