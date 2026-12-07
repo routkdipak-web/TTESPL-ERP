@@ -119,3 +119,13 @@ v45 - Ledger JSON can carry old details
 - A bill's first row in ledger-import.json may have "Order Extra" (delivery by / at / date, delivery proof, delivery-note info, invoice no, payments, pay mode, follow-up ...).
   importLedgerFromJson copies only known keys onto that bill. Amounts, items, customer and Sales By still come from the normal columns.
 - Bundled ledger-import.json = new Excel data + details of 139 bills matched from TTESPL_Backup_2026-12-07. See details-merge-notes.txt.
+
+v46 - Remove duplicate old app bills (js/19-v46-dedupe-ord.js)
+- Profile > Data Backup & Import (Admin): "Remove duplicate old app bills (ORD-xxxx)".
+- An ORD-xxxx bill with ONE clear twin in the imported ledger (same date + amount + customer) is removed; the twin first receives the details it lacks
+  (delivery by/at/date, proof photo, delivery note info, invoice no, payments). Nothing the twin already has is overwritten, amounts never change, stock is NOT touched.
+- Unclear ones (no twin, several twins, payment receipts that would be lost) stay as they are. Backup of removed bills is downloaded first; type DELETE to confirm.
+
+v47 - ledger-import.json can remove duplicates itself
+- Column "Remove Old Bill" (first row of a bill) = the ORD-xxxx bill that this imported bill replaces. Works on "Add bills from JSON" even when the bill already exists (it is skipped, the duplicate is still removed).
+- Same safety as v46: ORD must still match (Delivered, same date + amount), details merged first, backup downloaded, type DELETE.
