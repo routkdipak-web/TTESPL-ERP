@@ -1,0 +1,5175 @@
+[
+ {
+  "Invoice Number": "TTE/26/0255",
+  "Invoice Date": "28-11-2026",
+  "Customer Name": "KCM CAR SPA",
+  "Mobile No": "8804121237",
+  "Address": "LAXMISAGAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 3200,
+  "Payment Received": 0,
+  "Due Amount": 6800,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0255",
+  "Item Name": "CORRECTOR 3.0 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 3600
+ },
+ {
+  "Invoice Number": "TTE/26/0254",
+  "Invoice Date": "27-11-2026",
+  "Customer Name": "TAZZ CAR SPA",
+  "Mobile No": "9040112233",
+  "Address": "KALPANA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2800,
+  "Payment Received": 2800,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0253",
+  "Invoice Date": "26-11-2026",
+  "Customer Name": "SAI SHREE MOTORS",
+  "Address": "PATRAPADA, Odisha",
+  "Item Name": "DA BACKING PAD 6INCH",
+  "Qty": 1,
+  "Item Amount (with GST)": 896,
+  "Payment Received": 6829,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0253",
+  "Item Name": "4 IN 1 DRESSER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2585
+ },
+ {
+  "Invoice Number": "TTE/26/0253",
+  "Item Name": "GENERAL PURPOSE CLEANER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1578
+ },
+ {
+  "Invoice Number": "TTE/26/0253",
+  "Item Name": "HEAVY CUT 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 830
+ },
+ {
+  "Invoice Number": "TTE/26/0253",
+  "Item Name": "SWIRL GLAZE 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 940
+ },
+ {
+  "Invoice Number": "TTE/26/0252",
+  "Invoice Date": "26-11-2026",
+  "Customer Name": "BABA MANCHANTH",
+  "Mobile No": "8249267765",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 1,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 2600,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0251",
+  "Invoice Date": "26-11-2026",
+  "Customer Name": "R N WASHING ZONE",
+  "Mobile No": "6370228160",
+  "Address": "PATRAPADA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2700,
+  "Payment Received": 0,
+  "Due Amount": 7968,
+  "Sales By": "BEDA"
+ },
+ {
+  "Invoice Number": "TTE/26/0251",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 2,
+  "Item Amount (with GST)": 5268
+ },
+ {
+  "Invoice Number": "TTE/26/0250",
+  "Invoice Date": "26-11-2026",
+  "Customer Name": "MAHAVEER SERVICE CENTER",
+  "Mobile No": "7008316272",
+  "Email": "priyabratajena062016@gmail.com",
+  "Address": "PATRAPADA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2790,
+  "Payment Received": 2790,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0249",
+  "Invoice Date": "26-11-2026",
+  "Customer Name": "DETAILING CAFÉ",
+  "Address": "GOTHAPATANA, Odisha",
+  "Item Name": "NANOCOAT 1YR",
+  "Qty": 5,
+  "Item Amount (with GST)": 6796,
+  "Payment Received": 0,
+  "Due Amount": 12066,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0249",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 2,
+  "Item Amount (with GST)": 5270
+ },
+ {
+  "Invoice Number": "TTE/26/0248",
+  "Invoice Date": "25-11-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "CRYSTAL CUT 1KG",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0248",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0247",
+  "Invoice Date": "25-11-2026",
+  "Customer Name": "SAMBIT AUTO (Ultraguard)",
+  "Mobile No": "9861139418",
+  "Email": "sambit.swain414@gmail.com",
+  "Address": "POKHARIPUT, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 3,
+  "Item Amount (with GST)": 7560,
+  "Payment Received": 0,
+  "Due Amount": 10830,
+  "Sales By": "BEDA"
+ },
+ {
+  "Invoice Number": "TTE/26/0247",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2600
+ },
+ {
+  "Invoice Number": "TTE/26/0247",
+  "Item Name": "DA BACKING PAD 5INCH",
+  "Qty": 1,
+  "Item Amount (with GST)": 670
+ },
+ {
+  "Invoice Number": "TTE/26/0246",
+  "Invoice Date": "24-11-2026",
+  "Customer Name": "DETAILING EXPERT",
+  "Mobile No": "9040567894",
+  "Address": "BURLA, Odisha",
+  "Item Name": "SHERLOCK 2L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1350,
+  "Payment Received": 1350,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0245",
+  "Invoice Date": "24-11-2026",
+  "Customer Name": "COVID 19 CAR WASH",
+  "Mobile No": "7091266689",
+  "Email": "faiyazmd9040@gmail.com",
+  "Address": "MACHHA GANN, Jharkhand",
+  "Item Name": "SUPER FOAM 20KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 4000,
+  "Payment Received": 4000,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0244",
+  "Invoice Date": "24-11-2026",
+  "Customer Name": "ELUXX CAR CARE (EUROPA AUTO SPA)",
+  "Mobile No": "9437133737",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 8,
+  "Item Amount (with GST)": 10800,
+  "Payment Received": 0,
+  "Due Amount": 10800,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0243",
+  "Invoice Date": "21-11-2026",
+  "Customer Name": "BADSHA SEVICE CENTER",
+  "Address": "BARBIL, Odisha",
+  "Item Name": "TAR BUG REMOVER",
+  "Qty": 1,
+  "Item Amount (with GST)": 441,
+  "Payment Received": 441,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0242",
+  "Invoice Date": "21-11-2026",
+  "Customer Name": "ELUXX CAR CARE (EUROPA AUTO SPA)",
+  "Mobile No": "9437133737",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "WIZAR GRAPHINE",
+  "Qty": 1,
+  "Item Amount (with GST)": 7599,
+  "Payment Received": 0,
+  "Due Amount": 8877,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0242",
+  "Item Name": "IRON REMOVER",
+  "Qty": 1,
+  "Item Amount (with GST)": 1278
+ },
+ {
+  "Invoice Number": "TTE/26/0241",
+  "Invoice Date": "20-11-2026",
+  "Customer Name": "GLOSS HOUSE",
+  "Address": "JHADPARA, Odisha",
+  "Item Name": "HIGHPRO HEAVY CUT GREEN 6INCH",
+  "Qty": 3,
+  "Item Amount (with GST)": 2754,
+  "Payment Received": 0,
+  "Due Amount": 7078,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0241",
+  "Item Name": "HIGHPRO BLUE PAD 6INCH",
+  "Qty": 3,
+  "Item Amount (with GST)": 2754
+ },
+ {
+  "Invoice Number": "TTE/26/0241",
+  "Item Name": "HIGHPRO YELLOW POLISH 5INCH",
+  "Qty": 1,
+  "Item Amount (with GST)": 770
+ },
+ {
+  "Invoice Number": "TTE/26/0241",
+  "Item Name": "FOAM PAD ULTRA FINE 6INCH",
+  "Qty": 1,
+  "Item Amount (with GST)": 800
+ },
+ {
+  "Invoice Number": "TTE/26/0240",
+  "Invoice Date": "18-11-2026",
+  "Customer Name": "MAHAVEER CAR CARE",
+  "Mobile No": "9438125803",
+  "Address": "UTTARA, Odisha",
+  "Item Name": "NANOCOAT 1YR",
+  "Qty": 2,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 3500,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0240",
+  "Item Name": "HIGHPRO BLUE PAD 6INCH",
+  "Qty": 1,
+  "Item Amount (with GST)": 900
+ },
+ {
+  "Invoice Number": "TTE/26/0239",
+  "Invoice Date": "18-11-2026",
+  "Customer Name": "SIGNATURE CAR SPA",
+  "Address": "SUNDRAPADA, Odisha",
+  "Item Name": "HEAVY CUT 1KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 1664,
+  "Payment Received": 1664,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0238",
+  "Invoice Date": "18-11-2026",
+  "Customer Name": "GLOSS MATT",
+  "Mobile No": "9348121893",
+  "Address": "PURIBY PASS, Odisha",
+  "Item Name": "FOAM PAD HEAVY CUT 6INCH GREEN",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0237",
+  "Invoice Date": "18-11-2026",
+  "Customer Name": "SHREE RANGANNATH",
+  "Address": "VSS NAGAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1400,
+  "Payment Received": 2600,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0237",
+  "Item Name": "TIRE GLO 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1200
+ },
+ {
+  "Invoice Number": "TTE/26/0236",
+  "Invoice Date": "18-11-2026",
+  "Customer Name": "RJ DETAILING",
+  "Address": "BARBIL, Odisha",
+  "Item Name": "SNOW FOAM 10L",
+  "Qty": 1,
+  "Item Amount (with GST)": 2272,
+  "Payment Received": 0,
+  "Due Amount": 3665,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0236",
+  "Item Name": "HAD WATER STAIN REMOVER",
+  "Qty": 1,
+  "Item Amount (with GST)": 253
+ },
+ {
+  "Invoice Number": "TTE/26/0236",
+  "Item Name": "FOAM PAD HEAVY CUT 6INCH GREEN",
+  "Qty": 2,
+  "Item Amount (with GST)": 1140
+ },
+ {
+  "Invoice Number": "TTE/26/0235",
+  "Invoice Date": "18-11-2026",
+  "Customer Name": "MOHAPATRA TRADERS",
+  "Mobile No": "9853450140",
+  "Email": "rpspuri@gmail.com",
+  "Address": "BARIPADA, Odisha",
+  "Item Name": "SUPER FOAM 10KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 4354,
+  "Payment Received": 4354,
+  "Due Amount": 0,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0234",
+  "Invoice Date": "18-11-2026",
+  "Customer Name": "BADSHA SEVICE CENTER",
+  "Address": "BARBIL, Odisha",
+  "Item Name": "VISTA DEGREASER 5L",
+  "Qty": 4,
+  "Item Amount (with GST)": 5000,
+  "Payment Received": 11437,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0234",
+  "Item Name": "SNOW FOAM 10L",
+  "Qty": 1,
+  "Item Amount (with GST)": 2272
+ },
+ {
+  "Invoice Number": "TTE/26/0234",
+  "Item Name": "GENERAL PURPOSE CLEANER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1580
+ },
+ {
+  "Invoice Number": "TTE/26/0234",
+  "Item Name": "4 IN 1 DRESSER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2585
+ },
+ {
+  "Invoice Number": "TTE/26/0233",
+  "Invoice Date": "18-11-2026",
+  "Customer Name": "ANNAPURNA MOTORS",
+  "Mobile No": "8338876881",
+  "Email": "satyaprakashsahoo555@gmail.com",
+  "Address": "KENDRAPADA, Odisha",
+  "Item Name": "VISTA DEGREASER 5L",
+  "Qty": 2,
+  "Item Amount (with GST)": 2500,
+  "Payment Received": 0,
+  "Due Amount": 2500,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0232",
+  "Invoice Date": "18-11-2026",
+  "Customer Name": "TARINI ENTERPRISE",
+  "Mobile No": "9348360126",
+  "Address": "BALESWAR, Odisha",
+  "Item Name": "VISTA DEGREASER 5L",
+  "Qty": 2,
+  "Item Amount (with GST)": 2500,
+  "Payment Received": 0,
+  "Due Amount": 2500,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0231",
+  "Invoice Date": "18-11-2026",
+  "Customer Name": "GIRI CAR WASH",
+  "Address": "KEONJHAR, Odisha",
+  "Item Name": "VISTA DEGREASER 5L",
+  "Qty": 4,
+  "Item Amount (with GST)": 5000,
+  "Payment Received": 0,
+  "Due Amount": 9490,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0231",
+  "Item Name": "GENERAL PURPOSE CLEANER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1580
+ },
+ {
+  "Invoice Number": "TTE/26/0231",
+  "Item Name": "HEAVY CUT 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 830
+ },
+ {
+  "Invoice Number": "TTE/26/0231",
+  "Item Name": "SWIRL GLAZE 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 940
+ },
+ {
+  "Invoice Number": "TTE/26/0231",
+  "Item Name": "FOAM PAD HEAVY CUT 6INCH GREEN",
+  "Qty": 2,
+  "Item Amount (with GST)": 1140
+ },
+ {
+  "Invoice Number": "TTE/26/0230",
+  "Invoice Date": "17-11-2026",
+  "Customer Name": "NANOJ SERVICE CENTER",
+  "Mobile No": "9090924944",
+  "Email": "2naa03@gmail.com",
+  "Address": "SAMABL PUR, Odisha",
+  "Item Name": "DEVIL BLOOD 3YEAR CERAMIC",
+  "Qty": 1,
+  "Item Amount (with GST)": 0,
+  "Payment Received": 0,
+  "Due Amount": 0,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0229",
+  "Invoice Date": "17-11-2026",
+  "Customer Name": "BABA MANCHANTH",
+  "Mobile No": "8249267765",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1400,
+  "Payment Received": 1400,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0228",
+  "Invoice Date": "14-11-2026",
+  "Customer Name": "THE GLAZE",
+  "Mobile No": "9861104104",
+  "Address": "PURIBY PASS, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2800,
+  "Payment Received": 2800,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0227",
+  "Invoice Date": "14-11-2026",
+  "Customer Name": "DARPANI SPARE PART",
+  "Address": "KALINGA VIHAR, Odisha",
+  "Item Name": "CHAIN KLEEN 100ML",
+  "Qty": 10,
+  "Item Amount (with GST)": 1600,
+  "Payment Received": 11000,
+  "Due Amount": 0,
+  "Sales By": "ALOK"
+ },
+ {
+  "Invoice Number": "TTE/26/0227",
+  "Item Name": "CHAIN BLUE 150ML",
+  "Qty": 25,
+  "Item Amount (with GST)": 4000
+ },
+ {
+  "Invoice Number": "TTE/26/0227",
+  "Item Name": "CHAIN LUBE EVO 100ML",
+  "Qty": 25,
+  "Item Amount (with GST)": 3400
+ },
+ {
+  "Invoice Number": "TTE/26/0227",
+  "Item Name": "MAXSHINE SPONG",
+  "Qty": 120,
+  "Item Amount (with GST)": 2000
+ },
+ {
+  "Invoice Number": "TTE/26/0226",
+  "Invoice Date": "14-11-2026",
+  "Customer Name": "PRO SHINE CAR CARE",
+  "Mobile No": "7008287050",
+  "Email": "sranjankumar22@gmail.com",
+  "Address": "GHATIKIA, Odisha",
+  "Item Name": "CORRECTOR 3.0 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 3300,
+  "Payment Received": 3300,
+  "Due Amount": 0,
+  "Sales By": "ALOK"
+ },
+ {
+  "Invoice Number": "TTE/26/0225",
+  "Invoice Date": "13-11-2026",
+  "Customer Name": "GLOSS MATT",
+  "Mobile No": "9348121893",
+  "Address": "PURIBY PASS, Odisha",
+  "Item Name": "CLAY BAR",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0224",
+  "Invoice Date": "13-11-2026",
+  "Customer Name": "BABA MANCHANTH",
+  "Mobile No": "8249267765",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "4 IN 1 DRESSER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 2050,
+  "Due Amount": 1800,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0224",
+  "Item Name": "TIRE GLO 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1250
+ },
+ {
+  "Invoice Number": "TTE/26/0223",
+  "Invoice Date": "13-11-2026",
+  "Customer Name": "SIGNATURE DEATILING",
+  "Address": "PAHAL, Odisha",
+  "Item Name": "WIZAR GRAPHERE",
+  "Qty": 1,
+  "Item Amount (with GST)": 7500,
+  "Payment Received": 0,
+  "Due Amount": 7500,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0222",
+  "Invoice Date": "13-11-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "GENERAL PURPOSE CLEANER 5L",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0222",
+  "Item Name": "CRYSTAL CUT 1KG",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0221",
+  "Invoice Date": "12-11-2026",
+  "Customer Name": "SHINE X PRO",
+  "Mobile No": "9556602691",
+  "Email": "snehasissamal2018@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1400,
+  "Payment Received": 1400,
+  "Due Amount": 0,
+  "Sales By": "ALOK"
+ },
+ {
+  "Invoice Number": "TTE/26/0220",
+  "Invoice Date": "12-11-2026",
+  "Customer Name": "BISHNU DAS CAR WASH",
+  "Mobile No": "8249294518",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 32,
+  "Item Amount (with GST)": 38400,
+  "Payment Received": 38400,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0219",
+  "Invoice Date": "12-11-2026",
+  "Customer Name": "SMART CAR GALLARY",
+  "Mobile No": "9837173565",
+  "Address": "BARGARH, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 16,
+  "Item Amount (with GST)": 20800,
+  "Payment Received": 0,
+  "Due Amount": 23360,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0219",
+  "Item Name": "FASPOILER",
+  "Qty": 3,
+  "Item Amount (with GST)": 1260
+ },
+ {
+  "Invoice Number": "TTE/26/0219",
+  "Item Name": "NANOCOAT 1YR",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300
+ },
+ {
+  "Invoice Number": "TTE/26/0218",
+  "Invoice Date": "12-11-2026",
+  "Customer Name": "SAI WASHING POINT",
+  "Mobile No": "7008954442",
+  "Email": "pkparida.2017@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1400,
+  "Payment Received": 1400,
+  "Due Amount": 0,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0217",
+  "Invoice Date": "11-11-2026",
+  "Customer Name": "BK CAR SPA",
+  "Address": "NAKHARA, Odisha",
+  "Item Name": "ALL PURPOSE CLEANER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 2640,
+  "Payment Received": 3890,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0217",
+  "Item Name": "VISTA DEGREASER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1250
+ },
+ {
+  "Invoice Number": "TTE/26/0216",
+  "Invoice Date": "11-11-2026",
+  "Customer Name": "CAR BAZZAR",
+  "Mobile No": "8838514277",
+  "Email": "ndas31831@gmail.com",
+  "Address": "BHARATPUR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1400,
+  "Payment Received": 0,
+  "Due Amount": 5115,
+  "Sales By": "ALOK"
+ },
+ {
+  "Invoice Number": "TTE/26/0216",
+  "Item Name": "ALL PURPOSE CLEANER 5L",
+  "Item Amount (with GST)": 2640
+ },
+ {
+  "Invoice Number": "TTE/26/0216",
+  "Item Name": "CAR WASH SHAMPOO 5G",
+  "Qty": 1,
+  "Item Amount (with GST)": 1075
+ },
+ {
+  "Invoice Number": "TTE/26/0215",
+  "Invoice Date": "11-11-2026",
+  "Customer Name": "CLASSIC CAR WASH",
+  "Address": "GHATIKIA, Odisha",
+  "Item Name": "4 IN 1 DRESSER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 0,
+  "Due Amount": 7553,
+  "Sales By": "ALOK"
+ },
+ {
+  "Invoice Number": "TTE/26/0215",
+  "Item Name": "IRON REMOVER",
+  "Item Amount (with GST)": 4953
+ },
+ {
+  "Invoice Number": "TTE/26/0214",
+  "Invoice Date": "09-11-2026",
+  "Customer Name": "JAGANNATHA MOTARS",
+  "Mobile No": "7504450637",
+  "Email": "bbhabani14@gmail.com",
+  "Address": "SATYAVIHAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1350,
+  "Payment Received": 1350,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0213",
+  "Invoice Date": "09-11-2026",
+  "Customer Name": "SRABAN KUMAR",
+  "Mobile No": "9937927977",
+  "Email": "patrasrawan@gmail.com",
+  "Address": "JAGATSINGHPUR, Odisha",
+  "Item Name": "SHORT LANCE",
+  "Qty": 1,
+  "Item Amount (with GST)": 1700,
+  "Payment Received": 1700,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0212",
+  "Invoice Date": "08-11-2026",
+  "Customer Name": "KPL",
+  "Address": "PATHARAGADIA, Odisha",
+  "Item Name": "VISTA DEGREASER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1250,
+  "Payment Received": 3500,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0212",
+  "Item Name": "SNOW FOAM 10L",
+  "Qty": 1,
+  "Item Amount (with GST)": 2250
+ },
+ {
+  "Invoice Number": "TTE/26/0211",
+  "Invoice Date": "05-11-2026",
+  "Customer Name": "PARWAZE BABU SAMPLE",
+  "Address": "PIPILI, Odisha",
+  "Item Name": "CROSS CUT RED 5",
+  "Qty": 1,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0211",
+  "Item Name": "HIGH PRO YELLOW 5\"",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0211",
+  "Item Name": "DECAFLASH",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0211",
+  "Item Name": "FASPOILER",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0211",
+  "Item Name": "HIGH PRO GREEN PAD 6INCH",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0211",
+  "Item Name": "ILLUMINA 250GM",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0210",
+  "Invoice Date": "05-11-2026",
+  "Customer Name": "MAHAVEER CAR CARE",
+  "Mobile No": "9438125803",
+  "Address": "UTTARA, Odisha",
+  "Item Name": "DECAFLASH",
+  "Qty": 3,
+  "Item Amount (with GST)": 1230,
+  "Payment Received": 1230,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0209",
+  "Invoice Date": "04-11-2026",
+  "Customer Name": "KLEEN CAR SPA",
+  "Mobile No": "7008837186",
+  "Address": "CANAL ROOD, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 4,
+  "Item Amount (with GST)": 5080,
+  "Payment Received": 0,
+  "Due Amount": 12130,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0209",
+  "Item Name": "SUPER FOAM 10KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 4200
+ },
+ {
+  "Invoice Number": "TTE/26/0209",
+  "Item Name": "COLOUR FOAM GREEN 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1500
+ },
+ {
+  "Invoice Number": "TTE/26/0209",
+  "Item Name": "CERAMIC SHAMPOO",
+  "Qty": 1,
+  "Item Amount (with GST)": 1350
+ },
+ {
+  "Invoice Number": "TTE/26/0208",
+  "Invoice Date": "04-11-2026",
+  "Customer Name": "BIKE & CAR WASH",
+  "Address": "KALINGA NAGAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1250,
+  "Payment Received": 3850,
+  "Due Amount": 0,
+  "Sales By": "ALOK"
+ },
+ {
+  "Invoice Number": "TTE/26/0208",
+  "Item Name": "4 IN 1 DRESSER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2600
+ },
+ {
+  "Invoice Number": "TTE/26/0207",
+  "Invoice Date": "04-11-2026",
+  "Customer Name": "CHIKU CAR WASH",
+  "Mobile No": "7978757542",
+  "Address": "KARANJIA, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 3,
+  "Item Amount (with GST)": 7902,
+  "Payment Received": 7000,
+  "Due Amount": 3907,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0207",
+  "Item Name": "SUPER FOAM 10KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2177
+ },
+ {
+  "Invoice Number": "TTE/26/0207",
+  "Item Name": "DECAFLASH",
+  "Qty": 2,
+  "Item Amount (with GST)": 828
+ },
+ {
+  "Invoice Number": "TTE/26/0206",
+  "Invoice Date": "03-11-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "PLC 5KG",
+  "Qty": 2
+ },
+ {
+  "Invoice Number": "TTE/26/0206",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0206",
+  "Item Name": "GLASS CLOTH 350GSM",
+  "Qty": 10
+ },
+ {
+  "Invoice Number": "TTE/26/0206",
+  "Item Name": "PLC 5KG",
+  "Qty": 2
+ },
+ {
+  "Invoice Number": "TTE/26/0206",
+  "Item Name": "CLAY BAR",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0206",
+  "Item Name": "CRYSTAL CUT 1KG",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0206",
+  "Item Name": "COLOUR FOAM GREEN 5KG",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0205",
+  "Invoice Date": "03-11-2026",
+  "Customer Name": "PURUSOTTAM AUTO WORK",
+  "Address": "KALINGA STADIUM, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1350,
+  "Payment Received": 3458,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0205",
+  "Item Name": "TOUCHLESS SHAMPOO 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1450
+ },
+ {
+  "Invoice Number": "TTE/26/0205",
+  "Item Name": "WAX REMOVAL TOWEL",
+  "Qty": 1,
+  "Item Amount (with GST)": 658
+ },
+ {
+  "Invoice Number": "TTE/26/0204",
+  "Invoice Date": "03-11-2026",
+  "Customer Name": "RUDRA ISMART CAR WASH",
+  "Address": "JAGATSHINGPUR, Odisha",
+  "Item Name": "COLOUR FOAM GREEN 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1500,
+  "Payment Received": 1500,
+  "Due Amount": 0,
+  "Sales By": "ALOK"
+ },
+ {
+  "Invoice Number": "TTE/26/0203",
+  "Invoice Date": "02-11-2026",
+  "Customer Name": "BABA MANCHANTH",
+  "Mobile No": "8249267765",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 1,
+  "Item Amount (with GST)": 2500,
+  "Payment Received": 2500,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0202",
+  "Invoice Date": "02-11-2026",
+  "Customer Name": "MS TARA SALE AND SERVICE",
+  "Mobile No": "7326869628",
+  "Email": "palaisatyanarayan5@gmail.com",
+  "Address": "TAMANDO, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 2,
+  "Item Amount (with GST)": 5270,
+  "Payment Received": 10980,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0202",
+  "Item Name": "PLC 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 4110
+ },
+ {
+  "Invoice Number": "TTE/26/0202",
+  "Item Name": "GENERAL PURPOSE CLEANER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1600
+ },
+ {
+  "Invoice Number": "TTE/26/0201",
+  "Invoice Date": "29-10-2026",
+  "Customer Name": "DETAILING KING",
+  "Mobile No": "7978809199",
+  "Email": "khansaraphat867@gmail.com",
+  "Address": "KHORDHA, Odisha",
+  "Item Name": "SUPER FOAM 10KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1943,
+  "Payment Received": 0,
+  "Due Amount": 9080,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0201",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 1,
+  "Item Amount (with GST)": 2470
+ },
+ {
+  "Invoice Number": "TTE/26/0201",
+  "Item Name": "PLC 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 3854
+ },
+ {
+  "Invoice Number": "TTE/26/0201",
+  "Item Name": "WIND SHILED GLASS 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 813
+ },
+ {
+  "Invoice Number": "TTE/26/0200",
+  "Invoice Date": "29-10-2026",
+  "Customer Name": "PDL AUTO HUB",
+  "Mobile No": "7064606060",
+  "Email": "pdlautohub@gmail.com",
+  "Address": "KHORDHA, Odisha",
+  "Item Name": "HIGH PRO GREEN PAD 6INCH",
+  "Qty": 2,
+  "Item Amount (with GST)": 1836,
+  "Payment Received": 3376,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0200",
+  "Item Name": "HIGH PRO YELLOW 5\"",
+  "Qty": 2,
+  "Item Amount (with GST)": 1540
+ },
+ {
+  "Invoice Number": "TTE/26/0199",
+  "Invoice Date": "28-10-2026",
+  "Customer Name": "SAMBIT AUTO (Ultraguard)",
+  "Mobile No": "9861139418",
+  "Email": "sambit.swain414@gmail.com",
+  "Address": "POKHARIPUT, Odisha",
+  "Item Name": "FOAM BOTTEL",
+  "Qty": 1,
+  "Item Amount (with GST)": 6500,
+  "Payment Received": 13350,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0199",
+  "Item Name": "SHORT LANCE",
+  "Qty": 1,
+  "Item Amount (with GST)": 1650
+ },
+ {
+  "Invoice Number": "TTE/26/0199",
+  "Item Name": "ULTRA MICROFIBER BODY CLOTH ORANGE",
+  "Qty": 4,
+  "Item Amount (with GST)": 5200
+ },
+ {
+  "Invoice Number": "TTE/26/0198",
+  "Invoice Date": "28-10-2026",
+  "Customer Name": "SAHOO CAR DECORATE",
+  "Mobile No": "9437061928",
+  "Email": "sahoodecorate@gmail.com",
+  "Address": "PAHAL, Odisha",
+  "Item Name": "DEVIL BLOOD 3YEAR CERAMIC",
+  "Qty": 1,
+  "Item Amount (with GST)": 4449,
+  "Payment Received": 16735,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0198",
+  "Item Name": "NANOCOAT 1YR",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300
+ },
+ {
+  "Invoice Number": "TTE/26/0198",
+  "Item Name": "SERLOCK 2L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1250
+ },
+ {
+  "Invoice Number": "TTE/26/0198",
+  "Item Name": "CERAMIC ULTRA SPEED WAX",
+  "Qty": 1,
+  "Item Amount (with GST)": 1422
+ },
+ {
+  "Invoice Number": "TTE/26/0198",
+  "Item Name": "CERAMIC SHAMPOO",
+  "Qty": 1,
+  "Item Amount (with GST)": 1303
+ },
+ {
+  "Invoice Number": "TTE/26/0198",
+  "Item Name": "CORRECTOR 3.0 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 3350
+ },
+ {
+  "Invoice Number": "TTE/26/0198",
+  "Item Name": "ILLUMINA 500GM",
+  "Qty": 1,
+  "Item Amount (with GST)": 2250
+ },
+ {
+  "Invoice Number": "TTE/26/0198",
+  "Item Name": "SPLENDIDA 500GM",
+  "Qty": 1,
+  "Item Amount (with GST)": 1411
+ },
+ {
+  "Invoice Number": "TTE/26/0197",
+  "Invoice Date": "27-10-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "SERLOCK 2L",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0197",
+  "Item Name": "GUANTO DOUBLE FACE",
+  "Qty": 2
+ },
+ {
+  "Invoice Number": "TTE/26/0197",
+  "Item Name": "WOOL PAD",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0196",
+  "Invoice Date": "27-10-2026",
+  "Customer Name": "SHREEKHETRA AUTOMOTIVE",
+  "Mobile No": "7978022657",
+  "Address": "PAHAL, Odisha",
+  "Item Name": "O.25PH MOTARS",
+  "Qty": 1,
+  "Item Amount (with GST)": 14602,
+  "Payment Received": 25443,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT OEM"
+ },
+ {
+  "Invoice Number": "TTE/26/0196",
+  "Item Name": "SULITCH",
+  "Qty": 1,
+  "Item Amount (with GST)": 644
+ },
+ {
+  "Invoice Number": "TTE/26/0196",
+  "Item Name": "FILTER",
+  "Qty": 1,
+  "Item Amount (with GST)": 8195
+ },
+ {
+  "Invoice Number": "TTE/26/0196",
+  "Item Name": "DUSTIY BRUSH",
+  "Qty": 2,
+  "Item Amount (with GST)": 2002
+ },
+ {
+  "Invoice Number": "TTE/26/0195",
+  "Invoice Date": "26-10-2026",
+  "Customer Name": "WASH N WAX",
+  "Mobile No": "9078605340",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "TAR BUG REMOVER",
+  "Qty": 24,
+  "Item Amount (with GST)": 3780,
+  "Payment Received": 3780,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0194",
+  "Invoice Date": "26-10-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "CLAY BAR",
+  "Qty": 2
+ },
+ {
+  "Invoice Number": "TTE/26/0193",
+  "Invoice Date": "25-10-2026",
+  "Customer Name": "SHIVA PARIWAR",
+  "Mobile No": "9937679336",
+  "Address": "ROUKELA, Odisha",
+  "Item Name": "24669 UNLOADER",
+  "Qty": 1,
+  "Item Amount (with GST)": 10500,
+  "Payment Received": 29225,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0193",
+  "Item Name": "22308 UNLOADER",
+  "Qty": 1,
+  "Item Amount (with GST)": 17225
+ },
+ {
+  "Invoice Number": "TTE/26/0193",
+  "Item Name": "SERVICE CHARGES",
+  "Qty": 1,
+  "Item Amount (with GST)": 1500
+ },
+ {
+  "Invoice Number": "TTE/26/0192",
+  "Invoice Date": "25-10-2026",
+  "Customer Name": "SHINE X PRO",
+  "Mobile No": "9556602691",
+  "Email": "snehasissamal2018@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2740,
+  "Payment Received": 2740,
+  "Due Amount": 0,
+  "Sales By": "BEDA"
+ },
+ {
+  "Invoice Number": "TTE/26/0191",
+  "Invoice Date": "25-10-2026",
+  "Customer Name": "SARADA CAR WASH",
+  "Address": "JAJPUR, Odisha",
+  "Item Name": "TIRE GLO 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1100,
+  "Payment Received": 2350,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0191",
+  "Item Name": "VISTA DEGREASER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1250
+ },
+ {
+  "Invoice Number": "TTE/26/0190",
+  "Invoice Date": "24-10-2026",
+  "Customer Name": "TAZZ CAR SPA",
+  "Mobile No": "9040112233",
+  "Address": "KALPANA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1330,
+  "Payment Received": 1330,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0189",
+  "Invoice Date": "24-10-2026",
+  "Customer Name": "EMPREO WHEELS MG",
+  "Mobile No": "9124574522",
+  "Email": "ramakantadora1976@gmail.com",
+  "Address": "PATIA, Odisha",
+  "Item Name": "EXCEL 77/2",
+  "Qty": 2,
+  "Item Amount (with GST)": 110420,
+  "Payment Received": 0,
+  "Due Amount": 110420,
+  "Sales By": "DIPAK KUMAR ROUT OEM"
+ },
+ {
+  "Invoice Number": "TTE/26/0188",
+  "Invoice Date": "24-10-2026",
+  "Customer Name": "ULTRA SHINE CAR WASH",
+  "Mobile No": "9178295939",
+  "Email": "bikramkumbhar2016@gmail.com",
+  "Address": "SONEPUR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1350,
+  "Payment Received": 3900,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0188",
+  "Item Name": "SNOW FOAM 10L",
+  "Qty": 1,
+  "Item Amount (with GST)": 2550
+ },
+ {
+  "Invoice Number": "TTE/26/0187",
+  "Invoice Date": "24-10-2026",
+  "Customer Name": "MATT N GLOSS",
+  "Mobile No": "9348121893",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2740,
+  "Payment Received": 12866,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0187",
+  "Item Name": "PLC 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 4110
+ },
+ {
+  "Invoice Number": "TTE/26/0187",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1370
+ },
+ {
+  "Invoice Number": "TTE/26/0187",
+  "Item Name": "HIGH PRO GREEN PAD 6INCH",
+  "Qty": 1,
+  "Item Amount (with GST)": 918
+ },
+ {
+  "Invoice Number": "TTE/26/0187",
+  "Item Name": "HIGH PRO BLUE PAD 6INCH",
+  "Qty": 1,
+  "Item Amount (with GST)": 918
+ },
+ {
+  "Invoice Number": "TTE/26/0187",
+  "Item Name": "HIGH PRO YELLOW 5\"",
+  "Qty": 1,
+  "Item Amount (with GST)": 770
+ },
+ {
+  "Invoice Number": "TTE/26/0187",
+  "Item Name": "GLASS CLOTH 350GSM",
+  "Qty": 4,
+  "Item Amount (with GST)": 340
+ },
+ {
+  "Invoice Number": "TTE/26/0187",
+  "Item Name": "HEAVY CUT 1KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 1700
+ },
+ {
+  "Invoice Number": "TTE/26/0186",
+  "Invoice Date": "24-10-2026",
+  "Customer Name": "SAI AUTOMATES",
+  "Mobile No": "9583707417",
+  "Address": "PAHAL, Odisha",
+  "Item Name": "VISTA DEGREASER 5L",
+  "Qty": 4,
+  "Item Amount (with GST)": 5000,
+  "Payment Received": 5000,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0185",
+  "Invoice Date": "24-10-2026",
+  "Customer Name": "SAI WASHING POINT",
+  "Mobile No": "7008954442",
+  "Email": "pkparida.2017@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1400,
+  "Payment Received": 1400,
+  "Due Amount": 0,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0184",
+  "Invoice Date": "24-10-2026",
+  "Customer Name": "ANNAPURNA MOTORS",
+  "Mobile No": "8338876881",
+  "Email": "satyaprakashsahoo555@gmail.com",
+  "Address": "KENDRAPADA, Odisha",
+  "Item Name": "4 IN 1 DRESSER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2585,
+  "Payment Received": 0,
+  "Due Amount": 2585,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0183",
+  "Invoice Date": "24-10-2026",
+  "Customer Name": "MUKTA CAR WASH",
+  "Address": "KENOJHAR, Odisha",
+  "Item Name": "VISTA DEGREASER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1200,
+  "Payment Received": 1200,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0182",
+  "Invoice Date": "24-10-2026",
+  "Customer Name": "DIAMOND CAR CARE",
+  "Mobile No": "9937222847",
+  "Email": "chopra.prem1989@gmail.com",
+  "Address": "BADAGARH, Odisha",
+  "Item Name": "VISTA DEGREASER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1200,
+  "Payment Received": 1200,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0181",
+  "Invoice Date": "19-10-2026",
+  "Customer Name": "ANVI CAR CARE",
+  "Mobile No": "9438125803",
+  "Email": "pravansub123@gmail.com",
+  "Address": "SUNDRAPADA, Odisha",
+  "Item Name": "GUN",
+  "Qty": 1,
+  "Item Amount (with GST)": 5500,
+  "Payment Received": 5500,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0180",
+  "Invoice Date": "19-10-2026",
+  "Customer Name": "DP MOTORS",
+  "Address": "PIURIBY PASS, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2700,
+  "Payment Received": 2700,
+  "Due Amount": 0,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0179",
+  "Invoice Date": "19-10-2026",
+  "Customer Name": "JAGNNATH WASHING CENTER",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "TIRE GLO 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1200,
+  "Payment Received": 1200,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0178",
+  "Invoice Date": "19-10-2026",
+  "Customer Name": "R N WASHING ZONE",
+  "Mobile No": "6370228160",
+  "Address": "PATRAPADA, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 2,
+  "Item Amount (with GST)": 5270,
+  "Payment Received": 5270,
+  "Due Amount": 0,
+  "Sales By": "BEDA"
+ },
+ {
+  "Invoice Number": "TTE/26/0177",
+  "Invoice Date": "18-10-2026",
+  "Customer Name": "CAR MAHALL",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "SUPER FOAM 10KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2180,
+  "Payment Received": 2180,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0176",
+  "Invoice Date": "18-10-2026",
+  "Customer Name": "MAHAVEER CAR CARE",
+  "Mobile No": "9438125803",
+  "Address": "UTTARA, Odisha",
+  "Item Name": "GUN",
+  "Qty": 1,
+  "Item Amount (with GST)": 5700,
+  "Payment Received": 6600,
+  "Due Amount": 0,
+  "Sales By": "BEDA"
+ },
+ {
+  "Invoice Number": "TTE/26/0176",
+  "Item Name": "MALE COUPLER",
+  "Qty": 1,
+  "Item Amount (with GST)": 900
+ },
+ {
+  "Invoice Number": "TTE/26/0175",
+  "Invoice Date": "17-10-2026",
+  "Customer Name": "BABA MANCHANTH",
+  "Mobile No": "8249267765",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 1,
+  "Item Amount (with GST)": 2500,
+  "Payment Received": 2500,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0174",
+  "Invoice Date": "17-10-2026",
+  "Customer Name": "MAA DAKHINA KALI",
+  "Address": "KALINGA NAGAR, Odisha",
+  "Item Name": "4 IN 1 DRESSER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2580,
+  "Payment Received": 2580,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0173",
+  "Invoice Date": "17-10-2026",
+  "Customer Name": "TARINI ENTERPRISE",
+  "Mobile No": "9348360126",
+  "Address": "BALESWAR, Odisha",
+  "Item Name": "VISTA DEGREASER 5L",
+  "Qty": 2,
+  "Item Amount (with GST)": 2620,
+  "Payment Received": 2620,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0172",
+  "Invoice Date": "17-10-2026",
+  "Customer Name": "MAHAVEER CAR CARE",
+  "Mobile No": "9438125803",
+  "Address": "UTTARA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 2600,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0171",
+  "Invoice Date": "17-10-2026",
+  "Customer Name": "PDL AUTO HUB",
+  "Mobile No": "7064606060",
+  "Email": "pdlautohub@gmail.com",
+  "Address": "KHORDHA, Odisha",
+  "Item Name": "SUPER FOAM 10KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 4100,
+  "Payment Received": 10400,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0171",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2500
+ },
+ {
+  "Invoice Number": "TTE/26/0171",
+  "Item Name": "PLC 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 3800
+ },
+ {
+  "Invoice Number": "TTE/26/0170",
+  "Invoice Date": "16-10-2026",
+  "Customer Name": "BISHNU DAS CAR WASH",
+  "Mobile No": "8249294518",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 20,
+  "Item Amount (with GST)": 24000,
+  "Payment Received": 24000,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0169",
+  "Invoice Date": "16-10-2026",
+  "Customer Name": "MAGIC SHINE CAR WASH",
+  "Address": "SUNDARPADA, Odisha",
+  "Item Name": "TOUCHLESS SHAMPOO 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1400,
+  "Payment Received": 2986,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0169",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300
+ },
+ {
+  "Invoice Number": "TTE/26/0169",
+  "Item Name": "SNOW FOAM 1L",
+  "Qty": 1,
+  "Item Amount (with GST)": 286
+ },
+ {
+  "Invoice Number": "TTE/26/0168",
+  "Invoice Date": "15-10-2026",
+  "Customer Name": "THE ULTIMATE SHINE",
+  "Mobile No": "7008960564",
+  "Email": "sekharnayak2828@gmail.com",
+  "Address": "GHATIKIA, Odisha",
+  "Item Name": "GLASS CLEANER 250ML",
+  "Qty": 1,
+  "Item Amount (with GST)": 190,
+  "Payment Received": 190,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0167",
+  "Invoice Date": "15-10-2026",
+  "Customer Name": "MAGNUM AUTO",
+  "Address": "PAHAL, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300,
+  "Payment Received": 2600,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0167",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300
+ },
+ {
+  "Invoice Number": "TTE/26/0166",
+  "Invoice Date": "15-10-2026",
+  "Customer Name": "DETAILING KING",
+  "Mobile No": "7978809199",
+  "Email": "khansaraphat867@gmail.com",
+  "Address": "KHORDHA, Odisha",
+  "Item Name": "4.5 KG CORRECTOR 3.0",
+  "Qty": 1,
+  "Item Amount (with GST)": 11070,
+  "Payment Received": 13776,
+  "Due Amount": 3995,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0166",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1223
+ },
+ {
+  "Invoice Number": "TTE/26/0166",
+  "Item Name": "PLC 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1927
+ },
+ {
+  "Invoice Number": "TTE/26/0166",
+  "Item Name": "DASHBOARD SHINER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1577
+ },
+ {
+  "Invoice Number": "TTE/26/0166",
+  "Item Name": "ILLUMINA 500GM",
+  "Qty": 1,
+  "Item Amount (with GST)": 1974
+ },
+ {
+  "Invoice Number": "TTE/26/0165",
+  "Invoice Date": "15-10-2026",
+  "Customer Name": "ND MOTOR",
+  "Address": "GHATIKIA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1280,
+  "Payment Received": 1280,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0164",
+  "Invoice Date": "14-10-2026",
+  "Customer Name": "RASHMI BABU",
+  "Address": "CUTTACK, Odisha",
+  "Item Name": "RUST CLEAN",
+  "Qty": 20,
+  "Item Amount (with GST)": 1300,
+  "Payment Received": 1300,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0163",
+  "Invoice Date": "14-10-2026",
+  "Customer Name": "RASHMI MOTOR",
+  "Mobile No": "7873124306",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "XTREAM CUT 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2027,
+  "Payment Received": 2967,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0163",
+  "Item Name": "SWIRL GLAZE 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 940
+ },
+ {
+  "Invoice Number": "TTE/26/0162",
+  "Invoice Date": "12-10-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEVIL BLOOD 3YEAR CERAMIC",
+  "Qty": 1,
+  "Item Amount (with GST)": 3531,
+  "Payment Received": 0,
+  "Due Amount": 3531
+ },
+ {
+  "Invoice Number": "TTE/26/0161",
+  "Invoice Date": "11-10-2026",
+  "Customer Name": "MM CAR WASH",
+  "Mobile No": "7008171061",
+  "Address": "KORAPUT",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 1,
+  "Item Amount (with GST)": 2500,
+  "Payment Received": 2500,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0160",
+  "Invoice Date": "11-10-2026",
+  "Customer Name": "GUGU AUTO CAZ SPA",
+  "Mobile No": "9078698917",
+  "Address": "TALCHER, Odisha",
+  "Item Name": "COLOUR FOAM BLUE 5KG",
+  "Qty": 4,
+  "Item Amount (with GST)": 5600,
+  "Payment Received": 14436,
+  "Due Amount": 0,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0160",
+  "Item Name": "COLOUR FOAM RED 5KG",
+  "Qty": 4,
+  "Item Amount (with GST)": 5600
+ },
+ {
+  "Invoice Number": "TTE/26/0160",
+  "Item Name": "SUPER WAX 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 3236
+ },
+ {
+  "Invoice Number": "TTE/26/0159",
+  "Invoice Date": "11-10-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "M1300 ROTARY POLISHER",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0159",
+  "Item Name": "M15 PRO DA POLISHER",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0159",
+  "Item Name": "HIGH PRO GREEN PAD 6INCH",
+  "Qty": 2
+ },
+ {
+  "Invoice Number": "TTE/26/0159",
+  "Item Name": "HIGH PRO BLUE PAD 6INCH",
+  "Qty": 2
+ },
+ {
+  "Invoice Number": "TTE/26/0159",
+  "Item Name": "DA BACKING PAD 6INCH",
+  "Qty": 2
+ },
+ {
+  "Invoice Number": "TTE/26/0159",
+  "Item Name": "CLAY BAR",
+  "Qty": 2
+ },
+ {
+  "Invoice Number": "TTE/26/0159",
+  "Item Name": "DETAILING BRUSH 3SET",
+  "Qty": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0158",
+  "Invoice Date": "10-10-2026",
+  "Customer Name": "MAHAVEER CAR CARE",
+  "Mobile No": "9438125803",
+  "Address": "UTTARA, Odisha",
+  "Item Name": "4 IN 1 DRESSER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2582,
+  "Payment Received": 2582,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0157",
+  "Invoice Date": "10-10-2026",
+  "Customer Name": "ANVI CAR CARE",
+  "Mobile No": "9438125803",
+  "Email": "pravansub123@gmail.com",
+  "Address": "SUNDRAPADA, Odisha",
+  "Item Name": "CRYSTAL CUT 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2525,
+  "Payment Received": 8660,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0157",
+  "Item Name": "CRYSTAL GLAZE 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2367
+ },
+ {
+  "Invoice Number": "TTE/26/0157",
+  "Item Name": "VISTA DEGREASER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1250
+ },
+ {
+  "Invoice Number": "TTE/26/0157",
+  "Item Name": "GENERAL PURPOSE CLEANER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1578
+ },
+ {
+  "Invoice Number": "TTE/26/0157",
+  "Item Name": "SWIRL GLAZE 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 940
+ },
+ {
+  "Invoice Number": "TTE/26/0156",
+  "Invoice Date": "10-10-2026",
+  "Customer Name": "SIGNATURE CAR SPA",
+  "Address": "SUNDRAPADA, Odisha",
+  "Item Name": "HEAVY CUT 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 832,
+  "Payment Received": 1840,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0156",
+  "Item Name": "SWIRL GLAZE 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1008
+ },
+ {
+  "Invoice Number": "TTE/26/0155",
+  "Invoice Date": "09-10-2026",
+  "Customer Name": "EXTREAM DETAILING",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300,
+  "Payment Received": 8525,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0155",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300
+ },
+ {
+  "Invoice Number": "TTE/26/0155",
+  "Item Name": "DASHBOARD SHINER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1700
+ },
+ {
+  "Invoice Number": "TTE/26/0155",
+  "Item Name": "UPHOSTORY 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1700
+ },
+ {
+  "Invoice Number": "TTE/26/0155",
+  "Item Name": "CRYSTAL CUT 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2525
+ },
+ {
+  "Invoice Number": "TTE/26/0154",
+  "Invoice Date": "09-10-2026",
+  "Customer Name": "GIRI CAR WASH",
+  "Address": "KEONJHAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 4,
+  "Item Amount (with GST)": 5000,
+  "Payment Received": 5000,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0153",
+  "Invoice Date": "07-10-2026",
+  "Customer Name": "SATTVA ENG. SERVICE",
+  "Mobile No": "6371815341",
+  "Email": "visheshgoswami983@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "SNOW FOAM 10L",
+  "Qty": 1,
+  "Item Amount (with GST)": 2090,
+  "Payment Received": 2090,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0152",
+  "Invoice Date": "07-10-2026",
+  "Customer Name": "MAA MAHALAXI",
+  "Address": "DAMANA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300,
+  "Payment Received": 1300,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0151",
+  "Invoice Date": "07-10-2026",
+  "Customer Name": "OMM MAA TARINI CAR WASH",
+  "Address": "DAMANA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 4,
+  "Item Amount (with GST)": 5000,
+  "Payment Received": 5850,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0151",
+  "Item Name": "WIND SHILED GLASS 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 850
+ },
+ {
+  "Invoice Number": "TTE/26/0150",
+  "Invoice Date": "07-10-2026",
+  "Customer Name": "K S AUTO",
+  "Address": "PATIA, Odisha",
+  "Item Name": "4 IN 1 DRESSER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1250,
+  "Payment Received": 7624,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0150",
+  "Item Name": "VISTA DEGREASER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 3000
+ },
+ {
+  "Invoice Number": "TTE/26/0150",
+  "Item Name": "HEAVY CUT 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 895
+ },
+ {
+  "Invoice Number": "TTE/26/0150",
+  "Item Name": "SWIRL GLAZE 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 940
+ },
+ {
+  "Invoice Number": "TTE/26/0150",
+  "Item Name": "GENERAL PURPOSE CLEANER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1539
+ },
+ {
+  "Invoice Number": "TTE/26/0149",
+  "Invoice Date": "07-10-2026",
+  "Customer Name": "VINTAGE VIBE",
+  "Mobile No": "7008713723",
+  "Email": "dilu986@gmail.com",
+  "Address": "SAILASHREE VIHAR",
+  "Item Name": "XTREAM CUT 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2026,
+  "Payment Received": 0,
+  "Due Amount": 7741,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0149",
+  "Item Name": "HEAVY CUT 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 895
+ },
+ {
+  "Invoice Number": "TTE/26/0149",
+  "Item Name": "SWIRL GLAZE 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 940
+ },
+ {
+  "Invoice Number": "TTE/26/0149",
+  "Item Name": "DA BACKING PAD 5INCH",
+  "Qty": 1,
+  "Item Amount (with GST)": 696
+ },
+ {
+  "Invoice Number": "TTE/26/0149",
+  "Item Name": "DA BACKING PAD 6INCH",
+  "Qty": 1,
+  "Item Amount (with GST)": 896
+ },
+ {
+  "Invoice Number": "TTE/26/0149",
+  "Item Name": "HIGHPRO BLUE PAD 5\"",
+  "Qty": 2,
+  "Item Amount (with GST)": 1628
+ },
+ {
+  "Invoice Number": "TTE/26/0149",
+  "Item Name": "ULTRA MICROFIBER BODY CLOTH ORANGE",
+  "Qty": 1,
+  "Item Amount (with GST)": 660
+ },
+ {
+  "Invoice Number": "TTE/26/0148",
+  "Invoice Date": "06-10-2026",
+  "Customer Name": "SAI WASHING POINT",
+  "Mobile No": "7008954442",
+  "Email": "pkparida.2017@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1400,
+  "Payment Received": 1400,
+  "Due Amount": 0,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0147",
+  "Invoice Date": "06-10-2026",
+  "Customer Name": "AMAN CAR FOAM WASH",
+  "Mobile No": "8984643526",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 1,
+  "Item Amount (with GST)": 2500,
+  "Payment Received": 5000,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0147",
+  "Item Name": "FASPOILER",
+  "Qty": 2,
+  "Item Amount (with GST)": 800
+ },
+ {
+  "Invoice Number": "TTE/26/0147",
+  "Item Name": "SUPER WAX 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1700
+ },
+ {
+  "Invoice Number": "TTE/26/0146",
+  "Invoice Date": "06-10-2026",
+  "Customer Name": "ANY CAR SERVICE 2.0",
+  "Mobile No": "9938136772",
+  "Address": "KESURA, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 1,
+  "Item Amount (with GST)": 2500,
+  "Payment Received": 2500,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0145",
+  "Invoice Date": "05-10-2026",
+  "Customer Name": "MM CAR WASH",
+  "Mobile No": "7008171061",
+  "Address": "KORAPUT",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 2600,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0144",
+  "Invoice Date": "05-10-2026",
+  "Customer Name": "COVID 19 CAR WASH",
+  "Mobile No": "7091266689",
+  "Email": "faiyazmd9040@gmail.com",
+  "Address": "MACHHA GANN, Jharkhand",
+  "Item Name": "SUPER FOAM 20KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 3980,
+  "Payment Received": 3980,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0143",
+  "Invoice Date": "05-10-2026",
+  "Customer Name": "PRIME CAR WASH",
+  "Mobile No": "9437605949",
+  "Email": "pramodkumarbisoyi1971@gmail.com",
+  "Address": "BERHMPUR, Odisha",
+  "Item Name": "FOAM BOTTEL",
+  "Qty": 2,
+  "Item Amount (with GST)": 12600,
+  "Payment Received": 17900,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0143",
+  "Item Name": "QUICK CONNCET GUN",
+  "Qty": 1,
+  "Item Amount (with GST)": 5300
+ },
+ {
+  "Invoice Number": "TTE/26/0142",
+  "Invoice Date": "05-10-2026",
+  "Customer Name": "DREAM CAR CARE",
+  "Mobile No": "9861252595",
+  "Email": "rjkumarbahadur79@gmail.com",
+  "Address": "BALESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 4,
+  "Item Amount (with GST)": 5200,
+  "Payment Received": 5200,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0141",
+  "Invoice Date": "03-10-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "PLC 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 3083,
+  "Payment Received": 0,
+  "Due Amount": 3083
+ },
+ {
+  "Invoice Number": "TTE/26/0140",
+  "Invoice Date": "03-10-2026",
+  "Customer Name": "BAIDA PRAKASH SAHOO",
+  "Address": "PALASUNI, Odisha",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300,
+  "Payment Received": 3200,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0140",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300
+ },
+ {
+  "Invoice Number": "TTE/26/0140",
+  "Item Name": "DETAILING BRUSH 3SET",
+  "Qty": 1,
+  "Item Amount (with GST)": 600
+ },
+ {
+  "Invoice Number": "TTE/26/0139",
+  "Invoice Date": "02-10-2026",
+  "Customer Name": "PRO SHINE CAR CARE",
+  "Mobile No": "7008287050",
+  "Email": "sranjankumar22@gmail.com",
+  "Address": "GHATIKIA, Odisha",
+  "Item Name": "CORRECTOR 3.0 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 3300,
+  "Payment Received": 3300,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0138",
+  "Invoice Date": "02-10-2026",
+  "Customer Name": "PDL AUTO HUB",
+  "Mobile No": "7064606060",
+  "Email": "pdlautohub@gmail.com",
+  "Address": "KHORDHA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 4600,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0138",
+  "Item Name": "PLC 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2000
+ },
+ {
+  "Invoice Number": "TTE/26/0137",
+  "Invoice Date": "30-09-2026",
+  "Customer Name": "BABULI PARIDA",
+  "Mobile No": "9777771338",
+  "Address": "JAJPUR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 2600,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0136",
+  "Invoice Date": "30-09-2026",
+  "Customer Name": "ULTRA SHINE CAR WASH",
+  "Mobile No": "9178295939",
+  "Email": "bikramkumbhar2016@gmail.com",
+  "Address": "SONEPUR, Odisha",
+  "Item Name": "SUPER FOAM 10KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2073,
+  "Payment Received": 5095,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0136",
+  "Item Name": "DASHBOARD SHINER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1682
+ },
+ {
+  "Invoice Number": "TTE/26/0136",
+  "Item Name": "SUPER DRYER CLOTH",
+  "Qty": 1,
+  "Item Amount (with GST)": 1340
+ },
+ {
+  "Invoice Number": "TTE/26/0135",
+  "Invoice Date": "30-09-2026",
+  "Customer Name": "R N WASHING ZONE",
+  "Mobile No": "6370228160",
+  "Address": "PATRAPADA, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 2,
+  "Item Amount (with GST)": 5018,
+  "Payment Received": 7723,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0135",
+  "Item Name": "PLC 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2055
+ },
+ {
+  "Invoice Number": "TTE/26/0135",
+  "Item Name": "FOAM BOTTEL",
+  "Qty": 1,
+  "Item Amount (with GST)": 650
+ },
+ {
+  "Invoice Number": "TTE/26/0134",
+  "Invoice Date": "30-09-2026",
+  "Customer Name": "DP MOTORS",
+  "Address": "PIURIBY PASS, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1400,
+  "Payment Received": 1400,
+  "Due Amount": 0,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0133",
+  "Invoice Date": "29-09-2026",
+  "Customer Name": "WASH N WAX",
+  "Mobile No": "9078605340",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 2980,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0133",
+  "Item Name": "DECAFLASH",
+  "Qty": 1,
+  "Item Amount (with GST)": 380
+ },
+ {
+  "Invoice Number": "TTE/26/0132",
+  "Invoice Date": "29-09-2026",
+  "Customer Name": "THE DETAILERS",
+  "Mobile No": "9938081539",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2450,
+  "Payment Received": 2450,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0131",
+  "Invoice Date": "29-09-2026",
+  "Customer Name": "RAJESH ROUT",
+  "Mobile No": "6372663064",
+  "Address": "CUTTACK, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 8,
+  "Item Amount (with GST)": 9200,
+  "Payment Received": 9200,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0130",
+  "Invoice Date": "29-09-2026",
+  "Customer Name": "RASHMI BABU",
+  "Address": "CUTTACK, Odisha",
+  "Item Name": "SNOW FOAM 1L",
+  "Qty": 1,
+  "Item Amount (with GST)": 250,
+  "Payment Received": 250,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0129",
+  "Invoice Date": "28-09-2026",
+  "Customer Name": "ANY CAR SERVICE 2.0",
+  "Mobile No": "9938136772",
+  "Address": "KESURA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300,
+  "Payment Received": 2160,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0129",
+  "Item Name": "CAR WASH SHAMPOO 5G",
+  "Qty": 1,
+  "Item Amount (with GST)": 860
+ },
+ {
+  "Invoice Number": "TTE/26/0128",
+  "Invoice Date": "28-09-2026",
+  "Customer Name": "SAMBIT AUTO (Ultraguard)",
+  "Mobile No": "9861139418",
+  "Email": "sambit.swain414@gmail.com",
+  "Address": "POKHARIPUT, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 1,
+  "Item Amount (with GST)": 2560,
+  "Payment Received": 5347,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0128",
+  "Item Name": "DA BACKING PAD 5INCH",
+  "Qty": 4,
+  "Item Amount (with GST)": 2787
+ },
+ {
+  "Invoice Number": "TTE/26/0127",
+  "Invoice Date": "26-09-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "PLC 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1541,
+  "Payment Received": 0,
+  "Due Amount": 2568,
+  "Sales By": "TDF"
+ },
+ {
+  "Invoice Number": "TTE/26/0127",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1027
+ },
+ {
+  "Invoice Number": "TTE/26/0126",
+  "Invoice Date": "14-08-2026",
+  "Customer Name": "AJAY SERVICE CENTER",
+  "Address": "KORAPUT",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 4,
+  "Item Amount (with GST)": 4400,
+  "Payment Received": 4400,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0125",
+  "Invoice Date": "25-09-2026",
+  "Customer Name": "SATTVA ENG. SERVICE",
+  "Mobile No": "6371815341",
+  "Email": "visheshgoswami983@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "MINI POLISHING SYSTEM",
+  "Qty": 2,
+  "Item Amount (with GST)": 7837,
+  "Due Amount": 15067,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0125",
+  "Item Name": "CRYSTAL CUT",
+  "Qty": 1,
+  "Item Amount (with GST)": 2323
+ },
+ {
+  "Invoice Number": "TTE/26/0125",
+  "Item Name": "CRYSTAL GLAZE",
+  "Qty": 1,
+  "Item Amount (with GST)": 2178
+ },
+ {
+  "Invoice Number": "TTE/26/0125",
+  "Item Name": "EXTREME CUT",
+  "Qty": 1,
+  "Item Amount (with GST)": 1865
+ },
+ {
+  "Invoice Number": "TTE/26/0125",
+  "Item Name": "SWIRL GLAZE",
+  "Qty": 1,
+  "Item Amount (with GST)": 864
+ },
+ {
+  "Invoice Number": "TTE/26/0124",
+  "Invoice Date": "25-09-2026",
+  "Customer Name": "GR8 CAR BAAZAR",
+  "Mobile No": "8838514277",
+  "Email": "ndas31831@gmail.com",
+  "Address": "PAHAL, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 8,
+  "Item Amount (with GST)": 11200,
+  "Payment Received": 0,
+  "Due Amount": 11200,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0123",
+  "Invoice Date": "25-09-2026",
+  "Customer Name": "VINTAGE VIBE",
+  "Mobile No": "7008713723",
+  "Email": "dilu986@gmail.com",
+  "Address": "SAILASHREE VIHAR",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2700,
+  "Payment Received": 7671,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0123",
+  "Item Name": "PLC 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2050
+ },
+ {
+  "Invoice Number": "TTE/26/0123",
+  "Item Name": "TIRE GLO 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1085
+ },
+ {
+  "Invoice Number": "TTE/26/0123",
+  "Item Name": "HIGH PRO GREEN PAD 6INCH",
+  "Qty": 2,
+  "Item Amount (with GST)": 1836
+ },
+ {
+  "Invoice Number": "TTE/26/0122",
+  "Invoice Date": "25-09-2026",
+  "Customer Name": "BABA MANCHANTH",
+  "Mobile No": "8249267765",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1400,
+  "Payment Received": 1400,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0121",
+  "Invoice Date": "25-09-2026",
+  "Customer Name": "ODISHA DETAILING EMPIRE",
+  "Mobile No": "9765500184",
+  "Email": "ranjansahoo710@gmail.com",
+  "Address": "Trisulia ,Barang, Cuttack",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2500,
+  "Payment Received": 5100,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0121",
+  "Item Name": "ALL PURPOSE CLEANER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 2600
+ },
+ {
+  "Invoice Number": "TTE/26/0120",
+  "Invoice Date": "24-09-2026",
+  "Customer Name": "CAR CARE ( SR Enterprises)",
+  "Mobile No": "9861322979",
+  "Address": "Jatani & Palashuni Bhubaneswar",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1250,
+  "Payment Received": 2080,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0120",
+  "Item Name": "WIND SHILED GLASS 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 830
+ },
+ {
+  "Invoice Number": "TTE/26/0119",
+  "Invoice Date": "24-09-2026",
+  "Customer Name": "NANOJ SERVICE CENTER",
+  "Mobile No": "9090924944",
+  "Email": "2naa03@gmail.com",
+  "Address": "SAMABL PUR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 3,
+  "Item Amount (with GST)": 4110,
+  "Payment Received": 16282,
+  "Due Amount": 0,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0119",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 3,
+  "Item Amount (with GST)": 3912
+ },
+ {
+  "Invoice Number": "TTE/26/0119",
+  "Item Name": "UPHOSTORY 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2055
+ },
+ {
+  "Invoice Number": "TTE/26/0119",
+  "Item Name": "PLC 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1766
+ },
+ {
+  "Invoice Number": "TTE/26/0119",
+  "Item Name": "FORYEAR YOUNG 2.0",
+  "Qty": 1,
+  "Item Amount (with GST)": 4439
+ },
+ {
+  "Invoice Number": "TTE/26/0118",
+  "Invoice Date": "24-09-2026",
+  "Customer Name": "TRINITY 3M",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "M1300 Rotary polish",
+  "Qty": 1,
+  "Item Amount (with GST)": 10900,
+  "Payment Received": 0,
+  "Due Amount": 10900,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0117",
+  "Invoice Date": "24-09-2026",
+  "Customer Name": "SHINE X PRO",
+  "Mobile No": "9556602691",
+  "Email": "snehasissamal2018@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300,
+  "Payment Received": 0,
+  "Due Amount": 1300,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0116",
+  "Invoice Date": "21-09-2026",
+  "Customer Name": "AUTO REFRESH",
+  "Mobile No": "7205000595",
+  "Email": "autorefreshjajpur@gmail.com",
+  "Address": "JAJPUR, Odisha",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 2600,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0115",
+  "Invoice Date": "21-09-2026",
+  "Customer Name": "NEXT LEVEL",
+  "Mobile No": "9439477166",
+  "Email": "nextlevelsindia@gmail.com",
+  "Address": "KHORDHA, Odisha",
+  "Item Name": "SPLENDID",
+  "Qty": 1,
+  "Item Amount (with GST)": 1411,
+  "Payment Received": 4483,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0115",
+  "Item Name": "ILLUMINA 500GM",
+  "Qty": 1,
+  "Item Amount (with GST)": 2097
+ },
+ {
+  "Invoice Number": "TTE/26/0115",
+  "Item Name": "ODRBACT",
+  "Qty": 3,
+  "Item Amount (with GST)": 975
+ },
+ {
+  "Invoice Number": "TTE/26/0114",
+  "Invoice Date": "21-09-2026",
+  "Customer Name": "PDL AUTO HUB",
+  "Mobile No": "7064606060",
+  "Email": "pdlautohub@gmail.com",
+  "Address": "KHORDHA, Odisha",
+  "Item Name": "SUPER FOAM 10KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 4100,
+  "Payment Received": 6200,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0114",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300
+ },
+ {
+  "Invoice Number": "TTE/26/0114",
+  "Item Name": "FASPOILER",
+  "Qty": 2,
+  "Item Amount (with GST)": 800
+ },
+ {
+  "Invoice Number": "TTE/26/0113",
+  "Invoice Date": "19-09-2026",
+  "Customer Name": "MM CAR WASH",
+  "Mobile No": "7008171061",
+  "Address": "KORAPUT",
+  "Item Name": "SUPER FOAM 10KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1987,
+  "Payment Received": 3489,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0113",
+  "Item Name": "100 Micron filter",
+  "Qty": 1,
+  "Item Amount (with GST)": 1500
+ },
+ {
+  "Invoice Number": "TTE/26/0113",
+  "Item Name": "WIND SHILED GLASS 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0113",
+  "Item Name": "TYRE GLAZE 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0112",
+  "Invoice Date": "19-09-2026",
+  "Customer Name": "ANNAPURNA MOTORS",
+  "Mobile No": "8338876881",
+  "Email": "satyaprakashsahoo555@gmail.com",
+  "Address": "KENDRAPADA, Odisha",
+  "Item Name": "TIRE GLO 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1085,
+  "Payment Received": 1837,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0112",
+  "Item Name": "IRON REMOVER",
+  "Qty": 1,
+  "Item Amount (with GST)": 752
+ },
+ {
+  "Invoice Number": "TTE/26/0111",
+  "Invoice Date": "19-09-2026",
+  "Customer Name": "DASH AUTOMOBILE",
+  "Mobile No": "8599034341",
+  "Address": "CUTTACK, Odisha",
+  "Item Name": "TIRE GLO 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1085,
+  "Payment Received": 2615,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0111",
+  "Item Name": "DETAILING BRUSH 3SET",
+  "Qty": 1,
+  "Item Amount (with GST)": 703
+ },
+ {
+  "Invoice Number": "TTE/26/0111",
+  "Item Name": "GLASS CLOTH 350GSM",
+  "Qty": 1,
+  "Item Amount (with GST)": 75
+ },
+ {
+  "Invoice Number": "TTE/26/0111",
+  "Item Name": "IRON REMOVER",
+  "Qty": 1,
+  "Item Amount (with GST)": 752
+ },
+ {
+  "Invoice Number": "TTE/26/0110",
+  "Invoice Date": "18-09-2026",
+  "Customer Name": "KALINGA COSTOM",
+  "Mobile No": "8895886630",
+  "Email": "biswajeet0013@gmail.com",
+  "Address": "KHORDHA, Odisha",
+  "Item Name": "PLC 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2000,
+  "Payment Received": 0,
+  "Due Amount": 7550,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0110",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1250
+ },
+ {
+  "Invoice Number": "TTE/26/0110",
+  "Item Name": "DASHBOARD SHINER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1700
+ },
+ {
+  "Invoice Number": "TTE/26/0110",
+  "Item Name": "WIND SHILED GLASS 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 890
+ },
+ {
+  "Invoice Number": "TTE/26/0110",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1330
+ },
+ {
+  "Invoice Number": "TTE/26/0110",
+  "Item Name": "TYRE BRUSH",
+  "Qty": 1,
+  "Item Amount (with GST)": 380
+ },
+ {
+  "Invoice Number": "TTE/26/0109",
+  "Invoice Date": "16-09-2026",
+  "Customer Name": "HEMANTA BHOI",
+  "Mobile No": "7735047207",
+  "Address": "SAMABL PUR, Odisha",
+  "Item Name": "20KG SUPER FOAM",
+  "Qty": 1,
+  "Item Amount (with GST)": 3979,
+  "Payment Received": 4844,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0109",
+  "Item Name": "4019900025 GUN REPAIR KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 865
+ },
+ {
+  "Invoice Number": "TTE/26/0108",
+  "Invoice Date": "16-09-2026",
+  "Customer Name": "ANVI CAR CARE",
+  "Mobile No": "9438125803",
+  "Email": "pravansub123@gmail.com",
+  "Address": "SUNDRAPADA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2500,
+  "Payment Received": 0,
+  "Due Amount": 2500,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0107",
+  "Invoice Date": "16-09-2026",
+  "Customer Name": "MAA ALAMCHANDI",
+  "Mobile No": "7788888985",
+  "Address": "PURI, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300,
+  "Payment Received": 1650,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0107",
+  "Item Name": "TYRE GLAZE 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 350
+ },
+ {
+  "Invoice Number": "TTE/26/0106",
+  "Invoice Date": "15-09-2026",
+  "Customer Name": "CHANDAN SERVICE CENTER",
+  "Mobile No": "9853240256",
+  "Email": "chandan88ind@gmail.com",
+  "Address": "ANGUL, Odisha",
+  "Item Name": "1321190 BEARING",
+  "Qty": 1,
+  "Item Amount (with GST)": 1002,
+  "Payment Received": 1000,
+  "Due Amount": 1502,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0106",
+  "Item Name": "SERVICE CHARGES",
+  "Qty": 1,
+  "Item Amount (with GST)": 1500
+ },
+ {
+  "Invoice Number": "TTE/26/0105",
+  "Invoice Date": "14-09-2026",
+  "Customer Name": "DETAILING KING",
+  "Mobile No": "7978809199",
+  "Email": "khansaraphat867@gmail.com",
+  "Address": "KHORDHA, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 2,
+  "Item Amount (with GST)": 5017,
+  "Payment Received": 10000,
+  "Due Amount": 4267,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0105",
+  "Item Name": "SUPER FOAM 10KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 4146
+ },
+ {
+  "Invoice Number": "TTE/26/0105",
+  "Item Name": "UPHOSTORY 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1765
+ },
+ {
+  "Invoice Number": "TTE/26/0105",
+  "Item Name": "DASHBOARD SHINER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1683
+ },
+ {
+  "Invoice Number": "TTE/26/0105",
+  "Item Name": "DECAFLASH",
+  "Qty": 4,
+  "Item Amount (with GST)": 1656
+ },
+ {
+  "Invoice Number": "TTE/26/0104",
+  "Invoice Date": "13-09-2026",
+  "Customer Name": "DIAMOND CAR CARE",
+  "Mobile No": "9937222847",
+  "Email": "chopra.prem1989@gmail.com",
+  "Address": "BADAGARH, Odisha",
+  "Item Name": "FOAM BOTTEL",
+  "Qty": 1,
+  "Item Amount (with GST)": 6500,
+  "Payment Received": 8300,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0104",
+  "Item Name": "SHORT LANCE",
+  "Qty": 1,
+  "Item Amount (with GST)": 1800
+ },
+ {
+  "Invoice Number": "TTE/26/0103",
+  "Invoice Date": "12-09-2026",
+  "Customer Name": "GUGU AUTO CAZ SPA",
+  "Mobile No": "9078698917",
+  "Address": "TALCHER, Odisha",
+  "Item Name": "1321190 BEARING",
+  "Qty": 1,
+  "Item Amount (with GST)": 973,
+  "Payment Received": 10117,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0103",
+  "Item Name": "42468 OIL SEAL KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 829
+ },
+ {
+  "Invoice Number": "TTE/26/0103",
+  "Item Name": "42470 REPAIR KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 485
+ },
+ {
+  "Invoice Number": "TTE/26/0103",
+  "Item Name": "43017 GAS KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 1097
+ },
+ {
+  "Invoice Number": "TTE/26/0103",
+  "Item Name": "2260070 PISTON HEAD",
+  "Qty": 1,
+  "Item Amount (with GST)": 1400
+ },
+ {
+  "Invoice Number": "TTE/26/0103",
+  "Item Name": "2864 VALVE KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 1658
+ },
+ {
+  "Invoice Number": "TTE/26/0103",
+  "Item Name": "2760410 SPRING",
+  "Qty": 2,
+  "Item Amount (with GST)": 604
+ },
+ {
+  "Invoice Number": "TTE/26/0103",
+  "Item Name": "2760200 SPRING",
+  "Qty": 1,
+  "Item Amount (with GST)": 71
+ },
+ {
+  "Invoice Number": "TTE/26/0103",
+  "Item Name": "SERVICE CHARGES",
+  "Qty": 1,
+  "Item Amount (with GST)": 3000
+ },
+ {
+  "Invoice Number": "TTE/26/0102",
+  "Invoice Date": "11-09-2026",
+  "Customer Name": "SHINE X PRO",
+  "Mobile No": "9556602691",
+  "Email": "snehasissamal2018@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300,
+  "Payment Received": 0,
+  "Due Amount": 1300,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0101",
+  "Invoice Date": "11-09-2026",
+  "Customer Name": "ASIF ALI AHAMED",
+  "Mobile No": "7667853858",
+  "Email": "aisfahmad3172@gmail.com",
+  "Address": "BALESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300,
+  "Payment Received": 1300,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0100",
+  "Invoice Date": "10-09-2026",
+  "Customer Name": "DIAMOND CAR CARE",
+  "Mobile No": "9937222847",
+  "Email": "chopra.prem1989@gmail.com",
+  "Address": "BADAGARH, Odisha",
+  "Item Name": "TIRE GLO 5L",
+  "Qty": 4,
+  "Item Amount (with GST)": 4600,
+  "Payment Received": 0,
+  "Due Amount": 4600,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0099",
+  "Invoice Date": "10-09-2026",
+  "Customer Name": "SRINIBAS BERIHA",
+  "Mobile No": "9658344684",
+  "Email": "sinbas.001@gmail.com",
+  "Address": "SONEPUR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1304,
+  "Payment Received": 6384,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0099",
+  "Item Name": "SUPER WAX 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1727
+ },
+ {
+  "Invoice Number": "TTE/26/0099",
+  "Item Name": "SUPER FOAM 10KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2073
+ },
+ {
+  "Invoice Number": "TTE/26/0099",
+  "Item Name": "SNOW FOAM 1L",
+  "Qty": 5,
+  "Item Amount (with GST)": 1280
+ },
+ {
+  "Invoice Number": "TTE/26/0098",
+  "Invoice Date": "10-09-2026",
+  "Customer Name": "SHREEKHETRA AUTOMOTIVE",
+  "Mobile No": "7978022657",
+  "Address": "PAHAL, Odisha",
+  "Item Name": "VR3B UNLOADER",
+  "Qty": 1,
+  "Item Amount (with GST)": 17226,
+  "Payment Received": 0,
+  "Due Amount": 35065,
+  "Sales By": "DIPAK KUMAR ROUT OEM"
+ },
+ {
+  "Invoice Number": "TTE/26/0098",
+  "Item Name": "51293 VALAVE",
+  "Qty": 1,
+  "Item Amount (with GST)": 2735
+ },
+ {
+  "Invoice Number": "TTE/26/0098",
+  "Item Name": "2864 VALVE KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 1613
+ },
+ {
+  "Invoice Number": "TTE/26/0098",
+  "Item Name": "1857 WATER SEAL KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 4809
+ },
+ {
+  "Invoice Number": "TTE/26/0098",
+  "Item Name": "10 MICRON FILTER",
+  "Qty": 2,
+  "Item Amount (with GST)": 5682
+ },
+ {
+  "Invoice Number": "TTE/26/0098",
+  "Item Name": "SERVICE CHARGES",
+  "Qty": 1,
+  "Item Amount (with GST)": 3000
+ },
+ {
+  "Invoice Number": "TTE/26/0097",
+  "Invoice Date": "09-09-2026",
+  "Customer Name": "MAHADEV AUTO",
+  "Mobile No": "8249628496",
+  "Email": "rayprabinkumar@gmail.com",
+  "Address": "BHADRAK, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 1,
+  "Item Amount (with GST)": 2500,
+  "Payment Received": 2500,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0096",
+  "Invoice Date": "09-09-2026",
+  "Customer Name": "SAI WASHING POINT",
+  "Mobile No": "7008954442",
+  "Email": "pkparida.2017@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "4IN1 DRESSER",
+  "Qty": 1,
+  "Item Amount (with GST)": 3000,
+  "Payment Received": 3400,
+  "Due Amount": 40,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0096",
+  "Item Name": "FASPOILER",
+  "Qty": 1,
+  "Item Amount (with GST)": 440
+ },
+ {
+  "Invoice Number": "TTE/26/0095",
+  "Invoice Date": "09-09-2026",
+  "Customer Name": "DREAM CAR CARE",
+  "Mobile No": "9861252595",
+  "Email": "rjkumarbahadur79@gmail.com",
+  "Address": "BALESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1304,
+  "Payment Received": 2825,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0095",
+  "Item Name": "SPARY BOTTEL 500ML",
+  "Qty": 6,
+  "Item Amount (with GST)": 1521
+ },
+ {
+  "Invoice Number": "TTE/26/0094",
+  "Invoice Date": "07-09-2026",
+  "Customer Name": "MAHABAHU CAR WASH",
+  "Mobile No": "9337680849",
+  "Email": "prasant.saismita@gmail.com",
+  "Address": "PIPILI, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1250,
+  "Payment Received": 1250,
+  "Due Amount": 0,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0093",
+  "Invoice Date": "07-09-2026",
+  "Customer Name": "ALAM",
+  "Mobile No": "9583954986",
+  "Address": "BHADRAK, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 1,
+  "Item Amount (with GST)": 2509,
+  "Payment Received": 6900,
+  "Due Amount": 43,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0093",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1304
+ },
+ {
+  "Invoice Number": "TTE/26/0093",
+  "Item Name": "4IN1 DRESSER",
+  "Qty": 1,
+  "Item Amount (with GST)": 3130
+ },
+ {
+  "Invoice Number": "TTE/26/0092",
+  "Invoice Date": "05-09-2026",
+  "Customer Name": "SAI WASHING POINT",
+  "Mobile No": "7008954442",
+  "Email": "pkparida.2017@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1400,
+  "Payment Received": 2200,
+  "Due Amount": 28,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0092",
+  "Item Name": "DECAFLASH",
+  "Qty": 2,
+  "Item Amount (with GST)": 828
+ },
+ {
+  "Invoice Number": "TTE/26/0091",
+  "Invoice Date": "04-09-2026",
+  "Customer Name": "ULTRA SHINE CAR WASH",
+  "Mobile No": "9178295939",
+  "Email": "bikramkumbhar2016@gmail.com",
+  "Address": "SONEPUR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1350,
+  "Payment Received": 0,
+  "Due Amount": 4280,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0091",
+  "Item Name": "VISTA DEGREASER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1250
+ },
+ {
+  "Invoice Number": "TTE/26/0091",
+  "Item Name": "SNOW FOAM 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1280
+ },
+ {
+  "Invoice Number": "TTE/26/0091",
+  "Item Name": "GLASS CLOTH 350GSM",
+  "Qty": 5,
+  "Item Amount (with GST)": 400
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Invoice Date": "04-09-2026",
+  "Customer Name": "URBAN SPARY",
+  "Address": "SAMABLPUR, Odisha",
+  "Item Name": "M21 PRO POLISHER",
+  "Qty": 1,
+  "Item Amount (with GST)": 19938,
+  "Payment Received": 47000,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "HIGH PRO GREEN PAD 6INCH",
+  "Qty": 2,
+  "Item Amount (with GST)": 2040
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "LAKE COUNTRY ORANGE 6INCH",
+  "Qty": 2,
+  "Item Amount (with GST)": 1898
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "LAKE COUNTRY BLACK 6INCH",
+  "Qty": 2,
+  "Item Amount (with GST)": 1848
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "HEADLIGHT KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 1769
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "REGENAR VIEW COMPOUND",
+  "Qty": 1,
+  "Item Amount (with GST)": 1177
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "SNOW FOAM 5L",
+  "Qty": 2,
+  "Item Amount (with GST)": 3022
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "ALL PURPOSE CLEANER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 3326
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "4IN1 DRESSER",
+  "Qty": 1,
+  "Item Amount (with GST)": 3695
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "SWIRL GLAZE 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1211
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "XTREAM CUT 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2500
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "CLAY BAR",
+  "Qty": 1,
+  "Item Amount (with GST)": 605
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "DETAILING BRUSH 3SET",
+  "Qty": 1,
+  "Item Amount (with GST)": 781
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "GUANTO DOUBLE FACE",
+  "Qty": 2,
+  "Item Amount (with GST)": 1219
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "SPARY BOTTEL 500ML",
+  "Qty": 4,
+  "Item Amount (with GST)": 1197
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "PAD CONDITION BRUSH",
+  "Qty": 1,
+  "Item Amount (with GST)": 436
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "GLASS CLOTH 350GSM",
+  "Qty": 4,
+  "Item Amount (with GST)": 336
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "WIND SHILED GLASS 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0090",
+  "Item Name": "SUPER WAX 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1
+ },
+ {
+  "Invoice Number": "TTE/26/0089",
+  "Invoice Date": "04-09-2026",
+  "Customer Name": "COVID 19 CAR WASH",
+  "Mobile No": "7091266689",
+  "Email": "faiyazmd9040@gmail.com",
+  "Address": "MACHHA GANN, Jharkhand",
+  "Item Name": "FEMALE COUPLER",
+  "Qty": 1,
+  "Item Amount (with GST)": 1920,
+  "Payment Received": 3220,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0089",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300
+ },
+ {
+  "Invoice Number": "TTE/26/0088",
+  "Invoice Date": "04-09-2026",
+  "Customer Name": "SATTVA ENG. SERVICE",
+  "Mobile No": "6371815341",
+  "Email": "visheshgoswami983@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "SNOW FOAM 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1083,
+  "Payment Received": 3355,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0088",
+  "Item Name": "4IN1 DRESSER",
+  "Qty": 1,
+  "Item Amount (with GST)": 2272
+ },
+ {
+  "Invoice Number": "TTE/26/0087",
+  "Invoice Date": "04-09-2026",
+  "Customer Name": "BABA MANCHANTH",
+  "Mobile No": "8249267765",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2800,
+  "Payment Received": 2800,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0086",
+  "Invoice Date": "04-09-2026",
+  "Customer Name": "DETAILING KING",
+  "Mobile No": "7978809199",
+  "Email": "khansaraphat867@gmail.com",
+  "Address": "KHORDHA, Odisha",
+  "Item Name": "PLC 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1957,
+  "Payment Received": 0,
+  "Due Amount": 1957,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0085",
+  "Invoice Date": "02-09-2026",
+  "Customer Name": "CAR GLISTEN",
+  "Mobile No": "7873784519",
+  "Email": "vrtirthankar79@gmail.com",
+  "Address": "PATIA, Odisha",
+  "Item Name": "QUICK CONNCET GUN",
+  "Qty": 1,
+  "Item Amount (with GST)": 5500,
+  "Payment Received": 5500,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0084",
+  "Invoice Date": "01-09-2026",
+  "Customer Name": "WASH N WAX",
+  "Mobile No": "9078605340",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "4IN1 DRESSER",
+  "Qty": 1,
+  "Item Amount (with GST)": 3130,
+  "Payment Received": 5947,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0084",
+  "Item Name": "ALL PURPOSE CLEANER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 2817
+ },
+ {
+  "Invoice Number": "TTE/26/0083",
+  "Invoice Date": "31-08-2026",
+  "Customer Name": "RIDE REVIVE",
+  "Mobile No": "9090888899",
+  "Address": "PAHAL, Odisha",
+  "Item Name": "4IN1 DRESSER",
+  "Qty": 1,
+  "Item Amount (with GST)": 3130,
+  "Payment Received": 0,
+  "Due Amount": 3130,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0082",
+  "Invoice Date": "31-08-2026",
+  "Customer Name": "ELUXX CAR CARE (EUROPA AUTO SPA)",
+  "Mobile No": "9437133737",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "PLC 5KG",
+  "Qty": 4,
+  "Item Amount (with GST)": 7840,
+  "Payment Received": 0,
+  "Due Amount": 12778,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0082",
+  "Item Name": "DESCLAR 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2398
+ },
+ {
+  "Invoice Number": "TTE/26/0082",
+  "Item Name": "SERLOCK 2L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1220
+ },
+ {
+  "Invoice Number": "TTE/26/0082",
+  "Item Name": "PREMIUM CLOTH",
+  "Qty": 2,
+  "Item Amount (with GST)": 1320
+ },
+ {
+  "Invoice Number": "TTE/26/0081",
+  "Invoice Date": "31-08-2026",
+  "Customer Name": "WASH N WAX",
+  "Mobile No": "9078605340",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1304,
+  "Payment Received": 3589,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0081",
+  "Item Name": "DESCLAR 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2285
+ },
+ {
+  "Invoice Number": "TTE/26/0080",
+  "Invoice Date": "31-08-2026",
+  "Customer Name": "RADHA KRISHNA SERVICE CENTER",
+  "Mobile No": "8249803470",
+  "Address": "JAMUKOLI, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1350,
+  "Payment Received": 0,
+  "Due Amount": 1730,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0080",
+  "Item Name": "TYRE BRUSH",
+  "Qty": 1,
+  "Item Amount (with GST)": 380
+ },
+ {
+  "Invoice Number": "TTE/26/0079",
+  "Invoice Date": "31-08-2026",
+  "Customer Name": "LAXMI CAR WASH",
+  "Address": "SUNDRAPADA, Odisha",
+  "Item Name": "1KG WIND SHILED GLASS",
+  "Qty": 1,
+  "Item Amount (with GST)": 209,
+  "Payment Received": 0,
+  "Due Amount": 1659,
+  "Sales By": "PARWEZ KHAN"
+ },
+ {
+  "Invoice Number": "TTE/26/0079",
+  "Item Name": "1KG SUPER WAX",
+  "Qty": 1,
+  "Item Amount (with GST)": 380
+ },
+ {
+  "Invoice Number": "TTE/26/0079",
+  "Item Name": "1KG TYRE GLAZE",
+  "Qty": 1,
+  "Item Amount (with GST)": 350
+ },
+ {
+  "Invoice Number": "TTE/26/0079",
+  "Item Name": "BODY CLOTH 350GSM",
+  "Qty": 4,
+  "Item Amount (with GST)": 360
+ },
+ {
+  "Invoice Number": "TTE/26/0079",
+  "Item Name": "GLASS CLOTH 350GSM",
+  "Qty": 4,
+  "Item Amount (with GST)": 360
+ },
+ {
+  "Invoice Number": "TTE/26/0078",
+  "Invoice Date": "31-08-2026",
+  "Customer Name": "MAHADEV AUTO",
+  "Mobile No": "8249628496",
+  "Email": "rayprabinkumar@gmail.com",
+  "Address": "BHADRAK, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 2,
+  "Item Amount (with GST)": 5000,
+  "Payment Received": 5000,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0077",
+  "Invoice Date": "29-08-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "CRYSTAL CUT 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2568,
+  "Payment Received": 0,
+  "Due Amount": 8231
+ },
+ {
+  "Invoice Number": "TTE/26/0077",
+  "Item Name": "CRYSTAL GLAZE 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2400
+ },
+ {
+  "Invoice Number": "TTE/26/0077",
+  "Item Name": "4 IN 1 DRESSER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2889
+ },
+ {
+  "Invoice Number": "TTE/26/0077",
+  "Item Name": "DIMANDPLAST",
+  "Qty": 1,
+  "Item Amount (with GST)": 374
+ },
+ {
+  "Invoice Number": "TTE/26/0076",
+  "Invoice Date": "28-08-2026",
+  "Customer Name": "RANJIT KUMAR PARIDA",
+  "Mobile No": "9668080628",
+  "Email": "ranjitkumarparida963@gmail.com",
+  "Address": "ATHAGARH, Odisha",
+  "Item Name": "42469 WATER SEAL KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 2356,
+  "Payment Received": 9464,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0076",
+  "Item Name": "42468 OIL SEAL KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 808
+ },
+ {
+  "Invoice Number": "TTE/26/0076",
+  "Item Name": "2186 VALVE KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 1613
+ },
+ {
+  "Invoice Number": "TTE/26/0076",
+  "Item Name": "2812 MINIMATIC",
+  "Qty": 1,
+  "Item Amount (with GST)": 559
+ },
+ {
+  "Invoice Number": "TTE/26/0076",
+  "Item Name": "CONNECTING ROD",
+  "Qty": 3,
+  "Item Amount (with GST)": 2128
+ },
+ {
+  "Invoice Number": "TTE/26/0076",
+  "Item Name": "SERVICE CHARGES",
+  "Qty": 1,
+  "Item Amount (with GST)": 2000
+ },
+ {
+  "Invoice Number": "TTE/26/0075",
+  "Invoice Date": "27-08-2026",
+  "Customer Name": "TRINITY 3M",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "HIGH PRO GREEN PAD 6INCH",
+  "Qty": 7,
+  "Item Amount (with GST)": 6426,
+  "Payment Received": 0,
+  "Due Amount": 6426,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0074",
+  "Invoice Date": "26-08-2026",
+  "Customer Name": "SAMBIT AUTO (Ultraguard)",
+  "Mobile No": "9861139418",
+  "Email": "sambit.swain414@gmail.com",
+  "Address": "POKHARIPUT, Odisha",
+  "Item Name": "2816 VALV KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 1367,
+  "Payment Received": 5761,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0074",
+  "Item Name": "2760410 SPRING",
+  "Qty": 1,
+  "Item Amount (with GST)": 249
+ },
+ {
+  "Invoice Number": "TTE/26/0074",
+  "Item Name": "4019900025 REPAIR KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 733
+ },
+ {
+  "Invoice Number": "TTE/26/0074",
+  "Item Name": "CARBORN BRUSH 38",
+  "Qty": 4,
+  "Item Amount (with GST)": 1912
+ },
+ {
+  "Invoice Number": "TTE/26/0074",
+  "Item Name": "SERVICE CHARGES",
+  "Qty": 1,
+  "Item Amount (with GST)": 1500
+ },
+ {
+  "Invoice Number": "TTE/26/0073",
+  "Invoice Date": "26-08-2026",
+  "Customer Name": "THE ULTIMATE SHINE",
+  "Mobile No": "7008960564",
+  "Email": "sekharnayak2828@gmail.com",
+  "Address": "GHATIKIA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1304,
+  "Payment Received": 0,
+  "Due Amount": 4339,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0073",
+  "Item Name": "ALL PURPOSE CLEANER 5L",
+  "Qty": 1,
+  "Item Amount (with GST)": 3035
+ },
+ {
+  "Invoice Number": "TTE/26/0072",
+  "Invoice Date": "22-08-2026",
+  "Customer Name": "PRIME CAR WASH",
+  "Mobile No": "9437605949",
+  "Email": "pramodkumarbisoyi1971@gmail.com",
+  "Address": "BERHMPUR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 4,
+  "Item Amount (with GST)": 5216,
+  "Payment Received": 6956,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0072",
+  "Item Name": "SHORT LANCE",
+  "Qty": 1,
+  "Item Amount (with GST)": 1740
+ },
+ {
+  "Invoice Number": "TTE/26/0071",
+  "Invoice Date": "21-08-2026",
+  "Customer Name": "SRINIBAS BERIHA",
+  "Mobile No": "9658344684",
+  "Email": "sinbas.001@gmail.com",
+  "Address": "SONEPUR, Odisha",
+  "Item Name": "SUPER FOAM 10KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2100,
+  "Payment Received": 2925,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0071",
+  "Item Name": "WIND SHILED GLASS 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 825
+ },
+ {
+  "Invoice Number": "TTE/26/0070",
+  "Invoice Date": "21-08-2026",
+  "Customer Name": "HEMANTA BHOI",
+  "Mobile No": "7735047207",
+  "Address": "SAMABL PUR, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 2,
+  "Item Amount (with GST)": 5000,
+  "Payment Received": 5000,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0069",
+  "Invoice Date": "21-08-2026",
+  "Customer Name": "KCM CAR SPA",
+  "Mobile No": "8804121237",
+  "Address": "LAXMISAGAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2700,
+  "Payment Received": 4800,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0069",
+  "Item Name": "ILLUMINA 500GM",
+  "Qty": 1,
+  "Item Amount (with GST)": 2100
+ },
+ {
+  "Invoice Number": "TTE/26/0068",
+  "Invoice Date": "21-08-2026",
+  "Customer Name": "GR8 CAR BAAZAR",
+  "Mobile No": "8838514277",
+  "Email": "ndas31831@gmail.com",
+  "Address": "PAHAL, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 4,
+  "Item Amount (with GST)": 5400,
+  "Payment Received": 5400,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0067",
+  "Invoice Date": "18-08-2026",
+  "Customer Name": "SAMBIT AUTO (Ultraguard)",
+  "Mobile No": "9861139418",
+  "Email": "sambit.swain414@gmail.com",
+  "Address": "POKHARIPUT, Odisha",
+  "Item Name": "HIGH PRO GREEN PAD 5INCH",
+  "Qty": 5,
+  "Item Amount (with GST)": 3831,
+  "Payment Received": 0,
+  "Due Amount": 6131,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0067",
+  "Item Name": "HIGHPRO BLUE PAD 5\"",
+  "Qty": 3,
+  "Item Amount (with GST)": 2300
+ },
+ {
+  "Invoice Number": "TTE/26/0066",
+  "Invoice Date": "18-08-2026",
+  "Customer Name": "R N WASHING ZONE",
+  "Mobile No": "6370228160",
+  "Address": "PATRAPADA, Odisha",
+  "Item Name": "10KG DEGREASER",
+  "Qty": 2,
+  "Item Amount (with GST)": 5018,
+  "Payment Received": 0,
+  "Due Amount": 5018,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0065",
+  "Invoice Date": "18-08-2026",
+  "Customer Name": "RAJESH ROUT",
+  "Mobile No": "6372663064",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 20,
+  "Item Amount (with GST)": 25000,
+  "Payment Received": 25000,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0064",
+  "Invoice Date": "18-08-2026",
+  "Customer Name": "THE NEEDS",
+  "Mobile No": "7205766613",
+  "Email": "sahoosatyaprakash39@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "2505 ORING",
+  "Qty": 1,
+  "Item Amount (with GST)": 516,
+  "Payment Received": 0,
+  "Due Amount": 516,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0063",
+  "Invoice Date": "18-08-2026",
+  "Customer Name": "CARVA",
+  "Mobile No": "8847887141",
+  "Email": "pandasoumya366@gmail.com",
+  "Address": "GHATIKIA, Odisha",
+  "Item Name": "42171 WATER SEAL KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 3950,
+  "Payment Received": 5813,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0063",
+  "Item Name": "2873 OIL SEAL KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 1863
+ },
+ {
+  "Invoice Number": "TTE/26/0062",
+  "Invoice Date": "17-08-2026",
+  "Customer Name": "AUTO REFRESH",
+  "Mobile No": "7205000595",
+  "Email": "autorefreshjajpur@gmail.com",
+  "Address": "JAJPUR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300,
+  "Payment Received": 5177,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0062",
+  "Item Name": "FEMALE COUPLER",
+  "Qty": 1,
+  "Item Amount (with GST)": 1920
+ },
+ {
+  "Invoice Number": "TTE/26/0062",
+  "Item Name": "MALE COUPLER",
+  "Qty": 1,
+  "Item Amount (with GST)": 1009
+ },
+ {
+  "Invoice Number": "TTE/26/0062",
+  "Item Name": "JALI FOAM",
+  "Qty": 1,
+  "Item Amount (with GST)": 948
+ },
+ {
+  "Invoice Number": "TTE/26/0061",
+  "Invoice Date": "17-08-2026",
+  "Customer Name": "SHINE X PRO",
+  "Mobile No": "9556602691",
+  "Email": "snehasissamal2018@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 1400,
+  "Due Amount": 1200,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0060",
+  "Invoice Date": "15-08-2026",
+  "Customer Name": "SRABANA KUMAR PATRA",
+  "Mobile No": "9937927977",
+  "Email": "patrasrawan@gmail.com",
+  "Address": "JAGATSINGHPUR, Odisha",
+  "Item Name": "SUPER FOAM 10KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1958,
+  "Payment Received": 8419,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0060",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1231
+ },
+ {
+  "Invoice Number": "TTE/26/0060",
+  "Item Name": "SUPER WAX 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1631
+ },
+ {
+  "Invoice Number": "TTE/26/0060",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1231
+ },
+ {
+  "Invoice Number": "TTE/26/0060",
+  "Item Name": "DASHBOARD SHINER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 2368
+ },
+ {
+  "Invoice Number": "TTE/26/0059",
+  "Invoice Date": "14-08-2026",
+  "Customer Name": "SAI AUTOMATES",
+  "Mobile No": "9583707417",
+  "Address": "PAHAL, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 4,
+  "Item Amount (with GST)": 5216,
+  "Payment Received": 0,
+  "Due Amount": 5216
+ },
+ {
+  "Invoice Number": "TTE/26/0058",
+  "Invoice Date": "14-08-2026",
+  "Customer Name": "CHANDAN SERVICE CENTER",
+  "Mobile No": "9853240256",
+  "Email": "chandan88ind@gmail.com",
+  "Address": "ANGUL, Odisha",
+  "Item Name": "42469 WATER SEAL KIT",
+  "Qty": 2,
+  "Item Amount (with GST)": 4713,
+  "Payment Received": 57267,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0058",
+  "Item Name": "42468 OIL SEAL KIT",
+  "Qty": 2,
+  "Item Amount (with GST)": 1614
+ },
+ {
+  "Invoice Number": "TTE/26/0058",
+  "Item Name": "2186 VALVE KIT",
+  "Qty": 3,
+  "Item Amount (with GST)": 4839
+ },
+ {
+  "Invoice Number": "TTE/26/0058",
+  "Item Name": "2760410 SPRING",
+  "Qty": 7,
+  "Item Amount (with GST)": 2057
+ },
+ {
+  "Invoice Number": "TTE/26/0058",
+  "Item Name": "2760200 ORING",
+  "Qty": 4,
+  "Item Amount (with GST)": 279
+ },
+ {
+  "Invoice Number": "TTE/26/0058",
+  "Item Name": "2812 KIT MINIMATIC",
+  "Qty": 1,
+  "Item Amount (with GST)": 558
+ },
+ {
+  "Invoice Number": "TTE/26/0058",
+  "Item Name": "2864 VALVE KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 1613
+ },
+ {
+  "Invoice Number": "TTE/26/0058",
+  "Item Name": "42470 ORING KIT",
+  "Qty": 2,
+  "Item Amount (with GST)": 944
+ },
+ {
+  "Invoice Number": "TTE/26/0058",
+  "Item Name": "51293 SPRING",
+  "Qty": 1,
+  "Item Amount (with GST)": 2735
+ },
+ {
+  "Invoice Number": "TTE/26/0058",
+  "Item Name": "800410 SCREW",
+  "Qty": 16,
+  "Item Amount (with GST)": 453
+ },
+ {
+  "Invoice Number": "TTE/26/0058",
+  "Item Name": "24669 UNLOADER",
+  "Qty": 2,
+  "Item Amount (with GST)": 21000
+ },
+ {
+  "Invoice Number": "TTE/26/0058",
+  "Item Name": "2760131 SPRING",
+  "Qty": 4,
+  "Item Amount (with GST)": 4956
+ },
+ {
+  "Invoice Number": "TTE/26/0058",
+  "Item Name": "QUICK CONNCET GUN",
+  "Qty": 2,
+  "Item Amount (with GST)": 10006
+ },
+ {
+  "Invoice Number": "TTE/26/0058",
+  "Item Name": "SERVICE CHARGES",
+  "Qty": 1,
+  "Item Amount (with GST)": 1500
+ },
+ {
+  "Invoice Number": "TTE/26/0057",
+  "Invoice Date": "13-08-2026",
+  "Customer Name": "EMPREO PREMIUM (KIA)",
+  "Mobile No": "9124574522",
+  "Email": "ramakantadora1976@gmail.com",
+  "Address": "PATIA, Odisha",
+  "Item Name": "3/4 HOSE PIPE 4M",
+  "Qty": 1,
+  "Item Amount (with GST)": 3551,
+  "Payment Received": 0,
+  "Due Amount": 3551,
+  "Sales By": "DIPAK KUMAR ROUT OEM"
+ },
+ {
+  "Invoice Number": "TTE/26/0056",
+  "Invoice Date": "12-08-2026",
+  "Customer Name": "SONU DETAILING HUB",
+  "Address": "ANGUL, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300,
+  "Payment Received": 1300,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0055",
+  "Invoice Date": "12-08-2026",
+  "Customer Name": "MS TARA SALE AND SERVICE",
+  "Mobile No": "7326869628",
+  "Email": "palaisatyanarayan5@gmail.com",
+  "Address": "TAMANDO, Odisha",
+  "Item Name": "2186 VALVE KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 1613,
+  "Payment Received": 19966,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0055",
+  "Item Name": "24669 UNLOADER",
+  "Qty": 1,
+  "Item Amount (with GST)": 10500
+ },
+ {
+  "Invoice Number": "TTE/26/0055",
+  "Item Name": "CARBON BRUSH",
+  "Qty": 2,
+  "Item Amount (with GST)": 2000
+ },
+ {
+  "Invoice Number": "TTE/26/0055",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1304
+ },
+ {
+  "Invoice Number": "TTE/26/0055",
+  "Item Name": "PLC 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1957
+ },
+ {
+  "Invoice Number": "TTE/26/0055",
+  "Item Name": "UPHOSTORY 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1765
+ },
+ {
+  "Invoice Number": "TTE/26/0055",
+  "Item Name": "WIND SHILED GLASS 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 827
+ },
+ {
+  "Invoice Number": "TTE/26/0054",
+  "Invoice Date": "07-08-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "PLC 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1835,
+  "Payment Received": 0,
+  "Due Amount": 3671
+ },
+ {
+  "Invoice Number": "TTE/26/0054",
+  "Item Name": "HIGH PRO GREEN PAD 6INCH",
+  "Qty": 2,
+  "Item Amount (with GST)": 1836
+ },
+ {
+  "Invoice Number": "TTE/26/0053",
+  "Invoice Date": "06-08-2026",
+  "Customer Name": "EMPREO PREMIUM (KIA)",
+  "Mobile No": "9124574522",
+  "Email": "ramakantadora1976@gmail.com",
+  "Address": "PATIA, Odisha",
+  "Item Name": "HOSE PIPE",
+  "Qty": 1,
+  "Item Amount (with GST)": 5756,
+  "Payment Received": 0,
+  "Due Amount": 5756,
+  "Sales By": "DIPAK KUMAR ROUT OEM"
+ },
+ {
+  "Invoice Number": "TTE/26/0052",
+  "Invoice Date": "06-08-2026",
+  "Customer Name": "NANOJ SERVICE CENTER",
+  "Mobile No": "9090924944",
+  "Email": "2naa03@gmail.com",
+  "Address": "SAMABL PUR, Odisha",
+  "Item Name": "42171 WATER SEAL KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 3949,
+  "Payment Received": 5800,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0052",
+  "Item Name": "OIL SEAL KIT 2873",
+  "Qty": 1,
+  "Item Amount (with GST)": 1851
+ },
+ {
+  "Invoice Number": "TTE/26/0051",
+  "Invoice Date": "06-08-2026",
+  "Customer Name": "SAI WASHING POINT",
+  "Mobile No": "7008954442",
+  "Email": "pkparida.2017@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1400,
+  "Payment Received": 1400,
+  "Due Amount": 0,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0050",
+  "Invoice Date": "06-08-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "HIGH PRO GREEN PAD 6INCH",
+  "Qty": 2,
+  "Item Amount (with GST)": 1836,
+  "Payment Received": 0,
+  "Due Amount": 1836
+ },
+ {
+  "Invoice Number": "TTE/26/0049",
+  "Invoice Date": "03-08-2026",
+  "Customer Name": "SAMBIT AUTO (Ultraguard)",
+  "Mobile No": "9861139418",
+  "Email": "sambit.swain414@gmail.com",
+  "Address": "POKHARIPUT, Odisha",
+  "Item Name": "CAR WASH SHAMPOO 5G",
+  "Qty": 4,
+  "Item Amount (with GST)": 4297,
+  "Payment Received": 4297,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0048",
+  "Invoice Date": "03-08-2026",
+  "Customer Name": "NANOJ SERVICE CENTER",
+  "Mobile No": "9090924944",
+  "Email": "2naa03@gmail.com",
+  "Address": "SAMABL PUR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 5200,
+  "Due Amount": 0,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0048",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2600
+ },
+ {
+  "Invoice Number": "TTE/26/0047",
+  "Invoice Date": "03-08-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "PLC 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1835,
+  "Payment Received": 0,
+  "Due Amount": 7327
+ },
+ {
+  "Invoice Number": "TTE/26/0047",
+  "Item Name": "HIGH PRO GREEN PAD 6INCH",
+  "Qty": 4,
+  "Item Amount (with GST)": 3672
+ },
+ {
+  "Invoice Number": "TTE/26/0047",
+  "Item Name": "HIGH PRO YELLOW PAD 5INCH",
+  "Qty": 2,
+  "Item Amount (with GST)": 770
+ },
+ {
+  "Invoice Number": "TTE/26/0047",
+  "Item Name": "CAR WASH SHAMPOO 5G",
+  "Qty": 1,
+  "Item Amount (with GST)": 1050
+ },
+ {
+  "Invoice Number": "TTE/26/0046",
+  "Invoice Date": "31-07-2026",
+  "Customer Name": "R N WASHING ZONE",
+  "Mobile No": "6370228160",
+  "Address": "PATRAPADA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 4,
+  "Item Amount (with GST)": 5200,
+  "Payment Received": 5200,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0045",
+  "Invoice Date": "29-07-2026",
+  "Customer Name": "CHIKU CAR WASH",
+  "Mobile No": "7978757542",
+  "Address": "KARANJIA, Odisha",
+  "Item Name": "GUN REPAIR KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 865,
+  "Payment Received": 0,
+  "Due Amount": 865,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0044",
+  "Invoice Date": "28-07-2026",
+  "Customer Name": "TRINITY 3M",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "HIGH PRO GREEN PAD 6INCH",
+  "Qty": 2,
+  "Item Amount (with GST)": 1836,
+  "Payment Received": 0,
+  "Due Amount": 1836,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0043",
+  "Invoice Date": "27-07-2026",
+  "Customer Name": "COVID 19 CAR WASH",
+  "Mobile No": "7091266689",
+  "Email": "faiyazmd9040@gmail.com",
+  "Address": "MACHHA GANN, Jharkhand",
+  "Item Name": "VRT 100 UNLODER",
+  "Qty": 1,
+  "Item Amount (with GST)": 15267,
+  "Payment Received": 18329,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0043",
+  "Item Name": "42469 WATER SEAL KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 2356
+ },
+ {
+  "Invoice Number": "TTE/26/0043",
+  "Item Name": "HOSE PIPE",
+  "Qty": 1,
+  "Item Amount (with GST)": 706
+ },
+ {
+  "Invoice Number": "TTE/26/0042",
+  "Invoice Date": "27-07-2026",
+  "Customer Name": "SHREEKHETRA AUTOMOTIVE",
+  "Mobile No": "7978022657",
+  "Address": "PAHAL, Odisha",
+  "Item Name": "100MICRON FILTER",
+  "Qty": 1,
+  "Item Amount (with GST)": 1500,
+  "Payment Received": 0,
+  "Due Amount": 2700,
+  "Sales By": "DIPAK KUMAR ROUT OEM"
+ },
+ {
+  "Invoice Number": "TTE/26/0042",
+  "Item Name": "MALE COUPLER",
+  "Qty": 1,
+  "Item Amount (with GST)": 1200
+ },
+ {
+  "Invoice Number": "TTE/26/0041",
+  "Invoice Date": "23-07-2026",
+  "Customer Name": "MAHAVEER SERVICE CENTER",
+  "Mobile No": "7008316272",
+  "Email": "priyabratajena062016@gmail.com",
+  "Address": "PATRAPADA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2608,
+  "Payment Received": 2608,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0040",
+  "Invoice Date": "23-07-2026",
+  "Customer Name": "EMPREO PREMIUM (KIA)",
+  "Mobile No": "9124574522",
+  "Email": "ramakantadora1976@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DASHBOARD SHINER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1577,
+  "Payment Received": 0,
+  "Due Amount": 1577,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0039",
+  "Invoice Date": "22-07-2026",
+  "Customer Name": "MY CAR .COM",
+  "Mobile No": "9437343747",
+  "Email": "alokmay.78bdk@gmail.com",
+  "Address": "BHADRAK, Odisha",
+  "Item Name": "QUICK CONNCET GUN",
+  "Qty": 1,
+  "Item Amount (with GST)": 5200,
+  "Payment Received": 6500,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0039",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300
+ },
+ {
+  "Invoice Number": "TTE/26/0038",
+  "Invoice Date": "22-07-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1304,
+  "Payment Received": 0,
+  "Due Amount": 1304,
+  "Sales By": "TDF"
+ },
+ {
+  "Invoice Number": "TTE/26/0037",
+  "Invoice Date": "21-07-2026",
+  "Customer Name": "LAXMI TRADERS",
+  "Mobile No": "9337322850",
+  "Address": "TALCHER, Odisha",
+  "Item Name": "SUPER FOAM 20KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 4000,
+  "Payment Received": 7000,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0037",
+  "Item Name": "SUPER WAX 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1700
+ },
+ {
+  "Invoice Number": "TTE/26/0037",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300
+ },
+ {
+  "Invoice Number": "TTE/26/0036",
+  "Invoice Date": "21-07-2026",
+  "Customer Name": "TARINI ENTERPRISE",
+  "Mobile No": "9348360126",
+  "Address": "BALESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 4200,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0036",
+  "Item Name": "DASHBOARD SHINER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1600
+ },
+ {
+  "Invoice Number": "TTE/26/0035",
+  "Invoice Date": "20-07-2026",
+  "Customer Name": "EMPREO ALLIED (SKODA)",
+  "Mobile No": "9124574522",
+  "Email": "ramakantadora1976@gmail.com",
+  "Address": "PATIA, Odisha",
+  "Item Name": "QUICK CONNCET GUN",
+  "Qty": 1,
+  "Item Amount (with GST)": 5500,
+  "Payment Received": 0,
+  "Due Amount": 5500,
+  "Sales By": "DIPAK KUMAR ROUT OEM"
+ },
+ {
+  "Invoice Number": "TTE/26/0034",
+  "Invoice Date": "20-07-2026",
+  "Customer Name": "SAHOO CAR BEAUTY",
+  "Mobile No": "8763528790",
+  "Email": "sahoohrushi496@gmail.com",
+  "Address": "NAKHARA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 4,
+  "Item Amount (with GST)": 5200,
+  "Payment Received": 5200,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0033",
+  "Invoice Date": "20-07-2026",
+  "Customer Name": "ANNAPURNA MOTORS",
+  "Mobile No": "8338876881",
+  "Email": "satyaprakashsahoo555@gmail.com",
+  "Address": "KENDRAPADA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 3900,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0033",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300
+ },
+ {
+  "Invoice Number": "TTE/26/0032",
+  "Invoice Date": "19-07-2026",
+  "Customer Name": "SHINE X PRO",
+  "Mobile No": "9556602691",
+  "Email": "snehasissamal2018@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 2600,
+  "Due Amount": 300,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0032",
+  "Item Name": "ODRBACT",
+  "Qty": 1,
+  "Item Amount (with GST)": 300
+ },
+ {
+  "Invoice Number": "TTE/26/0031",
+  "Invoice Date": "18-07-2026",
+  "Customer Name": "SRINIBAS BERIHA",
+  "Mobile No": "9658344684",
+  "Email": "sinbas.001@gmail.com",
+  "Address": "SONEPUR, Odisha",
+  "Item Name": "SUPER FOAM 10KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 4200,
+  "Payment Received": 4200,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0030",
+  "Invoice Date": "17-07-2026",
+  "Customer Name": "GR8 CAR BAAZAR",
+  "Mobile No": "8838514277",
+  "Email": "ndas31831@gmail.com",
+  "Address": "PAHAL, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 4,
+  "Item Amount (with GST)": 5400,
+  "Payment Received": 5400,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0029",
+  "Invoice Date": "15-07-2026",
+  "Customer Name": "PRIME CAR WASH",
+  "Mobile No": "9437605949",
+  "Email": "pramodkumarbisoyi1971@gmail.com",
+  "Address": "BERHMPUR, Odisha",
+  "Item Name": "FOAM BOTTEL",
+  "Qty": 2,
+  "Item Amount (with GST)": 12000,
+  "Payment Received": 12000,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0028",
+  "Invoice Date": "14-07-2026",
+  "Customer Name": "DETAILING KING",
+  "Mobile No": "7978809199",
+  "Email": "khansaraphat867@gmail.com",
+  "Address": "KHORDHA, Odisha",
+  "Item Name": "QUICK CONNCET GUN",
+  "Qty": 1,
+  "Item Amount (with GST)": 5500,
+  "Payment Received": 5500,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0027",
+  "Invoice Date": "13-07-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "HIGH PRO GREEN PAD 6INCH",
+  "Qty": 2,
+  "Item Amount (with GST)": 1836,
+  "Payment Received": 0,
+  "Due Amount": 1836
+ },
+ {
+  "Invoice Number": "TTE/26/0026",
+  "Invoice Date": "09-07-2026",
+  "Customer Name": "SHREEKHETRA AUTOMOTIVE",
+  "Mobile No": "7978022657",
+  "Address": "PAHAL, Odisha",
+  "Item Name": "QUICK CONNCET GUN",
+  "Qty": 2,
+  "Item Amount (with GST)": 11000,
+  "Payment Received": 0,
+  "Due Amount": 12740,
+  "Sales By": "DIPAK KUMAR ROUT OEM"
+ },
+ {
+  "Invoice Number": "TTE/26/0026",
+  "Item Name": "VACCUME BRUSH",
+  "Qty": 2,
+  "Item Amount (with GST)": 1152
+ },
+ {
+  "Invoice Number": "TTE/26/0026",
+  "Item Name": "VACCUME TOOL",
+  "Qty": 1,
+  "Item Amount (with GST)": 588
+ },
+ {
+  "Invoice Number": "TTE/26/0025",
+  "Invoice Date": "07-07-2026",
+  "Customer Name": "ASIF ALI AHAMED",
+  "Mobile No": "7667853858",
+  "Email": "aisfahmad3172@gmail.com",
+  "Address": "BALESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300,
+  "Payment Received": 1300,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0024",
+  "Invoice Date": "04-07-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "PLC 5KG",
+  "Qty": 3,
+  "Item Amount (with GST)": 5505,
+  "Payment Received": 0,
+  "Due Amount": 5505
+ },
+ {
+  "Invoice Number": "TTE/26/0023",
+  "Invoice Date": "02-07-2026",
+  "Customer Name": "ULTRA SHINE CAR WASH",
+  "Mobile No": "9178295939",
+  "Email": "bikramkumbhar2016@gmail.com",
+  "Address": "SONEPUR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2608,
+  "Payment Received": 0,
+  "Due Amount": 2608,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0022",
+  "Invoice Date": "02-07-2026",
+  "Customer Name": "ALAM",
+  "Mobile No": "9583954986",
+  "Address": "BHADRAK, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2608,
+  "Payment Received": 5000,
+  "Due Amount": 594,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0022",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1304
+ },
+ {
+  "Invoice Number": "TTE/26/0022",
+  "Item Name": "DASHBOARD SHINER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1682
+ },
+ {
+  "Invoice Number": "TTE/26/0021",
+  "Invoice Date": "01-07-2026",
+  "Customer Name": "DETAILING KING",
+  "Mobile No": "7978809199",
+  "Email": "khansaraphat867@gmail.com",
+  "Address": "KHORDHA, Odisha",
+  "Item Name": "SERLOCK 2L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1148,
+  "Payment Received": 1148,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0020",
+  "Invoice Date": "01-07-2026",
+  "Customer Name": "SANGAM DETAILING",
+  "Mobile No": "8984220425",
+  "Email": "himanshusekharparhi92@gmail.com",
+  "Address": "BHADRAK, Odisha",
+  "Item Name": "HIGH PRO GREEN PAD 5INCH",
+  "Qty": 4,
+  "Item Amount (with GST)": 3257,
+  "Payment Received": 6929,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0020",
+  "Item Name": "HIGH PRO GREEN PAD 6INCH",
+  "Qty": 4,
+  "Item Amount (with GST)": 3672
+ },
+ {
+  "Invoice Number": "TTE/26/0019",
+  "Invoice Date": "01-07-2026",
+  "Customer Name": "AUTO REFRESH",
+  "Mobile No": "7205000595",
+  "Email": "autorefreshjajpur@gmail.com",
+  "Address": "JAJPUR, Odisha",
+  "Item Name": "HRR PRO",
+  "Qty": 1,
+  "Item Amount (with GST)": 115000,
+  "Payment Received": 2600,
+  "Due Amount": 115000,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0019",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300
+ },
+ {
+  "Invoice Number": "TTE/26/0019",
+  "Item Name": "TYRE GLAZE 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300
+ },
+ {
+  "Invoice Number": "TTE/26/0018",
+  "Invoice Date": "30-06-2026",
+  "Customer Name": "CHIKU CAR WASH",
+  "Mobile No": "7978757542",
+  "Address": "KARANJIA, Odisha",
+  "Item Name": "UNLODER",
+  "Qty": 1,
+  "Item Amount (with GST)": 17224,
+  "Payment Received": 18837,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0018",
+  "Item Name": "VALVE KIT",
+  "Qty": 1,
+  "Item Amount (with GST)": 1613
+ },
+ {
+  "Invoice Number": "TTE/26/0017",
+  "Invoice Date": "25-06-2026",
+  "Customer Name": "ABDUL KALAM",
+  "Mobile No": "8093435968",
+  "Email": "mohammedshameem93786@gmail.com",
+  "Address": "SAMABL PUR, Odisha",
+  "Item Name": "UNLODER",
+  "Qty": 1,
+  "Item Amount (with GST)": 10500,
+  "Payment Received": 10500,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0016",
+  "Invoice Date": "25-06-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "SERLOCK 2L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1147,
+  "Payment Received": 0,
+  "Due Amount": 1147
+ },
+ {
+  "Invoice Number": "TTE/26/0015",
+  "Invoice Date": "25-06-2026",
+  "Customer Name": "MATT N GLOSS",
+  "Mobile No": "9348121893",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 2600,
+  "Payment Received": 0,
+  "Due Amount": 6524,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0015",
+  "Item Name": "PLC 5KG",
+  "Qty": 2,
+  "Item Amount (with GST)": 3924
+ },
+ {
+  "Invoice Number": "TTE/26/0014",
+  "Invoice Date": "23-06-2026",
+  "Customer Name": "SAI WASHING POINT",
+  "Mobile No": "7008954442",
+  "Email": "pkparida.2017@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1400,
+  "Payment Received": 1400,
+  "Due Amount": 0,
+  "Sales By": "NIHAR RANJAN BEHERA"
+ },
+ {
+  "Invoice Number": "TTE/26/0013",
+  "Invoice Date": "23-06-2026",
+  "Customer Name": "THE NEEDS",
+  "Mobile No": "7205766613",
+  "Email": "sahoosatyaprakash39@gmail.com",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "100MICRON FILTER",
+  "Qty": 1,
+  "Item Amount (with GST)": 1400,
+  "Payment Received": 1400,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0012",
+  "Invoice Date": "22-06-2026",
+  "Customer Name": "HEMANTA BHOI",
+  "Mobile No": "7735047207",
+  "Address": "SAMABL PUR, Odisha",
+  "Item Name": "SUPER FOAM 20KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 4000,
+  "Payment Received": 4000,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0011",
+  "Invoice Date": "20-06-2026",
+  "Customer Name": "KCM CAR SPA",
+  "Mobile No": "8804121237",
+  "Address": "LAXMISAGAR, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 3,
+  "Item Amount (with GST)": 3900,
+  "Payment Received": 3900,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0010",
+  "Invoice Date": "19-06-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "HIGH PRO YELLOW 5\"",
+  "Qty": 1,
+  "Item Amount (with GST)": 770,
+  "Payment Received": 0,
+  "Due Amount": 2110
+ },
+ {
+  "Invoice Number": "TTE/26/0010",
+  "Item Name": "PANNO SUPER DRY",
+  "Qty": 1,
+  "Item Amount (with GST)": 1340
+ },
+ {
+  "Invoice Number": "TTE/26/0009",
+  "Invoice Date": "18-06-2026",
+  "Customer Name": "MORDERN CAR WASH",
+  "Mobile No": "7749881874",
+  "Email": "rakeshnaya262@gmail.com",
+  "Address": "GHATIKIA, Odisha",
+  "Item Name": "DEGREASER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300,
+  "Payment Received": 1300,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0008",
+  "Invoice Date": "18-06-2026",
+  "Customer Name": "SHIVANGI WASHING CENTER",
+  "Mobile No": "9827083137",
+  "Email": "kumarbipin83u@gmail.com",
+  "Address": "GHATIKIA, Odisha",
+  "Item Name": "PLC 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1850,
+  "Payment Received": 1850,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0007",
+  "Invoice Date": "18-06-2026",
+  "Customer Name": "DETAILING KING",
+  "Mobile No": "7978809199",
+  "Email": "khansaraphat867@gmail.com",
+  "Address": "KHORDHA, Odisha",
+  "Item Name": "SUPER FOAM 20KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 3958,
+  "Payment Received": 7598,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0007",
+  "Item Name": "PLC 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1958
+ },
+ {
+  "Invoice Number": "TTE/26/0007",
+  "Item Name": "DASHBOARD SHINER 5KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 1682
+ },
+ {
+  "Invoice Number": "TTE/26/0006",
+  "Invoice Date": "16-06-2026",
+  "Customer Name": "GUDUN AUTO AGENCY",
+  "Address": "CUTTACK, Odisha",
+  "Item Name": "HIGH PRO GREEN PAD 5INCH",
+  "Qty": 15,
+  "Item Amount (with GST)": 9765,
+  "Payment Received": 0,
+  "Due Amount": 9765,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0005",
+  "Invoice Date": "12-06-2026",
+  "Customer Name": "SANGAM DETAILING",
+  "Mobile No": "8984220425",
+  "Email": "himanshusekharparhi92@gmail.com",
+  "Address": "BHADRAK, Odisha",
+  "Item Name": "HRG .OIL SEAL KIT 2873",
+  "Qty": 1,
+  "Item Amount (with GST)": 1869,
+  "Payment Received": 11591,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0005",
+  "Item Name": "HRR. OL SEAL KIT 42547",
+  "Qty": 1,
+  "Item Amount (with GST)": 1239
+ },
+ {
+  "Invoice Number": "TTE/26/0005",
+  "Item Name": "HRR. WATER SEAL KIT 42549",
+  "Qty": 1,
+  "Item Amount (with GST)": 2356
+ },
+ {
+  "Invoice Number": "TTE/26/0005",
+  "Item Name": "HRG. WATER SEAL KIT 42171",
+  "Qty": 1,
+  "Item Amount (with GST)": 3961
+ },
+ {
+  "Invoice Number": "TTE/26/0005",
+  "Item Name": "43017 ORING KIT",
+  "Qty": 2,
+  "Item Amount (with GST)": 2136
+ },
+ {
+  "Invoice Number": "TTE/26/0005",
+  "Item Name": "ORING",
+  "Qty": 1,
+  "Item Amount (with GST)": 30
+ },
+ {
+  "Invoice Number": "TTE/26/0004",
+  "Invoice Date": "06-06-2026",
+  "Customer Name": "GUDUN AUTO AGENCY",
+  "Address": "CUTTACK, Odisha",
+  "Item Name": "CORRECTOR 3.0 1KG",
+  "Qty": 5,
+  "Item Amount (with GST)": 15215,
+  "Payment Received": 15215,
+  "Due Amount": 0,
+  "Sales By": "RASHMI RANJAN TRIPATHI"
+ },
+ {
+  "Invoice Number": "TTE/26/0003",
+  "Invoice Date": "04-06-2026",
+  "Customer Name": "RAMAKANTA KHATUA",
+  "Mobile No": "9040261016",
+  "Email": "ramakantakhatua60@gmail.com",
+  "Address": "BALESWAR, Odisha",
+  "Item Name": "PANNO SUPER DRY",
+  "Qty": 1,
+  "Item Amount (with GST)": 1300,
+  "Payment Received": 5170,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ },
+ {
+  "Invoice Number": "TTE/26/0003",
+  "Item Name": "MALE COUPLER",
+  "Qty": 2,
+  "Item Amount (with GST)": 2400
+ },
+ {
+  "Invoice Number": "TTE/26/0003",
+  "Item Name": "SPRING",
+  "Qty": 5,
+  "Item Amount (with GST)": 1470
+ },
+ {
+  "Invoice Number": "TTE/26/0002",
+  "Invoice Date": "04-06-2026",
+  "Customer Name": "THE DETAILING FACTORY",
+  "Mobile No": "8093097520",
+  "Address": "BHUBANESWAR, Odisha",
+  "Item Name": "PLC 5KG",
+  "Qty": 3,
+  "Item Amount (with GST)": 5874,
+  "Payment Received": 0,
+  "Due Amount": 7021,
+  "Sales By": "TDF"
+ },
+ {
+  "Invoice Number": "TTE/26/0002",
+  "Item Name": "SERLOCK 2L",
+  "Qty": 1,
+  "Item Amount (with GST)": 1147
+ },
+ {
+  "Invoice Number": "TTE/26/0001",
+  "Invoice Date": "30-05-2026",
+  "Customer Name": "PRO SHINE CAR CARE",
+  "Mobile No": "7008287050",
+  "Email": "sranjankumar22@gmail.com",
+  "Address": "GHATIKIA, Odisha",
+  "Item Name": "CORRECTOR 3.0 1KG",
+  "Qty": 1,
+  "Item Amount (with GST)": 3250,
+  "Payment Received": 3250,
+  "Due Amount": 0,
+  "Sales By": "DIPAK KUMAR ROUT"
+ }
+]
