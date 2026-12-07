@@ -5,15 +5,14 @@ function deleteStockItem(id) {
   if(confirm("Confirm DELETE item?")) {
     sampleInventory = sampleInventory.filter(x => x.id !== id);
     setStored("INVENTORY", sampleInventory);
+    try { if (window.cloudSync && window.cloudSync.deleteItem) window.cloudSync.deleteItem('INVENTORY', id); } catch (e) {}   /* v41: delete from cloud too, else it comes back */
     renderStockList();
   }
 }
 function exportInventoryCSV() {
-  // v41: every cell is quoted properly (names with " or , no longer break the columns) and cannot start a spreadsheet formula
-  const cell = v => { let x = String(v == null ? '' : v); if (/^[=+\-@\t\r]/.test(x) && isNaN(Number(x))) x = "'" + x; return '"' + x.replace(/"/g, '""') + '"'; };
-  let csv = "\ufeffID,Name,Code,Category,Stock,MRP\r\n";
-  sampleInventory.forEach(i => { csv += [i.id, i.name, i.code, i.category, i.stock, i.rate].map(cell).join(',') + "\r\n"; });
-  downloadFile(csv, "TTESPL_Inventory.csv", "text/csv;charset=utf-8");
+  let csv = "ID,Name,Code,Category,Stock,MRP\n";
+  sampleInventory.forEach(i => { csv += `"${i.id}","${i.name}","${i.code}","${i.category}","${i.stock}","${i.rate}"\n`; });
+  downloadFile(csv, "TTESPL_Inventory.csv", "text/csv");
 }
 window.exportInventoryCSV = exportInventoryCSV;
 
@@ -42,7 +41,7 @@ function openAddCustomerModal(cObj = null) {
   document.getElementById('customerModal').style.display = 'flex';
 }
 function closeCustomerModal() { document.getElementById('customerModal').style.display = 'none'; }
-function editCustomerPrompt(id) { const c = customerDatabase.find(x => String(x.id) === String(id)); if(c) openAddCustomerModal(c); }
+function editCustomerPrompt(id) { const c = customerDatabase.find(x => x.id === id); if(c) openAddCustomerModal(c); }
 
 function saveCustomerAction() {
   const editId = document.getElementById('editCustId').value;
@@ -54,7 +53,7 @@ function saveCustomerAction() {
   if(!name || !phone) { alert("Name & Phone required!"); return; }
 
   if(editId) {
-    const cust = customerDatabase.find(x => String(x.id) === String(editId));
+    const cust = customerDatabase.find(x => x.id === parseInt(editId));
     if(cust) { cust.name = name; cust.phone = phone; cust.address = addr; cust.gst = gst; }
   } else {
     customerDatabase.unshift({ id: Date.now(), name, phone, address: addr, gst: gst || "Unregistered" });
@@ -113,19 +112,19 @@ function renderBilling(filterType, empFilter = "ALL") {
     card.innerHTML = `
       <div class="card-header" style="cursor:pointer;" onclick="if(!event.target.closest('button')){ triggerAppHaptic(); openLedgerDetail('${o.id}'); }">
         <div>
-          <strong style="font-size:15px; color:var(--text-main);">${ttEscHtml(o.customerName)}</strong>
-          <div style="font-size:11.5px; color:var(--text-muted);">Invoice: ${ttEscHtml(window.ttInvNo ? ttInvNo(o) : o.id)} | Delivered: ${o.deliveredDate || o.orderDate}</div>
+          <strong style="font-size:15px; color:var(--text-main);">${o.customerName}</strong>
+          <div style="font-size:11.5px; color:var(--text-muted);">Invoice: ${o.id} | Delivered: ${o.deliveredDate || o.orderDate}</div>
         </div>
         <div style="display:flex; align-items:center; gap:6px;">
           <span class="badge ${o.dueAmount > 0 ? 'badge-danger' : 'badge-delivered'}">${o.dueAmount > 0 ? 'Due: ₹' + o.dueAmount : 'Paid'}</span>
           <button class="btn btn-outline btn-sm" onclick="triggerAppHaptic(); openAdminEditLedgerModal('${o.id}')">✏️</button>
         </div>
       </div>
-      ${(o.dueAmount > 0 && o.payFollowupDate) ? `<div style="margin-top:8px; font-size:12px; font-weight:800; color:${o.payFollowupDate <= ttYmd(new Date()) ? 'var(--danger)' : 'var(--warning, #d97706)'};">📅 Payment follow-up: ${o.payFollowupDate}${o.payFollowupNote ? ' — ' + esc(o.payFollowupNote) : ''}</div>` : ''}
+      ${(o.dueAmount > 0 && o.payFollowupDate) ? `<div style="margin-top:8px; font-size:12px; font-weight:800; color:${o.payFollowupDate <= ttToday() ? 'var(--danger)' : 'var(--warning, #d97706)'};">📅 Payment follow-up: ${o.payFollowupDate}${o.payFollowupNote ? ' — ' + esc(o.payFollowupNote) : ''}</div>` : ''}
       <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:8px;">
         <button class="btn btn-outline btn-sm" style="flex:1;" onclick="triggerAppHaptic(); openLedgerDetail('${o.id}')">📄 Details</button>
         <button class="btn btn-print btn-sm" style="flex:1;" onclick="triggerAppHaptic(); openInvoicePrintModal('${o.id}')">🖨️ Tax Invoice</button>
-        <button class="btn btn-outline btn-sm" style="flex:1;" onclick="triggerAppHaptic(); openUpiModal('${esc(o.customerName)}', ${o.dueAmount > 0 ? o.dueAmount : o.totalAmount})">📱 UPI QR</button>
+        <button class="btn btn-outline btn-sm" style="flex:1;" onclick="triggerAppHaptic(); openUpiModal('${o.customerName}', ${o.dueAmount > 0 ? o.dueAmount : o.totalAmount})">📱 UPI QR</button>
         ${o.dueAmount > 0 ? `<button class="btn btn-outline btn-sm" style="flex:1;" onclick="triggerAppHaptic(); collectDuePayment('${o.id}')">💵 Collect Due</button>` : ''}
         ${o.dueAmount > 0 ? `<button class="btn btn-outline btn-sm" style="flex:1;" onclick="triggerAppHaptic(); openPayFollowupModal('${o.id}')">📅 Payment Follow-up</button>` : ''}
       </div>
@@ -294,12 +293,12 @@ function handleChatFileUpload(event) {
 }
 
 function getPaymentFollowupsDue() {
-  const today = ttYmd(new Date());
+  const today = ttToday();
   return ordersData.filter(o => o.dueAmount > 0 && o.payFollowupDate && o.payFollowupDate <= today);
 }
 
 function updateGlobalReminders() {
-  const today = ttYmd(new Date());
+  const today = ttToday();
   let delDue = ordersData.filter(o => o.status === 'Pending' && o.deliveryDate <= today).length;
   let srvDue = serviceCallsData.filter(s => s.status !== 'Work Completed' && s.targetDate <= today).length;
   const payFu = getPaymentFollowupsDue();
@@ -360,11 +359,10 @@ function updateGlobalReminders() {
 function ttPartNextDue(p) {
   const d = new Date(p.installedDate);
   if (isNaN(d)) return '';
-  d.setMonth(d.getMonth() + (Number(p.intervalMonths) || 0));
-  return ttYmd(d);
+  return ttAddMonths(String(p.installedDate).slice(0, 10), Number(p.intervalMonths) || 0) || '';
 }
 function getDuePartsList() {
-  const today = ttYmd(new Date());
+  const today = ttToday();
   return (machinePartsData || []).filter(p => ttPartNextDue(p) && ttPartNextDue(p) <= today);
 }
 window.getDuePartsList = getDuePartsList;
@@ -386,7 +384,7 @@ window.openMachinePartsModal = openMachinePartsModal;
 function renderMachinePartsModal() {
   const m = document.getElementById('machinePartsModal');
   if (!m) return;
-  const today = ttYmd(new Date());
+  const today = ttToday();
   const list = (machinePartsData || []).slice().sort((a, b) => (ttPartNextDue(a) || '9999').localeCompare(ttPartNextDue(b) || '9999'));
   const rows = list.map(p => {
     const due = ttPartNextDue(p);
@@ -455,6 +453,7 @@ function deleteMachinePart(id) {
   machinePartsData = machinePartsData.filter(p => p.id !== id);
   window.machinePartsData = machinePartsData;
   setStored("MACHINE_PARTS", machinePartsData);
+  try { if (window.cloudSync && window.cloudSync.deleteItem) window.cloudSync.deleteItem('MACHINE_PARTS', id); } catch (e) {}   /* v41: delete from cloud too, else it comes back */
   updateGlobalReminders();
   renderMachinePartsModal();
 }
@@ -523,8 +522,8 @@ function showBroadcastToastAlert(notif) {
   toast.innerHTML = `
     <div class="toast-icon">${icons[notif.type] || '🔔'}</div>
     <div class="toast-content">
-      <div class="toast-title">${ttEscHtml(notif.title)}</div>
-      <div class="toast-body">${ttEscHtml(notif.body)}</div>
+      <div class="toast-title">${notif.title}</div>
+      <div class="toast-body">${notif.body}</div>
     </div>
     <button class="toast-close" onclick="this.parentElement.remove()">✕</button>
   `;
@@ -758,11 +757,11 @@ function ttNum(v) {
   return isNaN(n) ? null : n;
 }
 function ttDate(v) {
-  const today = ttYmd(new Date());
+  const today = ttToday();
   if (v === null || v === undefined || v === '') return today;
   if (typeof v === 'number' || /^\d{5}$/.test(String(v).trim())) {
     const d = new Date(Math.round((Number(v) - 25569) * 86400 * 1000));
-    return isNaN(d) ? today : ttYmd(d);
+    return isNaN(d) ? today : d.toISOString().split('T')[0];
   }
   const s = String(v).trim();
   let m = s.match(/^(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{4})$/);
@@ -795,13 +794,14 @@ function ttPick(nrow, key) {
 }
 function ttLast10(p) { return String(p || '').replace(/\D/g, '').slice(-10); }
 
-async function importLedgerFromJson() {
+async function importLedgerFromJson(preData, skipConfirm) {   /* v43: preData = JSON already chosen from the phone; skipConfirm = used by Replace */
   if (!isAdminUser()) { alert('Permission denied: only an Admin can import the ledger.'); return; }
   let data;
   try {
+    if (preData) data = preData; else {
     const res = await fetch('ledger-import.json?v=' + Date.now(), { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
-    data = await res.json();
+    data = await res.json(); }
   } catch (e) {
     alert('ledger-import.json was not found or could not be read. Upload that file to GitHub next to index.html.\n(' + e.message + ')');
     return;
@@ -821,7 +821,7 @@ async function importLedgerFromJson() {
     groups.get(inv).push(nrow);
   });
 
-  if (!confirm(`${rows.length} rows contain ${groups.size} bills. Import them into the ledger?\n(Invoices whose number already exists in the app will be skipped.)`)) return;
+  if (!skipConfirm && !confirm(`${rows.length} rows contain ${groups.size} bills. Import them into the ledger?\n(Invoices whose number already exists in the app will be skipped.)`)) return;
 
   const existingIds = new Set(ordersData.map(o => String(o.id)));
   const customers = Array.isArray(customerDatabase) ? customerDatabase.slice() : [];
@@ -964,7 +964,7 @@ function ttBrandBadge(name) {
   const lower = String(name).toLowerCase();
   const b = TT_BRANDS.find(function (x) { return lower.indexOf(x.key) !== -1; });
   if (!b) return '';
-  return `<span style="font-size:9px; font-weight:800; padding:1px 6px; border-radius:6px; color:#fff; background:${b.color}; letter-spacing:.2px;">${ttEscHtml(b.label)}</span>`;
+  return `<span style="font-size:9px; font-weight:800; padding:1px 6px; border-radius:6px; color:#fff; background:${b.color}; letter-spacing:.2px;">${b.label}</span>`;
 }
 
 // SKELETON LOADER: cloud se data fetch hone tak (list khaali ho) ek chhota
@@ -1187,10 +1187,10 @@ function handleQuotCustomerAutocomplete(inputEl) {
   ).slice(0, 8);
   if (matches.length === 0) { box.style.display = 'none'; return; }
   box.innerHTML = matches.map(c => `
-    <div class="suggestion-item" onmousedown="selectQuotCustomerSuggestion('${ttEnc(c.name || '')}', '${c.phone || ''}', '${ttEnc(c.address || '')}', '${ttEnc(c.gst || '')}')">
+    <div class="suggestion-item" onmousedown="selectQuotCustomerSuggestion('${encodeURIComponent(c.name || '')}', '${c.phone || ''}', '${encodeURIComponent(c.address || '')}', '${encodeURIComponent(c.gst || '')}')">
       <div style="flex:1;">
-        <strong style="font-size:13px; color:var(--text-main);">${ttEscHtml(c.name || '')}</strong>
-        <div class="suggestion-sub">📍 ${ttEscHtml(c.address || '')}</div>
+        <strong style="font-size:13px; color:var(--text-main);">${c.name || ''}</strong>
+        <div class="suggestion-sub">📍 ${c.address || ''}</div>
       </div>
       <span class="badge badge-info" style="font-size:10px;">${c.phone || ''}</span>
     </div>`).join('');
@@ -1240,7 +1240,7 @@ function handleQuotItemInput(inputEl) {
   const matches = all.filter(p => p.category === 'Catalog Equipment').concat(all.filter(p => p.category !== 'Catalog Equipment')).slice(0, 10);
   if (matches.length === 0) { box.style.display = 'none'; return; }
   box.innerHTML = matches.map(p => `
-    <div class="suggestion-item" onmousedown="ttSelQuotItem(this, '${ttEnc(String(p.id))}')">
+    <div class="suggestion-item" onmousedown="ttSelQuotItem(this, '${encodeURIComponent(String(p.id))}')">
       <div style="flex:1;">
         <strong style="font-size:12.5px; color:var(--text-main);">${ttH(p.name)}</strong>
         <div class="suggestion-sub">${p.category === 'Catalog Equipment' ? '📚 Catalog' + (p.subCategory ? ' • ' + ttH(p.subCategory) : '') : 'SKU: ' + ttH(p.code || 'N/A')}</div>

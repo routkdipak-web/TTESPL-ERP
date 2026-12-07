@@ -1,7 +1,14 @@
 /* TTESPL ERP module: 03-reports-ledger-quotation-catalog.js */
 /* ===== DIGITAL REPORT CARDS: Installation Report (Leads) + Service Call Report (Service) ===== */
-function ttAddDays(dateStr, n) { const d = new Date(dateStr); d.setDate(d.getDate() + n); return ttYmd(d); }
-function ttAddMonths(dateStr, n) { const d = new Date(dateStr); d.setMonth(d.getMonth() + n); return ttYmd(d); }
+function ttAddDays(dateStr, n) { const d = new Date(dateStr); d.setDate(d.getDate() + n); return d.toISOString().split('T')[0]; }
+function ttAddMonths(dateStr, n) {   /* v42 (B8): month-end safe - 30 Nov + 3 months = 28/29 Feb (not 2 Mar) */
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(dateStr || ''));
+  if (!m) { const d0 = new Date(dateStr); if (isNaN(d0)) return ''; d0.setMonth(d0.getMonth() + n); return ttYmd(d0); }
+  let y = +m[1], mo = +m[2] - 1 + (Number(n) || 0), day = +m[3];
+  y += Math.floor(mo / 12); mo = ((mo % 12) + 12) % 12;
+  const last = new Date(Date.UTC(y, mo + 1, 0)).getUTCDate();
+  return y + '-' + String(mo + 1).padStart(2, '0') + '-' + String(Math.min(day, last)).padStart(2, '0');
+}
 
 // MAINTENANCE SCHDULE OF PUMP HRC (dinon me, installation date se)
 const TT_MAINT_SCHEDULE = [
@@ -24,9 +31,9 @@ function ttNextDueBadge(lead) {
   if (items.length === 0) return '';
   items.sort((a, b) => a.date.localeCompare(b.date));
   const n = items[0];
-  const today = ttYmd(new Date());
+  const today = ttToday();
   const overdue = n.date <= today;
-  return `<span class="badge ${overdue ? 'badge-pending' : 'badge-info'}" style="font-size:10.5px;">⏰ Next: ${ttEscHtml(n.label)} (${n.date})</span>`;
+  return `<span class="badge ${overdue ? 'badge-pending' : 'badge-info'}" style="font-size:10.5px;">⏰ Next: ${n.label} (${n.date})</span>`;
 }
 
 // ---- Shared photo uploader (Installation + Service Report dono isi ko use karte hain) ----
@@ -119,10 +126,10 @@ function saveInstallationReport() {
   const leadId = document.getElementById('instLeadId').value;
   const lead = leadsData.find(x => x.id === leadId);
   if (!lead) return;
-  const installDate = ttYmd(new Date());
+  const installDate = ttToday();
   const d2 = ttAddMonths(installDate, 3);
-  const d3 = ttAddMonths(d2, 3);
-  const d4 = ttAddMonths(d3, 3);
+  const d3 = ttAddMonths(installDate, 6);
+  const d4 = ttAddMonths(installDate, 9);
   lead.installReport = {
     installDate,
     productDesc: document.getElementById('instProductDesc').value.trim(),
@@ -186,11 +193,11 @@ function renderInstallationReportView(leadId) {
     <div style="border:1px solid var(--border); border-radius:8px; padding:8px 10px; margin-bottom:6px;">
       <div style="display:flex; justify-content:space-between;">
         <strong style="font-size:12.5px;">${esc(ms.part)}</strong>
-        <span style="font-size:11.5px; color:${ms.dueDate <= ttYmd(new Date()) ? 'var(--danger)' : 'var(--text-muted)'};">Due: ${ms.dueDate}</span>
+        <span style="font-size:11.5px; color:${ms.dueDate <= ttToday() ? 'var(--danger)' : 'var(--text-muted)'};">Due: ${ms.dueDate}</span>
       </div>
       <div style="font-size:11px; color:var(--text-muted); margin-bottom:6px;">Kit Code: ${esc(ms.code)}${ms.lastChangedDate ? ` | Last Changed: ${ms.lastChangedDate}` : ''}</div>
       <div style="display:flex; gap:6px; align-items:center;">
-        <input type="date" id="msDate_${leadId}_${i}" style="flex:1; font-size:12px; padding:6px;" value="${ttYmd(new Date())}">
+        <input type="date" id="msDate_${leadId}_${i}" style="flex:1; font-size:12px; padding:6px;" value="${ttToday()}">
         <button class="btn btn-primary btn-sm" onclick="markMaintenancePartChanged('${leadId}', ${i})">✔️ Mark Changed</button>
       </div>
     </div>`).join('');
@@ -210,7 +217,7 @@ function markMaintenancePartChanged(leadId, idx) {
   const lead = leadsData.find(x => x.id === leadId);
   if (!lead || !lead.maintenanceSchedule || !lead.maintenanceSchedule[idx]) return;
   const dateInput = document.getElementById('msDate_' + leadId + '_' + idx);
-  const changedDate = dateInput ? dateInput.value : ttYmd(new Date());
+  const changedDate = dateInput ? dateInput.value : ttToday();
   const ms = lead.maintenanceSchedule[idx];
   ms.lastChangedDate = changedDate;
   ms.dueDate = ttAddDays(changedDate, ms.days); // agla due date khud ban jata hai
@@ -253,7 +260,7 @@ function openFreeServiceReportModal(leadId, idx) {
   document.getElementById('fsLeadId').value = leadId;
   document.getElementById('fsIdx').value = idx;
   const r = f.report || {};
-  document.getElementById('fsServiceDate').value = r.date || ttYmd(new Date());
+  document.getElementById('fsServiceDate').value = r.date || ttToday();
   document.getElementById('fsTechName').value = r.technician || '';
   document.getElementById('fsNotes').value = r.notes || '';
   window._ttLastSignatureData = r.signature || null;
@@ -379,7 +386,7 @@ function saveServiceReport() {
   const s = serviceCallsData.find(x => x.id === srvId);
   if (!s) return;
   s.report = {
-    date: ttYmd(new Date()),
+    date: ttToday(),
     cause: document.getElementById('srvRepCause').value.trim(),
     actionTaken: document.getElementById('srvRepAction').value.trim(),
     parts: document.getElementById('srvRepParts').value.trim(),
@@ -516,7 +523,6 @@ function openLedgerDetail(ordId) {
   const row = (l, v) => `<div style="display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px dashed var(--border);font-size:12.5px;"><span style="color:var(--text-muted);">${l}</span><strong style="text-align:right;">${v}</strong></div>`;
   const sec = (t, body) => `<div class="card" style="margin:10px 12px;padding:12px 14px;"><div style="font-weight:800;font-size:13.5px;margin-bottom:6px;color:var(--text-main);">${t}</div>${body}</div>`;
   const photoBtn = (src, label) => src ? `<button class="btn btn-accent btn-sm" style="margin-top:8px;" onclick="ttViewPhoto(window.__ttPhotoStore['${reg(src)}'])">🖼️ ${label}</button>` : `<div style="font-size:11.5px;color:var(--text-muted);margin-top:6px;">No photo</div>`;
-  const photoBtns = (src, extra, label) => photoBtn(src, label) + (Array.isArray(extra) ? extra.filter(Boolean).map((x, k) => photoBtn(x, label.replace(' Dekhein', '') + ' ' + (k + 2) + ' Dekhein')).join('') : '');   // v41: extra photos
 
   const cust = customerDatabase.find(c => (c.phone && c.phone === o.phone) || c.name === o.customerName) || {};
   const trail = (o.auditTrail || []).slice().reverse();
@@ -524,9 +530,9 @@ function openLedgerDetail(ordId) {
 
   let payHtml = '';
   if (pays.length) {
-    payHtml = pays.map((p, i) => `<div style="padding:8px 0;border-bottom:1px dashed var(--border);"><div style="display:flex;justify-content:space-between;font-size:12.5px;"><strong>Payment #${i + 1} — ₹${ttInr(p.amount)}</strong><span>${esc(p.mode || '')}</span></div><div style="font-size:11.5px;color:var(--text-muted);">🕒 ${esc(p.at || '')} · by ${esc(p.by || '')}</div>${photoBtns(p.photo, p.photos, 'Payment Photo Dekhein')}</div>`).join('');
+    payHtml = pays.map((p, i) => `<div style="padding:8px 0;border-bottom:1px dashed var(--border);"><div style="display:flex;justify-content:space-between;font-size:12.5px;"><strong>Payment #${i + 1} — ₹${ttInr(p.amount)}</strong><span>${esc(p.mode || '')}</span></div><div style="font-size:11.5px;color:var(--text-muted);">🕒 ${esc(p.at || '')} · by ${esc(p.by || '')}</div>${photoBtn(p.photo, 'Payment Photo Dekhein')}</div>`).join('');
   } else if (o.recvAmount > 0) {
-    payHtml = `<div style="font-size:12.5px;">Received: <strong>₹${ttInr(o.recvAmount)}</strong>${o.lastPaymentDate ? ' · Last: ' + esc(o.lastPaymentDate) : ''}${o.payMode ? ' · ' + esc(o.payMode) : ''}</div>${photoBtns(o.lastPaymentProof, o.lastPaymentProofs, 'Payment Photo Dekhein')}`;
+    payHtml = `<div style="font-size:12.5px;">Received: <strong>₹${ttInr(o.recvAmount)}</strong>${o.lastPaymentDate ? ' · Last: ' + esc(o.lastPaymentDate) : ''}${o.payMode ? ' · ' + esc(o.payMode) : ''}</div>${photoBtn(o.lastPaymentProof, 'Payment Photo Dekhein')}`;
   } else {
     payHtml = `<div style="font-size:12.5px;color:var(--text-muted);">No payment received yet.</div>`;
   }
@@ -541,7 +547,7 @@ function openLedgerDetail(ordId) {
     ${sec('📅 Order & Follow-up Timeline', row('Order received on', esc(o.orderDate || '-')) + row('Delivery target', esc(o.deliveryDate || '-')) +
         (o.payFollowupDate ? row('Payment follow-up', esc(o.payFollowupDate) + (o.payFollowupNote ? ' — ' + esc(o.payFollowupNote) : '')) : '') +
         (trail.length ? trail.map(t => `<div style="font-size:12px;padding:5px 0;border-bottom:1px dashed var(--border);">🕒 <strong>${esc(t.time || '')}</strong> — ${esc(t.note || '')}<br><span style="color:var(--text-muted);">by ${esc(t.by || '')}</span></div>`).join('') : '<div style="font-size:12px;color:var(--text-muted);padding-top:6px;">No follow-up history.</div>'))}
-    ${sec('🚚 Delivery Details', row('Status', esc(o.status || '-')) + row('Delivered date & time', esc(o.deliveredAt || o.deliveredDate || '-')) + row('Delivered by', esc(o.deliveredBy || '-')) + photoBtns(o.deliveryProofPhoto, o.deliveryProofPhotos, 'Delivery Photo Dekhein'))}
+    ${sec('🚚 Delivery Details', row('Status', esc(o.status || '-')) + row('Delivered date & time', esc(o.deliveredAt || o.deliveredDate || '-')) + row('Delivered by', esc(o.deliveredBy || '-')) + photoBtn(o.deliveryProofPhoto, 'Delivery Photo Dekhein'))}
     ${sec('💵 Payment Details', payHtml)}
     ${sec('🧾 Items (' + (o.items || []).length + ')' + (isAdminUser() ? ` <button class="btn btn-outline btn-sm" style="float:right;" onclick="openAdminEditLedgerModal('${o.id}')">✏️ Edit</button>` : ''), (o.items || []).map((it, i) => `<div style="display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px dashed var(--border);font-size:12.5px;"><span>${i + 1}. ${esc(it.name)} × ${it.qty}</span><strong>₹${ttInr(it.total)}</strong></div>`).join(''))}
     <div style="display:flex;gap:8px;padding:6px 12px 30px;">
@@ -566,6 +572,13 @@ function openBackupModal() {
       <button class="btn btn-accent btn-block" onclick="document.getElementById('backupFileInput').click()">⬆️ Backup File Import / Restore</button>
       <input type="file" id="backupFileInput" accept=".json,application/json" style="display:none;" onchange="restoreBackupFile(event)">
       <div style="font-size:11.5px;color:var(--text-muted);margin-top:10px;">Import only adds or updates data; nothing is deleted.</div>
+      <div id="ttLedgerJsonBox" style="display:none; margin-top:14px; padding-top:12px; border-top:1px dashed var(--border);">
+        <div style="font-size:12.5px;font-weight:800;margin-bottom:8px;">📒 Ledger from Excel (JSON file)</div>
+        <button class="btn btn-outline btn-block" onclick="ttLedgerPick('add')">📥 Add bills from JSON (existing invoice numbers are skipped)</button>
+        <div style="height:8px;"></div>
+        <button class="btn btn-danger btn-block" onclick="ttLedgerPick('replace')">♻️ Replace whole old ledger with JSON</button>
+        <input type="file" id="ttLedgerJsonFile" accept=".json,application/json" style="display:none;" onchange="ttLedgerFileChosen(event)">
+      </div>
     </div>`;
     document.body.appendChild(m);
   }
@@ -577,7 +590,7 @@ function ttBackupSets() {
 function downloadFullBackup() {
   const sets = ttBackupSets(); const out = { app: 'TTESPL-ERP', version: 1, exportedAt: new Date().toISOString(), data: {} };
   Object.keys(sets).forEach(k => out.data[k] = Array.isArray(sets[k]) ? sets[k] : []);
-  const d = ttYmd(new Date());
+  const d = ttToday();
   downloadFile(JSON.stringify(out), `TTESPL_Backup_${d}.json`, 'application/json');
 }
 async function restoreBackupFile(ev) {
@@ -757,7 +770,6 @@ function openCatalogDetail(id) {
     ${row('Technical Data / Specs', i.specs)}
     <div id="catalogPriceBlock">${ttCatalogPriceBlockHtml(i)}</div>
     <button class="btn btn-outline btn-sm btn-block" style="margin-bottom:10px;" onclick="triggerAppHaptic(); ttCatProdEdit('${i.id}')">✏️ Edit Product Details</button>
-    <button class="btn btn-outline btn-sm btn-block" style="margin-bottom:10px;" onclick="triggerAppHaptic(); window.ttShopCatPhotos && ttShopCatPhotos('${i.id}')">📷 Website photos (3) – shows on online store</button>
     <div id="catalogAiBox" style="margin:4px 0 10px; padding:10px 12px; border-radius:12px; background:var(--bg); border:1px dashed var(--border); font-size:12.5px; line-height:1.5; color:var(--text-main);">
       <div style="font-weight:800; font-size:11px; color:var(--text-muted); text-transform:uppercase; letter-spacing:.4px; margin-bottom:4px;">🤖 AI Summary (Google Search se)</div>
       <div id="catalogAiBoxBody">⏳ Searching...</div>

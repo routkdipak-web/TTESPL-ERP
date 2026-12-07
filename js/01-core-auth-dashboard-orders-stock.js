@@ -15,7 +15,7 @@ function closeNotionCrmModal() {
 window.openNotionCrm = openNotionCrm;
 
 function openCrmEditModal(rec = null) {
-  const today = ttYmd(new Date());
+  const today = ttToday();
   tempShopPhoto = ""; tempCardPhoto = "";
   document.getElementById('crmShopPhotoPrev').style.display = 'none';
   document.getElementById('crmCardPhotoPrev').style.display = 'none';
@@ -253,7 +253,7 @@ function deleteCrmRecord(id) {
 window.deleteCrmRecord = deleteCrmRecord;
 
 function printDailyCrmReport() {
-  const today = ttYmd(new Date());
+  const today = ttToday();
   const myCrm = crmRecordsData.filter(ttCrmVisible);
   const todayList = myCrm.filter(x => x.visitDate === today);
   const targetList = todayList.length ? todayList : myCrm.slice(0, 20);
@@ -998,7 +998,7 @@ window.registeredEmployees = registeredEmployees;
 let currentUser = (function () {
   const u = getStored("SESSION_USER", null);
   if (!u) return null;
-  const c = Object.assign({}, u); delete c.pass; delete c.pin; delete c.passHash; delete c.pinHash; delete c.dobHash;
+  const c = Object.assign({}, u); delete c.pass; delete c.pin; delete c.passHash; delete c.pinHash;
   return c;
 })();
 // Admin check ko case/whitespace ki galti se surakshit banaya (jaise 'admin' ya ' Admin ' register ho gaya ho)
@@ -1301,7 +1301,7 @@ async function ttCheckSecret(user, field, secret) {
   }
   return false;
 }
-function ttPublicUser(u) { if (!u) return null; const c = Object.assign({}, u); delete c.pass; delete c.pin; delete c.passHash; delete c.pinHash; delete c.dobHash; return c; }
+function ttPublicUser(u) { if (!u) return null; const c = Object.assign({}, u); delete c.pass; delete c.pin; delete c.passHash; delete c.pinHash; return c; }
 function ttCleanText(s, max) { return String(s == null ? '' : s).replace(/[<>&"'`\\]/g, '').replace(/\s+/g, ' ').trim().slice(0, max || 60); }
 function ttEscHtml(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
 window.ttEscHtml = ttEscHtml;
@@ -1339,8 +1339,8 @@ async function processRegister() {
   const pass = document.getElementById('regPass').value.trim();
   const pin = document.getElementById('regPin').value.trim();
 
-  if (!name || !/^\d{10}$/.test(mobile) || pass.length < 6 || !/^(\d{4}|\d{6})$/.test(pin)) {
-    alert("Please fill all details correctly: name, 10-digit mobile, password (min 6 characters) and a 4 or 6-digit PIN.");
+  if (!name || !/^\d{10}$/.test(mobile) || pass.length < 6 || !/^\d{4}$/.test(pin)) {
+    alert("Please fill all details correctly: name, 10-digit mobile, password (min 6 characters) and a 4-digit PIN.");
     return;
   }
   if (TT_ROLES.indexOf(role) < 0) { alert("Invalid role selected."); return; }
@@ -1410,7 +1410,7 @@ window.refreshAllData = refreshAllData;
 /* DISTINCT COLORS IN EMPLOYEE DROPDOWN (NAME & POSITION) */
 function populateDropdownsAndDatalists() {
   const formatEmpOption = (e) => {
-    return `<option value="${ttEscHtml(e.name)}" style="font-weight:700; color:#0a2540;">${ttEscHtml(e.name)} — [${e.role}]</option>`;
+    return `<option value="${e.name}" style="font-weight:700; color:#0a2540;">${e.name} — [${e.role}]</option>`;
   };
 
   document.querySelectorAll('.emp-dropdown').forEach(sel => {
@@ -1569,7 +1569,7 @@ async function editStaffDetailsPrompt(empId) {
   const newName = ttCleanText(prompt("Update Staff Full Name:", emp.name) || '', 50);
   if (!newName) return;
   const newRole = (prompt("Update Role (" + TT_ROLES.join(' / ') + "):", emp.role) || '').trim();
-  const newPass = String(await (window.ttAskSecret ? ttAskSecret("New password (leave blank to keep the current one, min 6 characters)") : Promise.resolve(prompt("New password (leave blank to keep the current one, min 6 characters):", "")))  || '').trim();
+  const newPass = (prompt("New password (leave blank to keep the current one, min 6 characters):", "") || '').trim();
   if (newRole && TT_ROLES.indexOf(newRole) < 0) { alert("Invalid role. Nothing was changed."); return; }
   if (newPass && newPass.length < 6) { alert("Password must be at least 6 characters. Nothing was changed."); return; }
   const admins = registeredEmployees.filter(e => String(e.role).trim().toLowerCase() === 'admin');
@@ -1599,6 +1599,7 @@ function deleteStaffPrompt(empId) {
   if (confirm("Confirm permanent removal of this staff account?")) {
     registeredEmployees = registeredEmployees.filter(e => e.id !== empId);
     setStored("STAFF", registeredEmployees);
+    try { if (window.cloudSync && window.cloudSync.deleteItem) window.cloudSync.deleteItem('STAFF', empId); } catch (e) {}   /* v41: delete from cloud too, else it comes back */
     openStaffManageModal();
     refreshAllData();
     alert("Staff permanently deleted.");
@@ -1667,6 +1668,9 @@ function recalcLedgerTotalFromItems() {
   if (!box) return;
   let sum = 0;
   box.querySelectorAll('.tt-ledger-item-total').forEach(inp => { sum += parseFloat(inp.value) || 0; });
+  /* v42 (B4): keep the courier charge and the whole-rupee round-off, exactly like the order screen */
+  const _o = ordersData.find(x => String(x.id) === String(document.getElementById('editLedgerInvId').value));
+  sum = Math.round(Math.round((sum + (_o ? (Number(_o.courierCharge) || 0) : 0)) * 100) / 100);
   document.getElementById('editLedgerTotalAmt').value = sum;
   calcEditLedgerBalance();
 }
@@ -1691,12 +1695,8 @@ function saveAdminLedgerInvoice() {
       const qty = parseFloat(row.querySelector('.tt-ledger-item-qty').value) || 0;
       const total = parseFloat(row.querySelector('.tt-ledger-item-total').value) || 0;
       if (name) {
-        const idx = newItems.length, old = (o.items || [])[idx];
-        const keep = (old && String(old.name || '').trim().toLowerCase() === name.toLowerCase()) ? old : ((o.items || []).find(x => String(x.name || '').trim().toLowerCase() === name.toLowerCase() && !newItems.some(y => y.__src === x)) || null);
-        const ni = Object.assign({}, keep || {}, { name, qty, total });   // v41: keep id / hsn / mrp / gstRate of the line (was dropped)
-        if (keep && qty > 0) { ni.rate = ttR2(total / qty); if (keep.mrp > 0 && ni.rate < keep.mrp) ni.disc = ttR2((1 - ni.rate / keep.mrp) * 100); }
-        Object.defineProperty(ni, '__src', { value: keep, enumerable: false });
-        newItems.push(ni);
+        const old = (o.items || [])[newItems.length];   /* v42 (B4): keep id / HSN / MRP / discount of the same line */
+        newItems.push(old && String(old.name) === name ? Object.assign({}, old, { qty, total }) : { name, qty, total });
       }
     });
     o.items = newItems;
@@ -1719,8 +1719,10 @@ function deleteAdminLedgerInvoice(ordId) {
     return;
   }
   if (confirm(`Confirm permanent deletion of Invoice ${ordId} from ledger?`)) {
+    if (typeof ttRestoreStockForOrder === 'function') ttRestoreStockForOrder(ordersData.find(x => x.id === ordId));   /* v42 (B2) */
     ordersData = ordersData.filter(x => x.id !== ordId);
     setStored("ORDERS", ordersData);
+    try { if (window.cloudSync && window.cloudSync.deleteItem) window.cloudSync.deleteItem('ORDERS', ordId); } catch (e) {}   /* v41: delete from cloud too, else it comes back */
     renderBilling('all');
     renderDashboard();
     renderOrders();
@@ -1732,7 +1734,7 @@ function renderDashboard() {
   // SKELETON LOADER: pehli baar real data aa jaye to shimmer placeholder hata do
   const skel = document.getElementById('ttDashSkeleton');
   if (skel) skel.style.display = 'none';
-  const today = ttYmd(new Date());
+  const today = ttToday();
   let todayRecv = 0;
   let totalDue = 0;
 
@@ -1778,7 +1780,7 @@ function renderDashboard() {
       row.onclick = item.action;
       row.innerHTML = `
         <div>
-          <strong style="color:var(--text-main); font-size:13px;">${ttEscHtml(item.title)}</strong>
+          <strong style="color:var(--text-main); font-size:13px;">${item.title}</strong>
           <div style="font-size:11px; color:var(--text-muted); margin-top:2px;">${item.sub}</div>
         </div>
         <button class="btn btn-outline btn-sm">View →</button>
@@ -1941,17 +1943,16 @@ function handleCustomerAutocomplete(inputEl, targetInputId) {
     const nameMatch = c.name && c.name.toLowerCase().includes(val);
     const phoneMatch = c.phone && String(c.phone).includes(val);
     const personMatch = c.person && c.person.toLowerCase().includes(val);
-    const contactMatch = Array.isArray(c.contacts) && c.contacts.some(k => (k.name && String(k.name).toLowerCase().includes(val)) || (k.phone && String(k.phone).includes(val)));   // v41: extra contacts
-    return nameMatch || phoneMatch || personMatch || contactMatch;
+    return nameMatch || phoneMatch || personMatch;
   }).slice(0, 10);
 
   let html = matches.map(c => `
-    <div class="suggestion-item" onmousedown="selectCustomerSuggestion('${targetInputId}', '${ttEnc(c.name || '')}', '${c.phone || ''}')">
+    <div class="suggestion-item" onmousedown="selectCustomerSuggestion('${targetInputId}', '${encodeURIComponent(c.name || '')}', '${c.phone || ''}')">
       <div style="flex:1;">
-        <strong style="font-size:13px; color:var(--text-main);">${ttEscHtml(c.name || '')}</strong>
-        <div class="suggestion-sub">${(c.person && c.person !== c.name) ? ttEscHtml(c.person) + ' | ' : ''}📍 ${ttEscHtml(c.address || '')}${(Array.isArray(c.contacts) && c.contacts.length) ? ' | 📇 +' + c.contacts.length : ''}</div>
+        <strong style="font-size:13px; color:var(--text-main);">${c.name || ''}</strong>
+        <div class="suggestion-sub">${(c.person && c.person !== c.name) ? c.person + ' | ' : ''}📍 ${c.address || ''}</div>
       </div>
-      <span class="badge badge-info" style="font-size:10px;">${ttEscHtml(c.phone || '')}</span>
+      <span class="badge badge-info" style="font-size:10px;">${c.phone || ''}</span>
     </div>
   `).join('');
 
@@ -1995,9 +1996,9 @@ function handleMachineAutocomplete(inputEl, targetInputId) {
   if (combined.length === 0) { box.style.display = 'none'; return; }
 
   box.innerHTML = combined.map(m => `
-    <div class="suggestion-item" onmousedown="selectMachineSuggestion('${targetInputId}', '${ttEnc(m.name || '')}', ${m.price || 0})">
+    <div class="suggestion-item" onmousedown="selectMachineSuggestion('${targetInputId}', '${encodeURIComponent(m.name || '')}', ${m.price || 0})">
       <div style="flex:1;">
-        <strong style="color:var(--text-main);">🚜 ${ttEscHtml(m.name)}</strong>
+        <strong style="color:var(--text-main);">🚜 ${m.name}</strong>
         <div class="suggestion-sub">${m.sub}</div>
       </div>
       <strong style="color:var(--primary); font-size:12.5px;">₹${Number(m.price || 0).toLocaleString('en-IN')}</strong>
@@ -2033,9 +2034,9 @@ function handleOrderItemInput(inputEl) {
   ).slice(0, 8);
 
   let html = matches.map(p => `
-    <div class="suggestion-item" onmousedown="selectOrderItemSuggestion(this, '${ttEnc(p.name || '')}', '${p.code || ''}', ${p.rate || 0}, ${p.stock || 0})">
+    <div class="suggestion-item" onmousedown="selectOrderItemSuggestion(this, '${encodeURIComponent(p.name || '')}', '${p.code || ''}', ${p.rate || 0}, ${p.stock || 0})">
       <div style="flex:1;">
-        <strong style="font-size:12.5px; color:var(--text-main);">${ttEscHtml(p.name)}</strong>
+        <strong style="font-size:12.5px; color:var(--text-main);">${p.name}</strong>
         <div class="suggestion-sub">SKU: ${p.code || 'N/A'} • <span style="color:${p.stock>0?'var(--success)':'var(--danger)'}">Stock: ${p.stock || 0}</span></div>
       </div>
       <strong style="color:var(--accent); font-size:13px; white-space:nowrap;">MRP: ₹${p.rate || 0}</strong>
@@ -2075,9 +2076,9 @@ function handlePartAutocomplete(inputEl, targetInputId) {
   if (matches.length === 0) { box.style.display = 'none'; return; }
 
   box.innerHTML = matches.map(p => `
-    <div class="suggestion-item" onmousedown="selectPartSuggestion('${targetInputId}', '${ttEnc(p.name || '')}', '${p.code || ''}')">
+    <div class="suggestion-item" onmousedown="selectPartSuggestion('${targetInputId}', '${encodeURIComponent(p.name || '')}', '${p.code || ''}')">
       <div style="flex:1;">
-        <strong style="color:var(--text-main);">${ttEscHtml(p.name)}</strong>
+        <strong style="color:var(--text-main);">${p.name}</strong>
         <div class="suggestion-sub">Code: ${p.code || 'N/A'} | Stock: ${p.stock || 0}</div>
       </div>
       <strong style="color:var(--accent);">₹${p.rate || 0}</strong>
@@ -2105,9 +2106,9 @@ document.addEventListener('click', function(e) {
 function resolveCustomerFromSearch(text) {
   if(!text) return null;
   const match = text.match(/\((\d{10})\)/);
-  if(match) return customerDatabase.find(c => c.phone === match[1]) || customerDatabase.find(c => Array.isArray(c.contacts) && c.contacts.some(k => k.phone === match[1]));
+  if(match) return customerDatabase.find(c => c.phone === match[1]);
   const t = text.toLowerCase().trim();
-  return customerDatabase.find(c => (c.name && c.name.toLowerCase() === t) || (c.phone && String(c.phone) === t) || (Array.isArray(c.contacts) && c.contacts.some(k => k.phone && String(k.phone) === t)));
+  return customerDatabase.find(c => (c.name && c.name.toLowerCase() === t) || (c.phone && String(c.phone) === t));
 }
 
 function resolvePartFromSearch(text) {
@@ -2205,7 +2206,7 @@ function renderLeads() {
     card.innerHTML = `
       <div class="card-header">
         <div>
-          <strong style="font-size:15px; color:var(--text-main);">${ttEscHtml(lead.customerName)}</strong>
+          <strong style="font-size:15px; color:var(--text-main);">${lead.customerName}</strong>
           <div style="font-size:11.5px; color:var(--text-muted);">Inquiry: ${lead.inquiryDate} | Lead Eng: <strong>${lead.handledBy}</strong></div>
         </div>
         <div style="display:flex; gap:6px; align-items:center;">
@@ -2214,9 +2215,9 @@ function renderLeads() {
           ${isAdmin ? `<button class="btn btn-danger-sm admin-only-btn" onclick="triggerAppHaptic(); deleteLeadAction('${lead.id}')">🗑️</button>` : ''}
         </div>
       </div>
-      <div style="font-size:12.5px; margin-bottom:6px;">Machine: <strong>${ttEscHtml(lead.machine)}</strong> | Quoted: <strong>₹${Number(lead.quotedPrice || 0).toLocaleString('en-IN')}</strong></div>
+      <div style="font-size:12.5px; margin-bottom:6px;">Machine: <strong>${lead.machine}</strong> | Quoted: <strong>₹${Number(lead.quotedPrice || 0).toLocaleString('en-IN')}</strong></div>
       <div style="background:var(--bg); padding:10px; border-radius:8px; font-size:12px;">
-        💬 <strong>Remarks:</strong> ${ttEscHtml(lead.remarks)} <br>
+        💬 <strong>Remarks:</strong> ${lead.remarks} <br>
         <span style="color:var(--danger); font-weight:800;">Next Followup: ${lead.followupDate}</span>
       </div>
       ${lead.status === 'Installed' ? `
@@ -2248,7 +2249,7 @@ function openLeadModal(leadObj = null) {
   } else {
     title.textContent = "New Machine Inquiry Entry";
     editId.value = "";
-    const today = ttYmd(new Date());
+    const today = ttToday();
     document.getElementById('leadCustSearchInput').value = "";
     document.getElementById('leadInqDate').value = today;
     document.getElementById('leadFollowupDate').value = today;
@@ -2284,7 +2285,7 @@ function saveLeadAction() {
     }
   } else {
     const newL = {
-      id: "LEAD-" + Math.floor(100 + Math.random() * 900),
+      id: ttUniqueId('LEAD-', leadsData),
       customerName: custName, phone, inquiryDate: inqDate, handledBy: staff, machine: mach,
       quotedPrice: price, status: "Active Inquiry", followupDate: followup, remarks: rem || "Lead registered"
     };
@@ -2303,6 +2304,7 @@ function deleteLeadAction(id) {
   if(confirm("Confirm DELETE this Lead?")) {
     leadsData = leadsData.filter(x => x.id !== id);
     setStored("LEADS", leadsData);
+    try { if (window.cloudSync && window.cloudSync.deleteItem) window.cloudSync.deleteItem('LEADS', id); } catch (e) {}   /* v41: delete from cloud too, else it comes back */
     renderLeads();
     renderDashboard();
   }
@@ -2325,7 +2327,7 @@ function switchOrderSubTab(sub) {
 function renderOrders() {
   const c = document.getElementById('ordersListContainer');
   c.innerHTML = '';
-  const today = ttYmd(new Date());
+  const today = ttToday();
   const isAdmin = isAdminUser();
 
   const pendingList = ordersData.filter(o => o.status === 'Pending');
@@ -2354,15 +2356,15 @@ function renderOrders() {
     let statusBadge = o.deliveryDate < today ? 'badge-danger' : 'badge-pending';
     let statusText = o.status === 'Pending' ? (o.deliveryDate < today ? '⚠️ Delayed' : '⏳ Pending Dispatch') : '🚫 Cancelled';
 
-    let itemsHtml = o.items.map(i => `<div>• ${ttEscHtml(i.name)} (Qty: ${i.qty}, Disc: ${i.disc || 0}%) = ₹${i.total}</div>`).join('');
+    let itemsHtml = o.items.map(i => `<div>• ${i.name} (Qty: ${i.qty}, Disc: ${i.disc || 0}%) = ₹${i.total}</div>`).join('');
 
     const card = document.createElement('div');
     card.className = 'card';
     card.innerHTML = `
       <div class="card-header">
         <div>
-          <strong style="font-size:15px; color:var(--text-main);">${ttEscHtml(o.customerName)}</strong>
-          <div style="font-size:11.5px; color:var(--text-muted);">Ref: ${o.id} | Date: ${o.orderDate} | Staff: <strong>${ttEscHtml(o.bookedBy)}</strong></div>
+          <strong style="font-size:15px; color:var(--text-main);">${o.customerName}</strong>
+          <div style="font-size:11.5px; color:var(--text-muted);">Ref: ${o.id} | Date: ${o.orderDate} | Staff: <strong>${o.bookedBy}</strong></div>
         </div>
         <div style="display:flex; gap:6px; align-items:center;">
           <span class="badge ${statusBadge}">${statusText}</span>
@@ -2381,7 +2383,7 @@ function renderOrders() {
       ${o.status === 'Pending' ? `
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
           <button class="btn btn-primary btn-sm" style="flex:1;" onclick="triggerAppHaptic(); openDeliveryProofModal('${o.id}')">📸 Deliver & Upload Proof</button>
-          <button class="btn btn-outline btn-sm" style="flex:1;" onclick="triggerAppHaptic(); openUpiModal('${esc(o.customerName)}', ${o.dueAmount > 0 ? o.dueAmount : o.totalAmount})">📱 UPI QR</button>
+          <button class="btn btn-outline btn-sm" style="flex:1;" onclick="triggerAppHaptic(); openUpiModal('${o.customerName}', ${o.dueAmount > 0 ? o.dueAmount : o.totalAmount})">📱 UPI QR</button>
           <button class="btn btn-wa btn-sm" style="flex:1;" onclick="triggerAppHaptic(); shareOrderWhatsApp('${o.id}')">💬 WhatsApp</button>
           <button class="btn btn-danger-sm btn-sm" style="flex:1;" onclick="triggerAppHaptic(); cancelOrderAction('${o.id}')">🚫 Cancel</button>
         </div>
@@ -2422,11 +2424,11 @@ function openOrderModal(orderObj = null) {
     document.getElementById('ordTaxType').value = orderObj.taxType || 'INTRA';
     document.getElementById('ordCourierCharge').value = orderObj.courierCharge || 0;
     ttPayProofs = (orderObj.payProofs || []).slice();
-    orderObj.items.forEach(it => addOrderItemRow(it.name, it.qty, it.mrp || it.rate, it.disc || 0, it.rate, it.gstRate));
+    orderObj.items.forEach(it => addOrderItemRow(it.name, it.qty, it.mrp || it.rate, it.disc || 0, it.rate));
   } else {
     title.textContent = "New Multi-Item Product Order";
     editId.value = "";
-    const today = ttYmd(new Date());
+    const today = ttToday();
     document.getElementById('ordCustSearchInput').value = "";
     document.getElementById('ordDate').value = today;
     document.getElementById('ordDelDate').value = today;
@@ -2443,22 +2445,20 @@ function openOrderModal(orderObj = null) {
 }
 function closeOrderModal() { ttCloseSheetModal('orderModal'); }
 
-function addOrderItemRow(itemName = "", qty = 1, mrp = 0, disc = 0, rate = null, gst = null) {
-  const gstVal = (gst === null || gst === undefined || gst === "" || isNaN(parseFloat(gst))) ? 18 : parseFloat(gst);   // v41: GST % of this line (18 unless changed)
+function addOrderItemRow(itemName = "", qty = 1, mrp = 0, disc = 0, rate = null) {
   const tbody = document.getElementById('orderItemsTbody');
   const tr = document.createElement('tr');
 
   tr.innerHTML = `
     <td class="autocomplete-wrapper">
-      <input type="text" class="item-product-input" value="${ttEscHtml(itemName)}" placeholder="Type product name..." oninput="handleOrderItemInput(this)">
+      <input type="text" class="item-product-input" value="${itemName}" placeholder="Type product name..." oninput="handleOrderItemInput(this)">
       <div class="solid-suggestion-box"></div>
       <div class="item-stock-warning" style="font-size:10px; color:var(--text-muted); margin-top:2px;"></div>
     </td>
-    <td><input type="number" class="item-qty" value="${qty}" min="0" step="any" inputmode="decimal" oninput="calcOrderTotals()" style="width:60px; font-size:13px; font-weight:700;"></td>
+    <td><input type="number" class="item-qty" value="${qty}" min="1" oninput="calcOrderTotals()" style="width:60px; font-size:13px; font-weight:700;"></td>
     <td><input type="number" class="item-mrp" value="${mrp}" step="any" oninput="calcOrderTotals()" style="width:75px; font-size:13px; font-weight:700;"></td>
     <td><input type="number" class="item-disc" value="${disc}" min="0" max="100" step="any" oninput="this.closest('tr').dataset.src='disc'; calcOrderTotals()" style="width:65px; font-size:13px; font-weight:700;"></td>
     <td><input type="number" class="item-rate" step="any" oninput="this.closest('tr').dataset.src='rate'; calcOrderTotals()" style="width:80px; font-size:13px; font-weight:700;"></td>
-    <td class="item-gst-td"><input type="number" class="item-gst" list="tt41GstList" value="${gstVal}" min="0" max="40" step="any" inputmode="decimal" oninput="this.closest('tr').dataset.gst='1'; calcOrderTotals()" style="width:60px; font-size:13px; font-weight:700;"></td>
     <td class="item-row-total" style="font-weight:bold; font-size:12.5px;">₹0</td>
     <td><button class="btn btn-danger-sm" onclick="triggerAppHaptic(); this.closest('tr').remove(); calcOrderTotals();">✕</button></td>
   `;
@@ -2527,9 +2527,7 @@ function calcOrderBalance() {
    format, but retry until the id is unused (and widen to 4+ digits only if all 900 short ids are taken). */
 function ttNewOrderId() {
   var used = {}; (ordersData || []).forEach(function (o) { if (o && o.id != null) used[String(o.id).toLowerCase()] = 1; });
-  /* v41: 6-digit random id (was 3-digit: two phones could pick the same id and one bill overwrote the other) */
-  for (var i = 0; i < 80; i++) { var id = 'ORD-' + Math.floor(100000 + Math.random() * 900000); if (!used[id.toLowerCase()]) return id; }
-  return 'ORD-' + Date.now();
+  return ttUniqueId('ORD-', ordersData);   /* v42 (A3): 4-digit ids (9000 slots), never one that already exists */
 }
 function saveOrderAction() {
   const editId = document.getElementById('editOrderId').value;
@@ -2549,7 +2547,7 @@ function saveOrderAction() {
   let items = [];
   document.querySelectorAll('#orderItemsTbody tr').forEach(r => {
     const pName = r.querySelector('.item-product-input').value.trim();
-    const qty = parseFloat(r.querySelector('.item-qty').value) || 0;   // v41: was parseInt (1.5 became 1 but the total used 1.5)
+    const qty = parseInt(r.querySelector('.item-qty').value) || 0;
     const mrp = parseFloat(r.querySelector('.item-mrp').value) || 0;
     const disc = parseFloat(r.querySelector('.item-disc').value) || 0;
     const rate = parseFloat(r.querySelector('.item-rate').value) || 0;
@@ -2557,7 +2555,7 @@ function saveOrderAction() {
 
     if(pName && qty > 0) {
       items.push({
-        id: part ? part.id : (Date.now() + items.length),   // v42.3: two free-text lines in one save no longer share an id
+        id: part ? part.id : Date.now(),
         name: part ? part.name : pName,
         hsn: part ? (part.hsn || "84139190") : "84139190",
         qty, mrp, disc, rate, total: ttR2(qty * rate)
@@ -2566,6 +2564,7 @@ function saveOrderAction() {
   });
 
   if(!custSearch || items.length === 0) { alert("Please select a Customer and add at least one item!"); return; }
+  if (recv > total + 0.5) { alert("Advance received (₹" + recv + ") cannot be more than the order total (₹" + total + ")."); return; }   /* v42 (B6) */
 
   const custName = cust ? cust.name : custSearch.split('(')[0].trim();
   const phone = cust ? cust.phone : "";
@@ -2615,7 +2614,7 @@ function openDeliveryProofModal(ordId) {
   preview.src = "";
   preview.style.display = 'none';
   document.getElementById('confirmDeliveryBtn').disabled = true;
-  document.getElementById('deliveryManualDate').value = ttYmd(new Date());
+  document.getElementById('deliveryManualDate').value = ttToday();
   document.getElementById('deliveryProofModal').style.display = 'flex';
 }
 function closeDeliveryProofModal() {
@@ -2646,15 +2645,20 @@ function executeConfirmedDelivery() {
   }
   const o = ordersData.find(x => x.id === ordId);
   if(!o) return;
+  /* v42 (B3): already delivered (other phone / after sync) -> do NOT take stock out a second time */
+  if (o.status === 'Delivered') { closeDeliveryProofModal(); renderOrders(); alert("This order is already marked Delivered."); return; }
 
+  /* v42 (B3): stock may go below 0 (shows -1 when sold at 0 and comes back up when new stock is added); a matching id is preferred over a matching name; the quantity taken out is remembered so it can be put back if the bill is deleted */
+  const stockUsed = [];
   o.items.forEach(it => {
-    const p = ttFindStock(it);   // v41: id first, then name
-    if(p) { p.stock = ttR2((Number(p.stock) || 0) - (Number(it.qty) || 0)); }   // v42.1: stock may go negative
+    const p = sampleInventory.find(x => x.id === it.id) || sampleInventory.find(x => x.name === it.name);
+    if (p) { p.stock = (Number(p.stock) || 0) - (Number(it.qty) || 0); stockUsed.push({ id: p.id, qty: Number(it.qty) || 0 }); }
   });
+  o.stockUsed = stockUsed;
 
   const chosenDate = document.getElementById('deliveryManualDate').value;
   o.status = "Delivered";
-  o.deliveredDate = chosenDate || ttYmd(new Date());
+  o.deliveredDate = chosenDate || ttToday();
   o.deliveryProofPhoto = currentDeliveryPhotoBase64;
   o.deliveredAt = getNowStr();
   o.deliveredBy = currentUser ? currentUser.name : 'Staff';
@@ -2723,11 +2727,15 @@ function executeConfirmedPaymentCollection() {
 
   const o = ordersData.find(x => x.id === ordId);
   if (!o) return;
+  /* v42 (B6): block more than the pending due, and block a double tap from saving the same payment twice */
+  const dueNow = Math.max(0, (Number(o.totalAmount) || 0) - (Number(o.recvAmount) || 0));
+  if (amt > dueNow + 0.5) { alert("Amount ₹" + amt + " is more than the pending due ₹" + dueNow.toFixed(2) + " of this bill. Please enter the correct amount."); return; }
+  if (window.__ttPayBusy) return; window.__ttPayBusy = true; setTimeout(function () { window.__ttPayBusy = false; }, 2500);
 
   o.recvAmount = (o.recvAmount || 0) + amt;
   o.dueAmount = Math.max(0, o.totalAmount - o.recvAmount);
   o.lastPaymentProof = currentPaymentProofBase64;
-  o.lastPaymentDate = ttYmd(new Date());
+  o.lastPaymentDate = ttToday();
   o.payMode = payModeChosen;
   o.payments = Array.isArray(o.payments) ? o.payments : [];
   o.payments.push({ amount: amt, mode: payModeChosen, at: getNowStr(), by: currentUser ? currentUser.name : 'Staff', photo: currentPaymentProofBase64 });
@@ -2761,8 +2769,10 @@ function executeConfirmedPaymentCollection() {
 function deleteOrderAction(id) {
   if (!isAdminUser()) { alert("Admin only!"); return; }
   if(confirm("Confirm DELETE order?")) {
+    if (typeof ttRestoreStockForOrder === 'function') ttRestoreStockForOrder(ordersData.find(x => x.id === id));   /* v42 (B2) */
     ordersData = ordersData.filter(x => x.id !== id);
     setStored("ORDERS", ordersData);
+    try { if (window.cloudSync && window.cloudSync.deleteItem) window.cloudSync.deleteItem('ORDERS', id); } catch (e) {}   /* v41: delete from cloud too, else it comes back */
     renderOrders();
     renderBilling('all');
   }
@@ -2796,7 +2806,7 @@ function shareOrderWhatsApp(ordId) {
   const o = ordersData.find(x => x.id === ordId);
   if(!o) return;
   const itemsTextPlain = o.items.map(i => `${i.name} (x${i.qty}, Disc:${i.disc || 0}%) - Rs.${i.total}`).join('\n');
-  const plainMsg = `TWIN TOWN EXPRESS SERVICES PVT LTD\nInvoice: ${window.ttInvNo ? ttInvNo(o) : o.id}\nCustomer: ${o.customerName}\n-----------------------\nItems:\n${itemsTextPlain}\n-----------------------\nTotal Bill: Rs.${o.totalAmount}\nPaid: Rs.${o.recvAmount}\nDue: Rs.${o.dueAmount}\n\nRasulgarh, Bhubaneswar`;
+  const plainMsg = `TWIN TOWN EXPRESS SERVICES PVT LTD\nInvoice: ${o.id}\nCustomer: ${o.customerName}\n-----------------------\nItems:\n${itemsTextPlain}\n-----------------------\nTotal Bill: Rs.${o.totalAmount}\nPaid: Rs.${o.recvAmount}\nDue: Rs.${o.dueAmount}\n\nRasulgarh, Bhubaneswar`;
   ttNativeShareOrFallback(
     { title: `TTESPL Invoice ${o.id}`, text: plainMsg },
     function () {
@@ -2848,7 +2858,7 @@ function executeInvoicePrint() {
 }
 
 function downloadBusinessSummaryReport() {
-  const today = ttYmd(new Date());
+  const today = ttToday();
   const delivered = ordersData.filter(o => o.status === 'Delivered');
   const totalBilled = delivered.reduce((s, o) => s + o.totalAmount, 0);
   const totalRecv = delivered.reduce((s, o) => s + o.recvAmount, 0);
@@ -2901,7 +2911,7 @@ function openInvoicePrintModal(ordId) {
 function closeInvoicePrintModal() { document.getElementById('invoicePrintModal').style.display = 'none'; }
 
 function openDailyCashClosingModal() {
-  const today = ttYmd(new Date());
+  const today = ttToday();
   document.getElementById('closeSummaryDate').textContent = today;
   document.getElementById('closeSummaryStaff').textContent = currentUser ? currentUser.name : "Staff";
 
@@ -2933,7 +2943,7 @@ function sendClosingSummaryWhatsApp() {
 function renderServices() {
   const c = document.getElementById('serviceListContainer');
   c.innerHTML = '';
-  const today = ttYmd(new Date());
+  const today = ttToday();
   const isAdmin = isAdminUser();
 
   if (serviceCallsData.length === 0) {
@@ -2962,7 +2972,7 @@ function renderServices() {
     card.innerHTML = `
       <div class="card-header">
         <div>
-          <strong style="font-size:15px; color:var(--text-main);">${ttEscHtml(s.customerName)}</strong>
+          <strong style="font-size:15px; color:var(--text-main);">${s.customerName}</strong>
           <div style="font-size:11.5px; color:var(--text-muted);">Call: ${s.recvDate} | Tech: <strong>${s.attendedBy}</strong></div>
         </div>
         <div style="display:flex; gap:6px; align-items:center;">
@@ -2971,8 +2981,8 @@ function renderServices() {
           ${isAdmin ? `<button class="btn btn-danger-sm admin-only-btn" onclick="triggerAppHaptic(); deleteServiceAction('${s.id}')">🗑️</button>` : ''}
         </div>
       </div>
-      <div style="font-size:12.5px; margin-bottom:6px;"><strong>Machine:</strong> ${ttEscHtml(s.machine)}</div>
-      <div style="font-size:12px; margin-bottom:10px;"><strong>Issue:</strong> ${ttEscHtml(s.problem)}</div>
+      <div style="font-size:12.5px; margin-bottom:6px;"><strong>Machine:</strong> ${s.machine}</div>
+      <div style="font-size:12px; margin-bottom:10px;"><strong>Issue:</strong> ${s.problem}</div>
       ${s.status === 'Work Completed' ? `<div style="background:var(--success-bg); padding:8px; border-radius:8px; font-size:11.5px; margin-bottom:6px;">✅ <strong>Done:</strong> ${s.actionDone}</div>
         ${s.stockDeducted ? `<div style="font-size:10.5px; color:var(--text-muted); margin-bottom:6px;">📦 <strong>Part used:</strong> ${esc(s.partUsed || '')} x${s.partQty || 1} <span class="badge badge-info" style="font-size:9px;">Stock Auto-Deducted</span></div>` : ''}
         <div style="display:flex; gap:6px;">
@@ -3003,7 +3013,7 @@ function openServiceCallModal(srvObj = null) {
   } else {
     title.textContent = "New Service / Repair Call";
     editId.value = "";
-    const today = ttYmd(new Date());
+    const today = ttToday();
     document.getElementById('srvCustSearchInput').value = "";
     document.getElementById('srvRecvDate').value = today;
     document.getElementById('srvTargetDate').value = today;
@@ -3063,7 +3073,7 @@ function saveServiceAction() {
       s.recvDate = rDate; s.targetDate = tDate; s.status = status; s.problem = prob; s.actionDone = actDone;
       s.partUsed = partSearch; s.partQty = partQty;
       if (linkedPart && !alreadyDeducted) {
-        linkedPart.stock = ttR2((Number(linkedPart.stock) || 0) - (Number(partQty) || 0));
+        linkedPart.stock = Math.max(0, (linkedPart.stock || 0) - partQty);
         linkedPart.stockAudit = linkedPart.stockAudit || [];
         linkedPart.stockAudit.unshift({ by: staff || (currentUser ? currentUser.name : 'Staff'), time: getNowStr(), note: `-${partQty} used in Service Call ${s.id} (${custName})` });
         s.stockDeducted = true;
@@ -3074,13 +3084,13 @@ function saveServiceAction() {
     }
   } else {
     const newS = {
-      id: "SRV-" + Math.floor(100 + Math.random() * 900),
+      id: ttUniqueId('SRV-', serviceCallsData),
       customerName: custName, phone, machine: mach || "HPW Pump", recvDate: rDate,
       targetDate: tDate, status, problem: prob, attendedBy: staff, actionDone: actDone,
       partUsed: partSearch, partQty: partQty
     };
     if (linkedPart) {
-      linkedPart.stock = ttR2((Number(linkedPart.stock) || 0) - (Number(partQty) || 0));
+      linkedPart.stock = Math.max(0, (linkedPart.stock || 0) - partQty);
       linkedPart.stockAudit = linkedPart.stockAudit || [];
       linkedPart.stockAudit.unshift({ by: staff || (currentUser ? currentUser.name : 'Staff'), time: getNowStr(), note: `-${partQty} used in Service Call ${newS.id} (${custName})` });
       newS.stockDeducted = true;
@@ -3110,6 +3120,7 @@ function deleteServiceAction(id) {
   if(confirm("Confirm DELETE service?")) {
     serviceCallsData = serviceCallsData.filter(x => x.id !== id);
     setStored("SERVICES", serviceCallsData);
+    try { if (window.cloudSync && window.cloudSync.deleteItem) window.cloudSync.deleteItem('SERVICES', id); } catch (e) {}   /* v41: delete from cloud too, else it comes back */
     renderServices();
   }
 }
@@ -3170,14 +3181,13 @@ function renderStockList() {
       card.onclick = () => { triggerAppHaptic(); ttCustDash(cust.id); };
       card.innerHTML = `
         <div class="card-header">
-          <div><strong>${ttEscHtml(cust.name)}</strong>${(cust.source === 'online' || cust.online) ? ' <span style="font-size:10px;font-weight:800;color:#0369a1;background:rgba(14,165,233,.15);border-radius:999px;padding:2px 7px;">🌐 Online</span>' : ''}<div style="font-size:11px; color:var(--text-muted);">${ttEscHtml(cust.phone)}</div></div>
+          <div><strong>${cust.name}</strong><div style="font-size:11px; color:var(--text-muted);">${cust.phone}</div></div>
           <div style="display:flex; gap:6px;">
             <button class="btn btn-outline btn-sm" onclick="event.stopPropagation(); triggerAppHaptic(); ttCustDash(${cust.id})">📊 Dashboard</button>
             <button class="btn btn-outline btn-sm" onclick="event.stopPropagation(); triggerAppHaptic(); editCustomerPrompt(${cust.id})">✏️ Edit</button>
-            ${isAdmin ? `<button class="btn btn-danger-sm btn-sm" onclick="event.stopPropagation(); triggerAppHaptic(); ttDeleteCustomer('${esc(String(cust.id))}')">🗑️</button>` : ''}
           </div>
         </div>
-        <div style="font-size:11.5px; color:var(--text-muted);">📍 ${ttEscHtml(cust.address || 'Odisha')} | GSTIN: ${ttEscHtml(cust.gst || 'Unregistered')}</div>${window.ttContactsLine ? ttContactsLine(cust) : ''}${window.ttCustActions ? ttCustActions(cust) : ''}
+        <div style="font-size:11.5px; color:var(--text-muted);">📍 ${cust.address || 'Odisha'} | GSTIN: ${cust.gst || 'Unregistered'}</div>
       `;
       c.appendChild(card);
     });
@@ -3203,11 +3213,11 @@ function renderStockList() {
       <div style="display:flex; justify-content:space-between; align-items:flex-start;">
         <div>
           <span style="font-size:11px; font-weight:700; color:var(--cyan);">${item.code || ''}</span>
-          <strong style="font-size:14px; color:var(--text-main); display:block;">${ttEscHtml(item.name)}</strong>
+          <strong style="font-size:14px; color:var(--text-main); display:block;">${item.name}</strong>
           <div style="font-size:11px; color:var(--text-muted); display:flex; align-items:center; gap:6px;">${item.category}${ttBrandBadge(item.name)}</div>
         </div>
         <div style="text-align:right;">
-          <span class="badge ${item.stock <= ttLowLimit(item) ? 'badge-danger low-stock-pulse' : 'badge-delivered'}">${item.stock} in stock</span>
+          <span class="badge ${item.stock <= 5 ? 'badge-danger low-stock-pulse' : 'badge-delivered'}">${item.stock} in stock</span>
           <div style="font-size:13.5px; font-weight:800; color:var(--text-main); margin-top:4px;">MRP: ₹${item.rate || 0}</div>
         </div>
       </div>
@@ -3217,7 +3227,7 @@ function renderStockList() {
         ${isAdmin ? `<button class="btn btn-danger-sm admin-only-btn" onclick="event.stopPropagation(); triggerAppHaptic(); deleteStockItem(${item.id})">🗑️</button>` : ''}
       </div>
     `;
-    if (item.stock <= ttLowLimit(item)) card.classList.add('low-stock-card-pulse');
+    if (item.stock <= 5) card.classList.add('low-stock-card-pulse');
     c.appendChild(card);
   });
 }
@@ -3255,16 +3265,16 @@ function filterStockList(val) {
       <div style="display:flex; justify-content:space-between; align-items:flex-start;">
         <div>
           <span style="font-size:11px; font-weight:700; color:var(--cyan);">${item.code || ''}</span>
-          <strong style="font-size:14px; color:var(--text-main); display:block;">${ttEscHtml(item.name)}</strong>
+          <strong style="font-size:14px; color:var(--text-main); display:block;">${item.name}</strong>
           <div style="font-size:11px; color:var(--text-muted);">${item.category || item.phone || ''}</div>
         </div>
         <div style="text-align:right;">
-          ${item.stock !== undefined ? `<span class="badge ${item.stock <= ttLowLimit(item) ? 'badge-danger low-stock-pulse' : 'badge-delivered'}">${item.stock} in stock</span>` : ''}
+          ${item.stock !== undefined ? `<span class="badge ${item.stock <= 5 ? 'badge-danger low-stock-pulse' : 'badge-delivered'}">${item.stock} in stock</span>` : ''}
           <div style="font-size:13.5px; font-weight:800; color:var(--text-main); margin-top:4px;">${item.rate ? 'MRP: ₹' + item.rate : (item.address || '')}</div>
         </div>
       </div>
     `;
-    if (item.stock !== undefined && item.stock <= ttLowLimit(item)) card.classList.add('low-stock-card-pulse');
+    if (item.stock !== undefined && item.stock <= 5) card.classList.add('low-stock-card-pulse');
     c.appendChild(card);
   });
 }
@@ -3326,14 +3336,14 @@ function saveStockItemAction() {
   const name = document.getElementById('stkName').value.trim();
   const code = document.getElementById('stkCode').value.trim();
   const cat = document.getElementById('stkCategory').value.trim() || "Spares";
-  const stock = Math.round((parseFloat(document.getElementById('stkQty').value) || 0) * 1000) / 1000;   // v42.1: negative allowed   // v41: decimal stock (litres / kg) allowed
+  const stock = parseInt(document.getElementById('stkQty').value) || 0;
   const dealerPrice = parseFloat(document.getElementById('stkDealerRate').value) || 0;
   const rate = parseFloat(document.getElementById('stkRate').value) || 0;
 
   if(!name || !code) { alert("Please enter name and code!"); return; }
 
   if(editId) {
-    const item = sampleInventory.find(x => String(x.id) === String(editId));
+    const item = sampleInventory.find(x => x.id === parseInt(editId));
     if(item) { item.name = name; item.code = code; item.category = cat; item.stock = stock; item.dealerPrice = dealerPrice; item.rate = rate; item.machine = document.getElementById('stkMachine').value.trim(); item.hsn = document.getElementById('stkHsn').value.trim() || item.hsn || '84139190'; item.desc = document.getElementById('stkDesc').value.trim(); }
   } else {
     sampleInventory.unshift({ id: Date.now(), name, code, category: cat, stock, dealerPrice, rate, machine: document.getElementById('stkMachine').value.trim(), hsn: document.getElementById('stkHsn').value.trim() || '84139190', desc: document.getElementById('stkDesc').value.trim() });

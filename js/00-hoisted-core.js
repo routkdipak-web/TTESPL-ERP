@@ -1,13 +1,8 @@
 /* Top-level helper functions that other modules call while loading (kept first so load order works). */
 
-/* v41: LOCAL calendar date (YYYY-MM-DD). Old code used toISOString() which is UTC, so between 12:00am and 5:30am IST the date was yesterday. */
-function ttYmd(d) {
-  d = d ? new Date(d) : new Date();
-  if (isNaN(d.getTime())) d = new Date();
-  var m = d.getMonth() + 1, day = d.getDate();
-  return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (day < 10 ? '0' : '') + day;
-}
-window.ttYmd = ttYmd;
+/* v42 (B1): local (IST) calendar date. toISOString() is UTC, which is YESTERDAY between 00:00 and 05:30 IST. */
+function ttYmd(d) { d = d || new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+function ttToday() { return ttYmd(new Date()); }
 
 
 function openQuotationModal() {
@@ -17,25 +12,21 @@ function openQuotationModal() {
   ttUpdateQuotSerialLabel();
 }
 
-/* v41: low-stock limit of ONE item = its own "Minimum stock" if set, else the global Low-stock level from Settings (the Stock cards used a fixed 5 before). */
-function ttLowLimit(item) {
-  var own = item && Number(item.minStock); if (own > 0) return own;
-  var g = 5; try { g = Number(window.ttFeat && ttFeat.get('lowThreshold')) || 5; } catch (e) {}
-  return g;
+/* v42 (A2/A3): ids like ORD-4821 / LEAD-7305 / SRV-1190. 4 digits = 9000 slots (was 900) and a number that already exists is never reused. */
+function ttUniqueId(prefix, list) {
+  var used = {}; (list || []).forEach(function (o) { if (o && o.id != null) used[String(o.id).toLowerCase()] = 1; });
+  for (var i = 0; i < 200; i++) { var id = prefix + Math.floor(1000 + Math.random() * 9000); if (!used[id.toLowerCase()]) return id; }
+  for (var n = 10000; n < 10000000; n++) { var id2 = prefix + n; if (!used[id2.toLowerCase()]) return id2; }
+  return prefix + Date.now();
 }
-window.ttLowLimit = ttLowLimit;
-
-/* v41: find the stock item of a bill line: by id first, then by exact name (the old code matched "id OR name", which could pick another item that has the same name) */
-function ttFindStock(it) {
-  var inv = (typeof sampleInventory !== 'undefined' && Array.isArray(sampleInventory)) ? sampleInventory : [];
-  if (!it) return null;
-  if (it.id != null) { for (var i = 0; i < inv.length; i++) if (String(inv[i].id) === String(it.id)) return inv[i]; }
-  var nm = String(it.name || '').trim().toLowerCase(); if (!nm) return null;
-  for (var j = 0; j < inv.length; j++) if (String(inv[j].name || '').trim().toLowerCase() === nm) return inv[j];
-  return null;
+/* v42 (B2): put the stock back when a Delivered bill is deleted */
+function ttRestoreStockForOrder(o) {
+  try {
+    if (!o || o.status !== 'Delivered' || o.stockRestored || typeof sampleInventory === 'undefined') return;
+    var used = Array.isArray(o.stockUsed) ? o.stockUsed : (o.items || []).map(function (it) { var p = sampleInventory.find(function (x) { return x.id === it.id; }) || sampleInventory.find(function (x) { return x.name === it.name; }); return p ? { id: p.id, qty: Number(it.qty) || 0 } : null; }).filter(Boolean);
+    var n = 0;
+    used.forEach(function (u) { var p = sampleInventory.find(function (x) { return x.id === u.id; }); if (p) { p.stock = (Number(p.stock) || 0) + (Number(u.qty) || 0); n++; } });
+    if (n) { setStored('INVENTORY', sampleInventory); if (typeof renderStockList === 'function') renderStockList(); }
+    o.stockRestored = true;
+  } catch (e) { console.warn('ttRestoreStockForOrder', e); }
 }
-window.ttFindStock = ttFindStock;
-
-/* v42.2: encodeURIComponent leaves ' ! ( ) * untouched, which breaks inline onclick strings (e.g. customer "Gugu's Auto"). Use this inside inline handlers. */
-function ttEnc(s) { return encodeURIComponent(s).replace(/[!'()*]/g, function (c) { return '%' + c.charCodeAt(0).toString(16).toUpperCase(); }); }
-window.ttEnc = ttEnc;
