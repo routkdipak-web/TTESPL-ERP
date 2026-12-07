@@ -821,6 +821,10 @@ async function importLedgerFromJson(preData, skipConfirm) {   /* v43: preData = 
     groups.get(inv).push(nrow);
   });
 
+  /* v47: optional "Remove Old Bill" column (first row of a bill) = id of the duplicate app bill (ORD-xxxx) that this imported bill replaces */
+  const dupPairs = [];
+  groups.forEach((list, inv) => { const rid = list.map(r => r.removeoldbill).find(v => v); if (rid) dupPairs.push({ twinId: inv, ordId: String(rid).trim() }); });
+
   if (!skipConfirm && !confirm(`${rows.length} rows contain ${groups.size} bills. Import them into the ledger?\n(Invoices whose number already exists in the app will be skipped.)`)) return;
 
   const existingIds = new Set(ordersData.map(o => String(o.id)));
@@ -926,6 +930,7 @@ async function importLedgerFromJson(preData, skipConfirm) {   /* v43: preData = 
       } else { cloudNote = '\n⚠️ Not connected to the cloud - check the internet and tap Import again.'; }
     } catch (e) { console.error(e); cloudNote = '\n⚠️ Cloud save failed: ' + e.message + ' - please tap Import again.'; }
   }
+  if (dupPairs.length && typeof window.ttRemoveListedDuplicates === 'function') { try { await window.ttRemoveListedDuplicates(dupPairs); } catch (e) { console.error('dup remove', e); } }
   renderBilling('all');
   renderDashboard();
   if (typeof renderOrders === 'function') renderOrders();

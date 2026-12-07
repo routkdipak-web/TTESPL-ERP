@@ -577,6 +577,8 @@ function openBackupModal() {
         <button class="btn btn-outline btn-block" onclick="ttLedgerPick('add')">📥 Add bills from JSON (existing invoice numbers are skipped)</button>
         <div style="height:8px;"></div>
         <button class="btn btn-danger btn-block" onclick="ttLedgerPick('replace')">♻️ Replace whole old ledger with JSON</button>
+        <div style="height:8px;"></div>
+        <button class="btn btn-outline btn-block" onclick="ttDedupeOrd()">🧹 Remove duplicate old app bills (ORD-xxxx)</button>
         <input type="file" id="ttLedgerJsonFile" accept=".json,application/json" style="display:none;" onchange="ttLedgerFileChosen(event)">
       </div>
     </div>`;
