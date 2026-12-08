@@ -5,14 +5,15 @@ function deleteStockItem(id) {
   if(confirm("Confirm DELETE item?")) {
     sampleInventory = sampleInventory.filter(x => x.id !== id);
     setStored("INVENTORY", sampleInventory);
-    try { if (window.cloudSync && window.cloudSync.deleteItem) window.cloudSync.deleteItem('INVENTORY', id); } catch (e) {}   /* v41: delete from cloud too, else it comes back */
     renderStockList();
   }
 }
 function exportInventoryCSV() {
-  let csv = "ID,Name,Code,Category,Stock,MRP\n";
-  sampleInventory.forEach(i => { csv += `"${i.id}","${i.name}","${i.code}","${i.category}","${i.stock}","${i.rate}"\n`; });
-  downloadFile(csv, "TTESPL_Inventory.csv", "text/csv");
+  // v41: every cell is quoted properly (names with " or , no longer break the columns) and cannot start a spreadsheet formula
+  const cell = v => { let x = String(v == null ? '' : v); if (/^[=+\-@\t\r]/.test(x) && isNaN(Number(x))) x = "'" + x; return '"' + x.replace(/"/g, '""') + '"'; };
+  let csv = "\ufeffID,Name,Code,Category,Stock,MRP\r\n";
+  sampleInventory.forEach(i => { csv += [i.id, i.name, i.code, i.category, i.stock, i.rate].map(cell).join(',') + "\r\n"; });
+  downloadFile(csv, "TTESPL_Inventory.csv", "text/csv;charset=utf-8");
 }
 window.exportInventoryCSV = exportInventoryCSV;
 
@@ -41,7 +42,7 @@ function openAddCustomerModal(cObj = null) {
   document.getElementById('customerModal').style.display = 'flex';
 }
 function closeCustomerModal() { document.getElementById('customerModal').style.display = 'none'; }
-function editCustomerPrompt(id) { const c = customerDatabase.find(x => x.id === id); if(c) openAddCustomerModal(c); }
+function editCustomerPrompt(id) { const c = customerDatabase.find(x => String(x.id) === String(id)); if(c) openAddCustomerModal(c); }
 
 function saveCustomerAction() {
   const editId = document.getElementById('editCustId').value;
@@ -53,7 +54,7 @@ function saveCustomerAction() {
   if(!name || !phone) { alert("Name & Phone required!"); return; }
 
   if(editId) {
-    const cust = customerDatabase.find(x => x.id === parseInt(editId));
+    const cust = customerDatabase.find(x => String(x.id) === String(editId));
     if(cust) { cust.name = name; cust.phone = phone; cust.address = addr; cust.gst = gst; }
   } else {
     customerDatabase.unshift({ id: Date.now(), name, phone, address: addr, gst: gst || "Unregistered" });
@@ -112,19 +113,19 @@ function renderBilling(filterType, empFilter = "ALL") {
     card.innerHTML = `
       <div class="card-header" style="cursor:pointer;" onclick="if(!event.target.closest('button')){ triggerAppHaptic(); openLedgerDetail('${o.id}'); }">
         <div>
-          <strong style="font-size:15px; color:var(--text-main);">${o.customerName}</strong>
-          <div style="font-size:11.5px; color:var(--text-muted);">Invoice: ${o.id} | Delivered: ${o.deliveredDate || o.orderDate}</div>
+          <strong style="font-size:15px; color:var(--text-main);">${ttEscHtml(o.customerName)}</strong>
+          <div style="font-size:11.5px; color:var(--text-muted);">Invoice: ${ttEscHtml(window.ttInvNo ? ttInvNo(o) : o.id)} | Delivered: ${o.deliveredDate || o.orderDate}</div>
         </div>
         <div style="display:flex; align-items:center; gap:6px;">
           <span class="badge ${o.dueAmount > 0 ? 'badge-danger' : 'badge-delivered'}">${o.dueAmount > 0 ? 'Due: ₹' + o.dueAmount : 'Paid'}</span>
           <button class="btn btn-outline btn-sm" onclick="triggerAppHaptic(); openAdminEditLedgerModal('${o.id}')">✏️</button>
         </div>
       </div>
-      ${(o.dueAmount > 0 && o.payFollowupDate) ? `<div style="margin-top:8px; font-size:12px; font-weight:800; color:${o.payFollowupDate <= ttToday() ? 'var(--danger)' : 'var(--warning, #d97706)'};">📅 Payment follow-up: ${o.payFollowupDate}${o.payFollowupNote ? ' — ' + esc(o.payFollowupNote) : ''}</div>` : ''}
+      ${(o.dueAmount > 0 && o.payFollowupDate) ? `<div style="margin-top:8px; font-size:12px; font-weight:800; color:${o.payFollowupDate <= ttYmd(new Date()) ? 'var(--danger)' : 'var(--warning, #d97706)'};">📅 Payment follow-up: ${o.payFollowupDate}${o.payFollowupNote ? ' — ' + esc(o.payFollowupNote) : ''}</div>` : ''}
       <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:8px;">
         <button class="btn btn-outline btn-sm" style="flex:1;" onclick="triggerAppHaptic(); openLedgerDetail('${o.id}')">📄 Details</button>
         <button class="btn btn-print btn-sm" style="flex:1;" onclick="triggerAppHaptic(); openInvoicePrintModal('${o.id}')">🖨️ Tax Invoice</button>
-        <button class="btn btn-outline btn-sm" style="flex:1;" onclick="triggerAppHaptic(); openUpiModal('${o.customerName}', ${o.dueAmount > 0 ? o.dueAmount : o.totalAmount})">📱 UPI QR</button>
+        <button class="btn btn-outline btn-sm" style="flex:1;" onclick="triggerAppHaptic(); openUpiModal('${esc(o.customerName)}', ${o.dueAmount > 0 ? o.dueAmount : o.totalAmount})">📱 UPI QR</button>
         ${o.dueAmount > 0 ? `<button class="btn btn-outline btn-sm" style="flex:1;" onclick="triggerAppHaptic(); collectDuePayment('${o.id}')">💵 Collect Due</button>` : ''}
         ${o.dueAmount > 0 ? `<button class="btn btn-outline btn-sm" style="flex:1;" onclick="triggerAppHaptic(); openPayFollowupModal('${o.id}')">📅 Payment Follow-up</button>` : ''}
       </div>
@@ -293,12 +294,12 @@ function handleChatFileUpload(event) {
 }
 
 function getPaymentFollowupsDue() {
-  const today = ttToday();
+  const today = ttYmd(new Date());
   return ordersData.filter(o => o.dueAmount > 0 && o.payFollowupDate && o.payFollowupDate <= today);
 }
 
 function updateGlobalReminders() {
-  const today = ttToday();
+  const today = ttYmd(new Date());
   let delDue = ordersData.filter(o => o.status === 'Pending' && o.deliveryDate <= today).length;
   let srvDue = serviceCallsData.filter(s => s.status !== 'Work Completed' && s.targetDate <= today).length;
   const payFu = getPaymentFollowupsDue();
@@ -359,10 +360,11 @@ function updateGlobalReminders() {
 function ttPartNextDue(p) {
   const d = new Date(p.installedDate);
   if (isNaN(d)) return '';
-  return ttAddMonths(String(p.installedDate).slice(0, 10), Number(p.intervalMonths) || 0) || '';
+  d.setMonth(d.getMonth() + (Number(p.intervalMonths) || 0));
+  return ttYmd(d);
 }
 function getDuePartsList() {
-  const today = ttToday();
+  const today = ttYmd(new Date());
   return (machinePartsData || []).filter(p => ttPartNextDue(p) && ttPartNextDue(p) <= today);
 }
 window.getDuePartsList = getDuePartsList;
@@ -384,7 +386,7 @@ window.openMachinePartsModal = openMachinePartsModal;
 function renderMachinePartsModal() {
   const m = document.getElementById('machinePartsModal');
   if (!m) return;
-  const today = ttToday();
+  const today = ttYmd(new Date());
   const list = (machinePartsData || []).slice().sort((a, b) => (ttPartNextDue(a) || '9999').localeCompare(ttPartNextDue(b) || '9999'));
   const rows = list.map(p => {
     const due = ttPartNextDue(p);
@@ -453,7 +455,6 @@ function deleteMachinePart(id) {
   machinePartsData = machinePartsData.filter(p => p.id !== id);
   window.machinePartsData = machinePartsData;
   setStored("MACHINE_PARTS", machinePartsData);
-  try { if (window.cloudSync && window.cloudSync.deleteItem) window.cloudSync.deleteItem('MACHINE_PARTS', id); } catch (e) {}   /* v41: delete from cloud too, else it comes back */
   updateGlobalReminders();
   renderMachinePartsModal();
 }
@@ -522,8 +523,8 @@ function showBroadcastToastAlert(notif) {
   toast.innerHTML = `
     <div class="toast-icon">${icons[notif.type] || '🔔'}</div>
     <div class="toast-content">
-      <div class="toast-title">${notif.title}</div>
-      <div class="toast-body">${notif.body}</div>
+      <div class="toast-title">${ttEscHtml(notif.title)}</div>
+      <div class="toast-body">${ttEscHtml(notif.body)}</div>
     </div>
     <button class="toast-close" onclick="this.parentElement.remove()">✕</button>
   `;
@@ -757,11 +758,11 @@ function ttNum(v) {
   return isNaN(n) ? null : n;
 }
 function ttDate(v) {
-  const today = ttToday();
+  const today = ttYmd(new Date());
   if (v === null || v === undefined || v === '') return today;
   if (typeof v === 'number' || /^\d{5}$/.test(String(v).trim())) {
     const d = new Date(Math.round((Number(v) - 25569) * 86400 * 1000));
-    return isNaN(d) ? today : d.toISOString().split('T')[0];
+    return isNaN(d) ? today : ttYmd(d);
   }
   const s = String(v).trim();
   let m = s.match(/^(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{4})$/);
@@ -794,14 +795,13 @@ function ttPick(nrow, key) {
 }
 function ttLast10(p) { return String(p || '').replace(/\D/g, '').slice(-10); }
 
-async function importLedgerFromJson(preData, skipConfirm) {   /* v43: preData = JSON already chosen from the phone; skipConfirm = used by Replace */
+async function importLedgerFromJson() {
   if (!isAdminUser()) { alert('Permission denied: only an Admin can import the ledger.'); return; }
   let data;
   try {
-    if (preData) data = preData; else {
     const res = await fetch('ledger-import.json?v=' + Date.now(), { cache: 'no-store' });
     if (!res.ok) throw new Error('HTTP ' + res.status);
-    data = await res.json(); }
+    data = await res.json();
   } catch (e) {
     alert('ledger-import.json was not found or could not be read. Upload that file to GitHub next to index.html.\n(' + e.message + ')');
     return;
@@ -821,27 +821,17 @@ async function importLedgerFromJson(preData, skipConfirm) {   /* v43: preData = 
     groups.get(inv).push(nrow);
   });
 
-  /* v47: optional "Remove Old Bill" column (first row of a bill) = id of the duplicate app bill (ORD-xxxx) that this imported bill replaces */
-  const dupPairs = [];
-  groups.forEach((list, inv) => { const rid = list.map(r => r.removeoldbill).find(v => v); if (rid) dupPairs.push({ twinId: inv, ordId: String(rid).trim() }); });
-
-  if (!skipConfirm && !confirm(`${rows.length} rows contain ${groups.size} bills. Import them into the ledger?\n(Invoices whose number already exists in the app will be skipped.)`)) return;
+  if (!confirm(`${rows.length} rows contain ${groups.size} bills. Import them into the ledger?\n(Invoices whose number already exists in the app will be skipped.)`)) return;
 
   const existingIds = new Set(ordersData.map(o => String(o.id)));
   const customers = Array.isArray(customerDatabase) ? customerDatabase.slice() : [];
-  /* v44: name match ignores case, extra spaces and punctuation ("K C M CAR SPA" = "KCM CAR SPA") */
-  const ttNameKey = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
   const byPhone = new Map(), byName = new Map();
   customers.forEach(c => {
     const p = ttLast10(c.phone); if (p.length === 10) byPhone.set(p, c);
-    const n = ttNameKey(c.name); if (n && !byName.has(n)) byName.set(n, c);
+    const n = String(c.name || '').trim().toLowerCase(); if (n) byName.set(n, c);
   });
-  /* v44: new customers get a NUMBER id like every other customer in the app (Date.now style) - the customer list uses the id unquoted in onclick/parseInt */
-  const usedCustIds = new Set(customers.map(c => String(c.id)));
-  let nextCustId = Date.now();
-  const newCustNames = [];
 
-  let imported = 0, skipped = 0, matched = 0, added = 0, bad = 0, idSeq = 0, withExtra = 0, cloudNote = '';
+  let imported = 0, skipped = 0, matched = 0, added = 0, bad = 0, idSeq = 0, cloudNote = '';
   const newOrders = [];
 
   groups.forEach((list, inv) => {
@@ -852,25 +842,22 @@ async function importLedgerFromJson(preData, skipConfirm) {   /* v43: preData = 
     const phone = String(first('phone')).replace(/\D/g, '');
     if (!name && !phone) { bad++; return; }
 
-    // Customer match: phone ya name kuch bhi mile to usi ke naam se bill; na mile to naya customer list me add
+    // Customer match: phone ya name kuch bhi mile to usi ke naam se bill
     let cust = null;
     const p10 = ttLast10(phone);
     if (p10.length === 10 && byPhone.has(p10)) cust = byPhone.get(p10);
-    if (!cust && name && byName.has(ttNameKey(name))) cust = byName.get(ttNameKey(name));
+    if (!cust && name && byName.has(name.toLowerCase())) cust = byName.get(name.toLowerCase());
     if (cust) {
       matched++;
     } else {
-      while (usedCustIds.has(String(nextCustId))) nextCustId++;
       cust = {
-        id: nextCustId, name: name || phone, person: name || phone, phone: phone,
-        email: String(first('email')).trim(), address: String(first('address')).trim(),
-        gst: String(first('gst')).trim() || 'Unregistered'
+        id: 'IMP' + Date.now() + '_' + (++idSeq),
+        name: name || phone, person: name || phone, phone: phone,
+        email: String(first('email')).trim(), address: String(first('address')).trim(), gst: String(first('gst')).trim()
       };
-      usedCustIds.add(String(nextCustId)); nextCustId++;
-      customers.unshift(cust);
+      customers.push(cust);
       if (p10.length === 10) byPhone.set(p10, cust);
-      if (ttNameKey(cust.name)) byName.set(ttNameKey(cust.name), cust);
-      newCustNames.push(cust.name);
+      if (cust.name) byName.set(String(cust.name).trim().toLowerCase(), cust);
       added++;
     }
 
@@ -894,25 +881,14 @@ async function importLedgerFromJson(preData, skipConfirm) {   /* v43: preData = 
 
     const dt = ttDate(first('date'));
     const gstNo = cust.gst || '';
-    const ord = {
+    newOrders.push({
       id: inv, customerName: cust.name, phone: cust.phone || phone,
       orderDate: dt, deliveryDate: dt, deliveredDate: dt,
       items, totalAmount, recvAmount: recv, dueAmount: due, payMode: 'Imported',
-      taxType: (/^\d{2}[A-Z]{5}/i.test(gstNo) && !gstNo.startsWith('21')) ? 'INTER' : 'INTRA',
+      taxType: (gstNo && !gstNo.startsWith('21')) ? 'INTER' : 'INTRA',
       status: 'Delivered', bookedBy: String(first('staff')).trim() || 'Imported',
       auditTrail: [{ by: currentUser.name + ' (Admin)', time: getNowStr(), note: 'Imported from Excel ledger' }]
-    };
-    /* v45: optional "Order Extra" object on a bill's first row = details from the old app data (delivery by/at/date, delivery proof, delivery note info, payments, invoice no ...).
-       Only these known keys are copied; amounts, items, customer and Sales By always come from the normal columns. */
-    const exr = list.map(r => r.orderextra).find(v => v && typeof v === 'object');
-    if (exr) {
-      ['deliveredBy', 'deliveredAt', 'deliveredDate', 'deliveryDate', 'deliveryProofPhoto', 'deliveryProofPhotos', 'invMeta', 'invoiceNo', 'billType', 'needBillNo',
-       'taxType', 'payMode', 'payFollowupDate', 'payFollowupNote', 'prevDueOn', 'prevDueAmt', 'pubToken', 'mergeFlag',
-       'payments', 'payProofs', 'lastPaymentDate', 'lastPaymentProof', 'lastPaymentProofs'].forEach(k => { if (exr[k] !== undefined && exr[k] !== null) ord[k] = exr[k]; });
-      if (Array.isArray(exr.auditTrail)) ord.auditTrail = exr.auditTrail.concat(ord.auditTrail);
-      withExtra++;
-    }
-    newOrders.push(ord);
+    });
     imported++;
   });
 
@@ -930,12 +906,11 @@ async function importLedgerFromJson(preData, skipConfirm) {   /* v43: preData = 
       } else { cloudNote = '\n⚠️ Not connected to the cloud - check the internet and tap Import again.'; }
     } catch (e) { console.error(e); cloudNote = '\n⚠️ Cloud save failed: ' + e.message + ' - please tap Import again.'; }
   }
-  if (dupPairs.length && typeof window.ttRemoveListedDuplicates === 'function') { try { await window.ttRemoveListedDuplicates(dupPairs); } catch (e) { console.error('dup remove', e); } }
   renderBilling('all');
   renderDashboard();
   if (typeof renderOrders === 'function') renderOrders();
   updateGlobalReminders();
-  alert(`Import complete!\n✅ ${imported} bills added to the ledger\n👤 ${matched} bills matched to existing customers\n🆕 ${added} new customers added automatically${added ? ' (' + newCustNames.slice(0, 12).join(', ') + (newCustNames.length > 12 ? ' ... +' + (newCustNames.length - 12) + ' more' : '') + ')' : ''}\n📎 ${withExtra} bills got delivery / payment details from the file\n⏭️ ${skipped} bills already existed (skipped)\n⚠️ ${bad} incomplete rows (skipped)` + cloudNote);
+  alert(`Import complete!\n✅ ${imported} bills added to the ledger\n👤 ${matched} bills matched to existing customers\n🆕 ${added} new customers added automatically\n⏭️ ${skipped} bills already existed (skipped)\n⚠️ ${bad} incomplete rows (skipped)` + cloudNote);
 }
 window.importLedgerFromJson = importLedgerFromJson;
 
@@ -989,7 +964,7 @@ function ttBrandBadge(name) {
   const lower = String(name).toLowerCase();
   const b = TT_BRANDS.find(function (x) { return lower.indexOf(x.key) !== -1; });
   if (!b) return '';
-  return `<span style="font-size:9px; font-weight:800; padding:1px 6px; border-radius:6px; color:#fff; background:${b.color}; letter-spacing:.2px;">${b.label}</span>`;
+  return `<span style="font-size:9px; font-weight:800; padding:1px 6px; border-radius:6px; color:#fff; background:${b.color}; letter-spacing:.2px;">${ttEscHtml(b.label)}</span>`;
 }
 
 // SKELETON LOADER: cloud se data fetch hone tak (list khaali ho) ek chhota
@@ -1212,10 +1187,10 @@ function handleQuotCustomerAutocomplete(inputEl) {
   ).slice(0, 8);
   if (matches.length === 0) { box.style.display = 'none'; return; }
   box.innerHTML = matches.map(c => `
-    <div class="suggestion-item" onmousedown="selectQuotCustomerSuggestion('${encodeURIComponent(c.name || '')}', '${c.phone || ''}', '${encodeURIComponent(c.address || '')}', '${encodeURIComponent(c.gst || '')}')">
+    <div class="suggestion-item" onmousedown="selectQuotCustomerSuggestion('${ttEnc(c.name || '')}', '${c.phone || ''}', '${ttEnc(c.address || '')}', '${ttEnc(c.gst || '')}')">
       <div style="flex:1;">
-        <strong style="font-size:13px; color:var(--text-main);">${c.name || ''}</strong>
-        <div class="suggestion-sub">📍 ${c.address || ''}</div>
+        <strong style="font-size:13px; color:var(--text-main);">${ttEscHtml(c.name || '')}</strong>
+        <div class="suggestion-sub">📍 ${ttEscHtml(c.address || '')}</div>
       </div>
       <span class="badge badge-info" style="font-size:10px;">${c.phone || ''}</span>
     </div>`).join('');
@@ -1265,7 +1240,7 @@ function handleQuotItemInput(inputEl) {
   const matches = all.filter(p => p.category === 'Catalog Equipment').concat(all.filter(p => p.category !== 'Catalog Equipment')).slice(0, 10);
   if (matches.length === 0) { box.style.display = 'none'; return; }
   box.innerHTML = matches.map(p => `
-    <div class="suggestion-item" onmousedown="ttSelQuotItem(this, '${encodeURIComponent(String(p.id))}')">
+    <div class="suggestion-item" onmousedown="ttSelQuotItem(this, '${ttEnc(String(p.id))}')">
       <div style="flex:1;">
         <strong style="font-size:12.5px; color:var(--text-main);">${ttH(p.name)}</strong>
         <div class="suggestion-sub">${p.category === 'Catalog Equipment' ? '📚 Catalog' + (p.subCategory ? ' • ' + ttH(p.subCategory) : '') : 'SKU: ' + ttH(p.code || 'N/A')}</div>
