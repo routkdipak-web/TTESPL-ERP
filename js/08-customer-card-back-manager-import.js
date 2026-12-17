@@ -284,7 +284,17 @@ function ttSeedNavHistory() {
     }
   }
 
-  var mo = new MutationObserver(schedule);
+  var OVSEL = '.auth-overlay, #globalFilterModal, #profileDropdownCard, #fabMenu';
+  function relevant(r) {
+    var t = r.target;
+    if (!t || t.nodeType !== 1) return false;
+    if (r.type === 'attributes') return t === document.body || (t.matches && t.matches(OVSEL)) || (t.closest && !!t.closest(OVSEL) === false && t.parentNode === document.body);
+    var i, n, ns = [r.addedNodes, r.removedNodes];
+    if (t === document.body || (t.matches && t.matches(OVSEL))) return true;
+    for (i = 0; i < 2; i++) for (n = 0; n < ns[i].length; n++) { var x = ns[i][n]; if (x.nodeType === 1 && ((x.matches && x.matches(OVSEL)) || (x.querySelector && x.querySelector(OVSEL)))) return true; }
+    return false;
+  }
+  var mo = new MutationObserver(function (recs) { for (var i = 0; i < recs.length; i++) { if (relevant(recs[i])) { schedule(); return; } } });
   function start() {
     mo.observe(document.body, { subtree: true, attributes: true, attributeFilter: ['style', 'class'], childList: true });
     schedule();

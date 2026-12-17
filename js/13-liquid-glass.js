@@ -170,7 +170,7 @@
   /* ---------- performance mode: auto | full | lite ---------- */
   function mode() { var m = ls(LS); return m === 'full' || m === 'lite' ? m : 'auto'; }
   function applyMode() {
-    var m = mode(), lite = m === 'lite' || (m === 'auto' && (ls(LSA) === 'lite' || (navigator.deviceMemory && navigator.deviceMemory <= 2)));
+    var m = mode(), lite = m === 'lite' || (m === 'auto' && (ls(LSA) === 'lite' || (navigator.deviceMemory && navigator.deviceMemory <= 4)));
     root.classList.toggle('lg-lite', !!lite);
   }
   window.ttLgMode = function () { var m = mode(); return m === 'auto' ? 'Auto' : m === 'full' ? 'Full' : 'Lite'; };

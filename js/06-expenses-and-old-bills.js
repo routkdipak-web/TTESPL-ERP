@@ -652,8 +652,8 @@ window.ttR2 = ttR2; window.ttDueOf = ttDueOf; window.ttStatusOf = ttStatusOf;
   }
 
   window.renderBilling = function (filterType, empFilter) {
-    if (filterType) L.type = filterType;
-    if (empFilter) L.emp = empFilter;
+    if (filterType) { if (filterType !== L.type) L.lim = 0; L.type = filterType; }
+    if (empFilter) { if (empFilter !== L.emp) L.lim = 0; L.emp = empFilter; }
     var container = $('billingListContainer'); if (!container) return;
     if (!$('ttLedBar')) {
       var old = $('billingEmployeeFilter'), oldCard = old ? old.closest('.card') : null;
@@ -673,7 +673,8 @@ window.ttR2 = ttR2; window.ttDueOf = ttDueOf; window.ttStatusOf = ttStatusOf;
     container.innerHTML = '';
     if (!list.length) { container.innerHTML = '<div style="text-align:center;padding:25px;color:var(--text-muted);font-size:12.5px;">No invoices found for this filter.</div>'; return; }
     var today = ymd(new Date());
-    list.slice(0, 120).forEach(function (o) {
+    var LIM = L.lim || 30;
+    list.slice(0, LIM).forEach(function (o) {
       var due = ttDueOf(o), st = ttStatusOf(o), lines = payLines(o);
       var card = document.createElement('div'); card.className = 'card';
       var badge = st === 'Paid' ? '<span class="badge badge-delivered">Paid</span>' : (st === 'Partial' ? '<span class="badge badge-pending">Partial · Due ' + FM(due) + '</span>' : '<span class="badge badge-danger">Due: ' + FM(due) + '</span>');
@@ -692,7 +693,7 @@ window.ttR2 = ttR2; window.ttDueOf = ttDueOf; window.ttStatusOf = ttStatusOf;
         (due > 0 ? '<button class="btn btn-outline btn-sm" style="flex:1;" onclick="triggerAppHaptic(); collectDuePayment(\'' + E(o.id) + '\')">💵 Collect Due</button><button class="btn btn-outline btn-sm" style="flex:1;" onclick="triggerAppHaptic(); openPayFollowupModal(\'' + E(o.id) + '\')">📅 Payment Follow-up</button>' : '') + '</div>';
       container.appendChild(card);
     });
-    if (list.length > 120) { var more = document.createElement('div'); more.style.cssText = 'text-align:center;padding:12px;font-size:12px;color:var(--text-muted);'; more.textContent = (list.length - 120) + ' more invoices - narrow the date range or download the PDF report.'; container.appendChild(more); }
+    if (list.length > LIM) { var more = document.createElement('button'); more.className = 'btn btn-outline'; more.style.cssText = 'width:100%;margin:8px 0 14px;'; more.textContent = 'Show more (' + (list.length - LIM) + ' remaining)'; more.onclick = function () { L.lim = LIM + 40; renderBilling(); }; container.appendChild(more); }
   };
 
   /* =================== STAFF REPORT =================== */
